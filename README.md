@@ -63,9 +63,3 @@ Omit `--base` to compare with `HEAD`, such as after a local refresh.
 ```
 python3 main.py list-schools
 ```
-
-### Cleanup **pycache** Directories
-
-```
-python3 main.py cleanup
-```

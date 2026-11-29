@@ -86,12 +86,6 @@ def list_schools():
         if os.path.isdir(x) and not x.startswith(('.', '_')) and x not in ('__pycache__', 'env', 'node_modules')
     )
 
-def cleanup():
-    schools = list_schools()
-    for school in schools:
-        shutil.rmtree(os.path.join(school, '__pycache__'), ignore_errors=True)
-    print("Cleaned up __pycache__ directories.")
-
 def create_school(school_name: str):
     os.makedirs(school_name, exist_ok=True)
     with open(os.path.join(school_name, COURSE_CODES_SCRIPT_NAME), 'w') as f:
@@ -351,7 +345,6 @@ def main():
     subparsers = parser.add_subparsers(dest='command')
 
     subparsers.add_parser('list-schools', help='List all schools with course code data.')
-    subparsers.add_parser('cleanup', help='Clean up __pycache__ directories.')
 
     create_school_parser = subparsers.add_parser('create-school', help='Create a new school.')
     create_school_parser.add_argument('school_name', type=str, help='Name of the school to create.')
@@ -394,8 +387,6 @@ def main():
         except (OSError, ValueError, subprocess.CalledProcessError) as error:
             print(f'Could not compare course codes: {error}', file=sys.stderr)
             return 1
-    elif args.command == 'cleanup':
-        cleanup()
     else:
         parser.print_help()
                         

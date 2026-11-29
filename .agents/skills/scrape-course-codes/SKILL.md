@@ -84,5 +84,3 @@ catalog` or `catalog.<school>.edu`. Common platforms (see
   school's catalog has many subjects and no rate-limit headers; none of the
   existing scrapers throttle aggressively, so match that norm rather than
   over-engineering retries/backoff.
-- `main.py cleanup` removes stray `__pycache__` dirs if one gets created while
-  testing.
