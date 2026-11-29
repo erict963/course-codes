@@ -58,13 +58,19 @@ API (open devtools Network tab equivalent: check for an API call returning
 `application/json` when the search page loads). Rutgers'
 `https://classes.rutgers.edu/soc/api/courses.json?year=&term=&campus=` is an
 example — prefer this over scraping rendered HTML when found, since it's
-faster and less brittle. Iterate all `(semester, campus)` combinations the
-same way as the PeopleSoft case.
+faster and less brittle. Rutgers reads the current term and term-picker slots
+from its schedule page. It queries each offered term and campus, and the
+course feed includes both undergraduate and graduate records.
 
 ## Choosing campuses/semesters/terms to query
 
-Schools with per-campus or per-term APIs (Rutgers, Ohio State) require
-picking a representative set of terms (e.g. current + next 1-2 semesters) and
-all known campus codes, since a single query usually won't return the full
-historical course list. Check the repo's existing scripts for the current
-convention on which terms/campuses are enumerated before adding new ones.
+For term-based sources, discover every offered term from the source at
+refresh time and include both undergraduate and graduate courses. Query
+each relevant campus when the source requires a campus selection. Mercer
+reads the term and campus options from its schedule form and submits each
+combination for both levels. Ohio State's catalog search uses subject and
+campus filters.
+
+For catalogs with no term selector, use the current catalog or
+course-description feed. UCLA uses the Registrar's public course-description
+feed across course levels.

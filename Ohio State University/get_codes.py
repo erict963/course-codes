@@ -1,70 +1,43 @@
-import json
-import requests
-import os
-import re
-
-from bs4 import BeautifulSoup
-from time import sleep
-from urllib.parse import urlparse, parse_qs
 from itertools import product
 
-q = type('Quitter', (), {'__repr__': lambda self: quit()})()
+import requests
+from bs4 import BeautifulSoup
 
-def retry(num_retries=3, delay=1, exceptions=(Exception, requests.RequestException, requests.ConnectionError, requests.Timeout)):
-    def decorator(func):
-        def wrapper(*args, **kwargs):
-            for i in range(num_retries):
-                try:
-                    return func(*args, **kwargs)
-                except exceptions as e:
-                    print(e)
-                    sleep(delay)
-                print(f'Retrying attempt {i+2}/{num_retries}')
-        return wrapper
-    return decorator
+from scraper_http import request
 
-s = requests.Session()
-s.headers.update({
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
-    'Accept-Language': 'en-US,en;q=0.9',
-})
-r = s.get('https://courses.erppub.osu.edu/psc/ps/EMPLOYEE/PUB/c/COMMUNITY_ACCESS.OSR_CAT_SRCH.GBL')
-soup = BeautifulSoup(r.text, 'html.parser')
-courses = soup.find('div', {'id': 'win0divOSR_CAT_SRCH_WK_DESCR'}).find_all('option')
-courses = [c.get('value') for c in courses if c.get('value')]
-campuses = soup.find('div', {'id': 'win0divOSR_CAT_SRCH_WK_CAMPUS'}).find_all('option')
-campuses = [c.get('value') for c in campuses if c.get('value')]
 
-inputs = soup.find_all('input', {'type': 'hidden'})
-payload = {i.get('name'): i.get('value') for i in inputs}
-
-START = 1
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-ret = []
-for i, (course, campus) in enumerate(product(courses, campuses)):
-    print(f'Processing {i+1}/{len(courses)*len(campuses)}: {course} @ {campus}')
-    r = s.post('https://courses.erppub.osu.edu/psc/ps/EMPLOYEE/PUB/c/COMMUNITY_ACCESS.OSR_CAT_SRCH.GBL', data={
-        **payload,
-        'OSR_CAT_SRCH_WK_DESCR': course,
-        'OSR_CAT_SRCH_WK_CAMPUS': campus,
-        'OSR_CAT_SRCH_WK_INSTITUTION': 'OSUSI',
-        'ICAction': 'OSR_CAT_SRCH_WK_BUTTON1',
+def fetch_codes() -> list[str]:
+    s = requests.Session()
+    s.headers.update({
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
+        'Accept-Language': 'en-US,en;q=0.9',
     })
 
+    r = request(s, 'GET', 'https://courses.erppub.osu.edu/psc/ps/EMPLOYEE/PUB/c/COMMUNITY_ACCESS.OSR_CAT_SRCH.GBL')
     soup = BeautifulSoup(r.text, 'html.parser')
-    spans = soup.find_all('span', class_='PSQRYTITLE')
-    spans = [s.text for s in spans if s.text != 'Catalog Search Results' and s.text != 'Search Criteria']
-    print(f'Found {len(spans)} matches for course {course}')
-    ret.extend(spans)
+    courses = soup.find('div', {'id': 'win0divOSR_CAT_SRCH_WK_DESCR'}).find_all('option')
+    courses = [c.get('value') for c in courses if c.get('value')]
+    campuses = soup.find('div', {'id': 'win0divOSR_CAT_SRCH_WK_CAMPUS'}).find_all('option')
+    campuses = [c.get('value') for c in campuses if c.get('value')]
 
+    inputs = soup.find_all('input', {'type': 'hidden'})
+    payload = {i.get('name'): i.get('value') for i in inputs}
 
-    
-ret = sorted(list(set(ret)))
-ret = [x.split(' - ')[0] for x in ret]
+    ret = []
+    for i, (course, campus) in enumerate(product(courses, campuses)):
+        print(f'Processing {i+1}/{len(courses)*len(campuses)}: {course} @ {campus}')
+        r = request(s, 'POST', 'https://courses.erppub.osu.edu/psc/ps/EMPLOYEE/PUB/c/COMMUNITY_ACCESS.OSR_CAT_SRCH.GBL', data={
+            **payload,
+            'OSR_CAT_SRCH_WK_DESCR': course,
+            'OSR_CAT_SRCH_WK_CAMPUS': campus,
+            'OSR_CAT_SRCH_WK_INSTITUTION': 'OSUSI',
+            'ICAction': 'OSR_CAT_SRCH_WK_BUTTON1',
+        })
 
-with open(os.path.join(SCRIPT_DIR, 'codes.json'), 'w', encoding='utf-8') as f:
-    json.dump(ret, f, indent=4, ensure_ascii=False)
+        soup = BeautifulSoup(r.text, 'html.parser')
+        spans = soup.find_all('span', class_='PSQRYTITLE')
+        spans = [s.text for s in spans if s.text != 'Catalog Search Results' and s.text != 'Search Criteria']
+        print(f'Found {len(spans)} matches for course {course}')
+        ret.extend(spans)
 
-
-
-import code; code.interact(local=locals())
+    return [title.split(' - ')[0] for title in ret]

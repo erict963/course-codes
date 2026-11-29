@@ -1,97 +1,28 @@
-import json
 import requests
-import os
-import re
 
-from bs4 import BeautifulSoup
-from time import sleep
-from urllib.parse import urlparse, parse_qs
+from scraper_http import request
 
-def retry(num_retries=3, delay=1, exceptions=(Exception,)):
-    def decorator(func):
-        def wrapper(*args, **kwargs):
-            for i in range(num_retries):
-                try:
-                    return func(*args, **kwargs)
-                except exceptions as e:
-                    print(e)
-                    sleep(delay)
-                print(f'Retrying attempt {i+2}/{num_retries}')
-        return wrapper
-    return decorator
+# Data source behind https://registrar.ucla.edu/academics/course-descriptions.
+COURSES_URL = 'https://api.ucla.edu/sis/publicapis/course/'
 
-s = requests.Session()
-s.headers.update({
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
-    'Accept-Language': 'en-US,en;q=0.9',
-})
 
-PAGE_SIZE = 50
-TOTAL = 1000000 # a large number to ensure we get all results
-# r = s.post(
-#     'https://api-us-west-1.prod.courseloop.com/publisher/search-academic-items',
-#     data=json.dumps({
-#         "siteId": "ucla-prod-pres",
-#         "query": "",
-#         "contenttype": "subject",
-#         "searchFilters": [
-#             {
-#                 "filterField": "implementationYear",
-#                 "filterValue": ["2025"],
-#                 "isExactMatch": False
-#             },
-#             {
-#                 "filterField": "active",
-#                 "filterValue": ["1"],
-#                 "isExactMatch": False
-#             }
-#         ],
-#         "from": TOTAL,
-#         "size": PAGE_SIZE
-#     })
-# )
-# print(json.dumps(r.json(), indent=4, ensure_ascii=False))
-ret = []
-for offset in range(0, TOTAL, PAGE_SIZE):
-    r = s.post(
-        'https://api-us-west-1.prod.courseloop.com/publisher/search-academic-items',
-        data=json.dumps({
-            "siteId": "ucla-prod-pres",
-            "query": "",
-            "contenttype": "subject",
-            "searchFilters": [
-                {
-                    "filterField": "implementationYear",
-                    "filterValue": ["2025"],
-                    "isExactMatch": False
-                },
-                {
-                    "filterField": "active",
-                    "filterValue": ["1"],
-                    "isExactMatch": False
-                }
-            ],
-            "from": offset,
-            "size": PAGE_SIZE
-        })
-    )
-    if r.status_code != 200:
-        print('Failed to fetch data, status code:', r.status_code)
-        break
-    if not r.json().get('data', {}).get('results', []):
-        print('No more data to fetch, stopping.')
-        break
-    data = r.json().get('data', {}).get('results', [])
-    codes = [item['code'] for item in data if 'code' in item]
-    ret.extend(codes)
-    print('Codes: ', codes[:5])
-    print(f'Fetched {len(codes)} codes, total so far: {len(ret)}')
-
-ret = [re.sub(r'[\-]', ' ', x) for x in ret]
-ret = sorted(list(set(ret)))
-
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-with open(os.path.join(SCRIPT_DIR, 'codes.json'), 'w', encoding='utf-8') as f:
-    json.dump(ret, f, indent=4, ensure_ascii=False)
-
-print(f'Saved {len(ret)} codes to codes.json')
+def fetch_codes() -> list[str]:
+    codes = []
+    with requests.Session() as session:
+        subjects = request(session, 'GET', COURSES_URL + 'getallcourses').json()
+        for entry in subjects:
+            subject = entry['subj_area_cd'].strip()
+            # With no term or level filter, the registrar supplies its current
+            # course descriptions across undergraduate and graduate levels.
+            courses = request(session, 'GET', COURSES_URL + 'getcoursedetail',
+                              params={'subjectarea': subject}).json()
+            if not isinstance(courses, list):
+                raise ValueError(f"Unexpected UCLA course response for {subject}")
+            print(f'Fetched {len(courses)} courses for {subject}')
+            for course in courses:
+                number, separator, _ = course['course_title'].partition('. ')
+                if not separator or not number:
+                    raise ValueError(f"Missing UCLA course number for {subject}: {course['course_title']!r}")
+                code = f"{course['subj_area_cd'].strip()} {number}"
+                codes.append(' '.join(code.replace('-', ' ').split()))
+    return codes
