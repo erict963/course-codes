@@ -311,6 +311,37 @@ def refresh_schools(schools):
     return int(failed > 0)
 
 
+def diff_codes(base: str):
+    revision = subprocess.check_output(
+        ['git', 'rev-parse', '--verify', '--end-of-options', f'{base}^{{tree}}'],
+        text=True,
+    ).strip()
+    tracked = subprocess.check_output(
+        ['git', 'ls-tree', '-r', '-z', '--name-only', revision],
+        text=True,
+    ).split('\0')
+    baseline_paths = {
+        Path(path) for path in tracked
+        if path.count('/') == 1 and path.endswith('/' + COURSE_CODES_SCRIPT_OUTPUT_NAME)
+    }
+    current_paths = set(Path('.').glob(f'*/{COURSE_CODES_SCRIPT_OUTPUT_NAME}'))
+    rows = []
+    for path in baseline_paths | current_paths:
+        before = set(json.loads(subprocess.check_output(
+            ['git', 'show', f'{revision}:{path.as_posix()}'],
+        ))) if path in baseline_paths else set()
+        after = set(json.loads(path.read_text(encoding='utf-8'))) if path in current_paths else set()
+        rows.append((path.parent.name, len(before), len(after), len(after - before), len(before - after)))
+
+    print('| School | Previous | Refreshed | Added | Removed |')
+    print('|---|---:|---:|---:|---:|')
+    for school, previous, refreshed, added, removed in sorted(
+        rows, key=lambda row: (-(row[3] + row[4]), row[0].casefold()),
+    ):
+        label = school.lstrip('_').replace('|', r'\|')
+        print(f'| {label} | {previous:,} | {refreshed:,} | {added:,} | {removed:,} |')
+
+
 # python main.py list-schools 
 # python main.py create-school "New School"
 # python main.py create-trie "New School"
@@ -335,6 +366,8 @@ def main():
     refresh_parser = subparsers.add_parser('refresh', help='Fetch and rebuild artifacts for one school.')
     refresh_parser.add_argument('school_name')
     subparsers.add_parser('refresh-all', help='Refresh all discovered school scrapers.')
+    diff_parser = subparsers.add_parser('diff-codes', help='Print a Markdown table of course-code changes.')
+    diff_parser.add_argument('--base', default='HEAD', help='Compare working-tree snapshots with this Git ref.')
 
     args = parser.parse_args()
     if args.command == 'create-school':
@@ -355,6 +388,12 @@ def main():
             school for school in list_schools()
             if (Path(school) / COURSE_CODES_SCRIPT_NAME).is_file()
         ])
+    elif args.command == 'diff-codes':
+        try:
+            diff_codes(args.base)
+        except (OSError, ValueError, subprocess.CalledProcessError) as error:
+            print(f'Could not compare course codes: {error}', file=sys.stderr)
+            return 1
     elif args.command == 'cleanup':
         cleanup()
     else:

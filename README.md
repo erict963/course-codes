@@ -48,6 +48,16 @@ descriptions across course levels.
 
 ## Helpers
 
+### Course-code changes for a pull request
+
+```sh
+python3 main.py diff-codes --base origin/main
+```
+
+The command prints a Markdown table comparing the working tree’s course-code
+sets with the given Git ref. It sorts schools by total additions and removals.
+Omit `--base` to compare with `HEAD`, such as after a local refresh.
+
 ### List Schools
 
 ```
