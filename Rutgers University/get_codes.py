@@ -1,66 +1,51 @@
 import json
-import requests
-import os
 import re
-
-from bs4 import BeautifulSoup
-from time import sleep
-from urllib.parse import urlparse, parse_qs
-
-q = type('Quitter', (), {'__repr__': lambda self: quit()})()
-
-def retry(num_retries=3, delay=1, exceptions=(Exception,)):
-    def decorator(func):
-        def wrapper(*args, **kwargs):
-            for i in range(num_retries):
-                try:
-                    return func(*args, **kwargs)
-                except exceptions as e:
-                    print(e)
-                    sleep(delay)
-                print(f'Retrying attempt {i+2}/{num_retries}')
-        return wrapper
-    return decorator
-
-s = requests.Session()
-s.headers.update({
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
-    'Accept-Language': 'en-US,en;q=0.9',
-})
-
-# https://classes.rutgers.edu/soc/
-
-SEMESTERS = [
-    '92025', # fall 2025
-    '02026', # winter 2026
-    '12026', # spring 2026
-]
-CAMPUSES = ['NB', 'NK', 'CM', 'ONLINE_NB', 'ONLINE_NK', 'ONLINE_CM', 'B', 'CC', 'H', 'CU', 'MC', 'WM', 'L', 'AC', 'J', 'D', 'RV']
-LEVEL = 'U,G'
-
 from itertools import product
-iterator = list(product(SEMESTERS, CAMPUSES))
-ret = {}
-for i, (semester, campus) in enumerate(iterator):
-    r = s.get('https://classes.rutgers.edu/soc/api/courses.json',
-                params = {
-                    'year': semester[1:],
-                    'term': semester[0],
-                    'campus': campus,
-                }
-    )
-    courses = r.json()
-    print(f'Fetched semester {semester} campus {campus} ({i+1}/{len(iterator)}): {len(courses)} courses')
-    for x in courses:
-        ret[x['courseString']] = ret.get(x['courseString'], []) + [{'semester': semester, 'title': x['title']}]
 
-# f'{x["offeringUnitCode"]}:{x["subject"]}:{x["courseNumber"]} {x["title"]}' for x in courses
-# used to be this^
-ret = [f'{k} {v[0]["title"]}' for k, v in ret.items()]
-ret = [re.sub(r'[\-]', ' ', x) for x in ret]
-ret = [re.sub(r'["\'().,+/?@]', '', x) for x in ret]
-ret = sorted(list(set(ret)))
+import requests
+from bs4 import BeautifulSoup
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-with open(os.path.join(SCRIPT_DIR, 'codes.json'), 'w', encoding='utf-8') as f:
-    json.dump(ret, f, indent=4, ensure_ascii=False)
+from scraper_http import request
+
+SCHEDULE_URL = 'https://classes.rutgers.edu/soc/'
+CAMPUSES = (
+    'NB', 'NK', 'CM', 'ONLINE_NB', 'ONLINE_NK', 'ONLINE_CM',
+    'B', 'CC', 'H', 'CU', 'MC', 'WM', 'L', 'AC', 'J', 'D', 'RV',
+)
+TERM_ORDER = (0, 1, 7, 9)
+
+
+def offered_terms(html: str) -> list[tuple[int, int]]:
+    page = BeautifulSoup(html, 'html.parser')
+    current = json.loads(page.select_one('#initJsonData').get_text())['currentTermDate']
+    year = int(current['year'])
+    term_index = TERM_ORDER.index(int(current['term']))
+    # The schedule builds its picker from the live current term and eight previous terms.
+    terms = []
+    for _ in range(len(page.select('input[name="semester"]'))):
+        terms.append((year, TERM_ORDER[term_index]))
+        if term_index == 0:
+            year -= 1
+        term_index = (term_index - 1) % len(TERM_ORDER)
+    if not terms:
+        raise ValueError("Rutgers schedule has no term options")
+    return terms
+
+
+def fetch_codes() -> list[str]:
+    titles = {}
+    with requests.Session() as session:
+        terms = offered_terms(request(session, 'GET', SCHEDULE_URL).text)
+        for (year, term), campus in product(terms, CAMPUSES):
+            # The campus feed includes both levels. The schedule UI filters it client-side.
+            courses = request(session, 'GET', SCHEDULE_URL + 'api/courses.json', params={
+                'year': year, 'term': term, 'campus': campus,
+            }).json()
+            if not isinstance(courses, list):
+                raise ValueError(f"Unexpected Rutgers course response for {year}/{term} at {campus}")
+            print(f'Fetched {len(courses)} courses for {year}/{term} at {campus}')
+            for course in courses:
+                titles.setdefault(course['courseString'], course['title'])
+
+    codes = [f'{code} {title}'.replace('-', ' ') for code, title in titles.items()]
+    return [re.sub(r"""["'().,+/?@]""", '', code) for code in codes]

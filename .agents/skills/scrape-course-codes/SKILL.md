@@ -17,7 +17,7 @@ Adds a new school's course-code scraper to this repo, following the existing
    python3 main.py create-school "Exact School Name"
    ```
 
-   This makes `<School Name>/get_codes.py` with a placeholder comment.
+   This makes `<School Name>/get_codes.py` with a placeholder `fetch_codes()` function.
 
 2. **Find the public course catalog.** Prefer a source that lists _every_
    course code without auth/JS rendering. Search `site:<school>.edu course
@@ -54,57 +54,27 @@ catalog` or `catalog.<school>.edu`. Common platforms (see
 
 4. **Write `get_codes.py`** using the shared template in
    [./references/script-template.py](./references/script-template.py):
-   - Reuse the `retry()` decorator and `requests.Session` header block exactly
-     as other schools do (copy from a sibling `get_codes.py`, don't invent a
-     new style).
-   - Output is a flat `list[str]` of codes — either bare department+number
-     (`"ABE 2012C"`, matches University of Florida) or department+number+title
-     (`"01:013:111 BIBLE IN ARAMAIC"`, matches Rutgers) — whichever the source
-     naturally gives you. Don't force-add a title if the source doesn't
-     already provide one.
-   - Sort, `set()`-dedupe, and `json.dump(ret, f, indent=4, ensure_ascii=False)`
-     to `codes.json` next to the script (use
-     `os.path.dirname(os.path.abspath(__file__))`, not a relative path).
-   - Do **not** leave a trailing `import code; code.interact(local=locals())`
-     debug breakpoint in the final script — some older scripts in this repo
-     have it, but it blocks automated runs.
+   - Expose `fetch_codes() -> list[str]` and perform network requests inside
+     that function. Use the shared `scraper_http.request()` helper.
+   - Return course identifiers in the school's established format. Refresh
+     handles sorting, deduplication, and artifact generation.
+   - For term-based sources, discover the school's offered term options on
+     each run and include both undergraduate and graduate courses. Raise an
+     error when a required page, term, or level cannot be fetched.
 
-5. **Run it and validate against the regex** in
-   [../../../course_code_regex.txt](../../../course_code_regex.txt)
-   (`^[A-Z0-9& :\.]{3,40}$` as of writing):
+5. **Refresh and validate the school.**
 
-   ```
-   python3 "Exact School Name/get_codes.py"
-   python3 -c "
-   import json, re
-   codes = json.load(open('Exact School Name/codes.json'))
-   pattern = open('course_code_regex.txt').read().strip()
-   bad = [c for c in codes if not re.match(pattern, c)]
-   print(len(codes), 'codes,', len(bad), 'non-matching')
-   print(bad[:50])
-   print('dupes?', len(codes) != len(set(codes)))
-   "
-   ```
-
-   If codes legitimately contain characters outside the regex (e.g. a new
-   punctuation mark used by titles), propose extending
-   `course_code_regex.txt` to the user rather than silently stripping/altering
-   real course codes — this file is shared across all schools and the
-   `main.py` `$` end-marker constraint still applies (no literal `$` inside).
-
-6. **Build and validate the trie:**
-
-   ```
-   python3 main.py create-trie "Exact School Name"
+   ```sh
+   python3 main.py refresh "Exact School Name"
    python3 main.py validate-trie "Exact School Name"
    ```
 
-   `create-trie` asserts the gzipped trie is smaller than `codes.json` and
-   that the trie round-trips to the exact same set of codes; `validate-trie`
-   re-checks the regex and duplicate-free invariants from the on-disk trie.
+   If legitimate codes fail validation, report examples and propose a targeted
+   update to [course_code_regex.txt](../../../course_code_regex.txt). The trie
+   reserves the literal `$` for its end marker.
 
-7. Report final counts (total codes, any regex failures) to the user and stop
-   — don't add the school to `schools.json` or touch `README.md` unless asked.
+6. Report the source, coverage, and final code count. Leave changes to
+   `schools.json` and the README to the scope of the onboarding request.
 
 ## Notes
 

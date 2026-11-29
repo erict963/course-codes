@@ -1,57 +1,30 @@
-import json
-import requests
-import os
 import re
 
+import requests
 from bs4 import BeautifulSoup
-from time import sleep
-from urllib.parse import urlparse, parse_qs
 
-q = type('Quitter', (), {'__repr__': lambda self: quit()})()
-
-def retry(num_retries=3, delay=1, exceptions=(Exception, requests.RequestException, requests.ConnectionError, requests.Timeout)):
-    def decorator(func):
-        def wrapper(*args, **kwargs):
-            for i in range(num_retries):
-                try:
-                    return func(*args, **kwargs)
-                except exceptions as e:
-                    print(e)
-                    sleep(delay)
-                print(f'Retrying attempt {i+2}/{num_retries}')
-        return wrapper
-    return decorator
-
-s = requests.Session()
-s.headers.update({
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
-    'Accept-Language': 'en-US,en;q=0.9',
-})
+from scraper_http import request
 
 
-# https://catalog.jmu.edu/courses/
+def fetch_codes() -> list[str]:
+    s = requests.Session()
+    s.headers.update({
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
+        'Accept-Language': 'en-US,en;q=0.9',
+    })
 
-
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-
-r = s.get('https://catalog.jmu.edu/courses/')
-soup = BeautifulSoup(r.text, 'html.parser')
-hrefs = [a.get('href') for a in soup.find_all('a', href=re.compile(r'^/courses/[a-z]+/'))]
-hrefs = sorted(list(set(hrefs)))
-
-ret = []
-for i, href in enumerate(hrefs):
-    print(f'Processing {i+1}/{len(hrefs)}: {href}')
-    r = retry()(s.get)(f'https://catalog.jmu.edu{href}')
+    r = request(s, 'GET', 'https://catalog.jmu.edu/courses/')
     soup = BeautifulSoup(r.text, 'html.parser')
-    course_blocks = soup.find_all('div', class_='courseblock')
-    codes = [block.get('data-coursecode') for block in course_blocks]
-    ret.extend(codes)
+    hrefs = [a.get('href') for a in soup.find_all('a', href=re.compile(r'^/courses/[a-z]+/'))]
+    hrefs = sorted(list(set(hrefs)))
 
-ret = sorted(list(set(ret)))
+    ret = []
+    for i, href in enumerate(hrefs):
+        print(f'Processing {i+1}/{len(hrefs)}: {href}')
+        r = request(s, 'GET', f'https://catalog.jmu.edu{href}')
+        soup = BeautifulSoup(r.text, 'html.parser')
+        course_blocks = soup.find_all('div', class_='courseblock')
+        codes = [block.get('data-coursecode') for block in course_blocks]
+        ret.extend(codes)
 
-with open(os.path.join(SCRIPT_DIR, 'codes.json'), 'w', encoding='utf-8') as f:
-    json.dump(ret, f, indent=4, ensure_ascii=False)
-
-
-import code; code.interact(local=locals())
+    return ret

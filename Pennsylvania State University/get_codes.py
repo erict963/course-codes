@@ -1,71 +1,41 @@
-import json
-import requests
-import os
 import re
 
+import requests
 from bs4 import BeautifulSoup
-from time import sleep
-from urllib.parse import urlparse, parse_qs
 
-q = type('Quitter', (), {'__repr__': lambda self: quit()})()
+from scraper_http import request
 
-def retry(num_retries=3, delay=1, exceptions=(Exception, requests.RequestException, requests.ConnectionError, requests.Timeout)):
-    def decorator(func):
-        def wrapper(*args, **kwargs):
-            for i in range(num_retries):
-                try:
-                    return func(*args, **kwargs)
-                except exceptions as e:
-                    print(e)
-                    sleep(delay)
-                print(f'Retrying attempt {i+2}/{num_retries}')
-        return wrapper
-    return decorator
 
-s = requests.Session()
-s.headers.update({
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
-    'Accept-Language': 'en-US,en;q=0.9',
-})
+def fetch_codes() -> list[str]:
+    s = requests.Session()
+    s.headers.update({
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36',
+        'Accept-Language': 'en-US,en;q=0.9',
+    })
 
-# https://bulletins.psu.edu/university-course-descriptions/undergraduate/
-# https://bulletins.psu.edu/university-course-descriptions/graduate/
-
-START = 1
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-
-ret = []
-for level in ['undergraduate', 'graduate']:
-    r = s.get(f'https://bulletins.psu.edu/university-course-descriptions/{level}/')
-    soup = BeautifulSoup(r.text, 'html.parser')
-    links = soup.find_all('a', href=re.compile(r'^/university-course-descriptions'))
-
-    urls = [
-        f'https://bulletins.psu.edu{link["href"]}' for link in links
-        if link['href'].startswith(f'/university-course-descriptions/{level}/') and 'pdf' not in link['href']
-    ]
-
-    for i, url in enumerate(urls):
-        if i < START - 1:
-            print(f'Skipping URL {i+1}/{len(urls)}: {url}')
-            continue
-        print(f'**** Processing URL {i+1}/{len(urls)}: {url} ***')
-        # r = s.get(url)
-        r = retry()(s.get)(url)
+    ret = []
+    for level in ['undergraduate', 'graduate']:
+        r = request(s, 'GET', f'https://bulletins.psu.edu/university-course-descriptions/{level}/')
         soup = BeautifulSoup(r.text, 'html.parser')
-        codes = soup.find_all('div', class_='course_code')
-        codes = [code.text.replace('\n', ' ').strip() for code in codes]
-        ret.extend(codes)
+        links = soup.find_all('a', href=re.compile(r'^/university-course-descriptions'))
 
-        with open(os.path.join(SCRIPT_DIR, 'codes.json'), 'w', encoding='utf-8') as f:
-            json.dump(ret, f, indent=4, ensure_ascii=False)
+        urls = [
+            f'https://bulletins.psu.edu{link["href"]}' for link in links
+            if link['href'].startswith(f'/university-course-descriptions/{level}/') and 'pdf' not in link['href']
+        ]
 
-ret = sorted(list(set(ret)))
-ret = [re.sub(r'[-_]', '', x) for x in ret] # sub dashes and underscores with nothing
+        urls = sorted(set(urls))
+        if not urls:
+            raise ValueError(f"No subject pages found for {level}")
 
-with open(os.path.join(SCRIPT_DIR, 'codes.json'), 'w', encoding='utf-8') as f:
-    json.dump(ret, f, indent=4, ensure_ascii=False)
+        for i, url in enumerate(urls):
+            print(f'**** Processing URL {i+1}/{len(urls)}: {url} ***')
+            r = request(s, 'GET', url)
+            soup = BeautifulSoup(r.text, 'html.parser')
+            codes = soup.find_all('div', class_='course_code')
+            codes = [code.text.replace('\n', ' ').strip() for code in codes]
+            ret.extend(codes)
 
+    ret = [re.sub(r'[-_]', '', x) for x in ret] # sub dashes and underscores with nothing
 
-
-import code; code.interact(local=locals())
+    return ret
