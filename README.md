@@ -39,7 +39,9 @@ identical results leave the generated files untouched.
 
 `refresh-all` uses the school-directory discovery rules from `list-schools`
 and runs each directory containing a scraper. It continues after a school's
-failure and exits with a nonzero status if any school failed.
+failure and exits with a nonzero status if any school failed. Underscore-prefixed
+directories are excluded from the batch. Refresh Mercer explicitly with
+`python3 main.py refresh "_Mercer University"`.
 
 Coverage comes from the scraper. For term-based sources, the intended coverage
 is every offered term option for both undergraduate and graduate courses, with
