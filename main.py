@@ -8,6 +8,7 @@ import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import urlsplit
 
 with open('course_code_regex.txt', 'r', encoding='utf-8') as f:
     COURSE_CODE_REGEX = f.read().strip()
@@ -85,6 +86,66 @@ def list_schools():
         # skip directories that start with '.' or '_' and common non-school directories
         if os.path.isdir(x) and not x.startswith(('.', '_')) and x not in ('__pycache__', 'env', 'node_modules')
     )
+
+
+def validate_school_registry():
+    entries = json.loads(Path('canvas-urls.json').read_text(encoding='utf-8'))
+    if not isinstance(entries, list) or not entries:
+        raise ValueError('canvas-urls.json must contain a nonempty array.')
+
+    names = set()
+    rows = set()
+    for index, entry in enumerate(entries, start=1):
+        location = f'canvas-urls.json entry {index}'
+        if not isinstance(entry, dict) or entry.keys() != {'school', 'url'}:
+            raise ValueError(f'{location} must have exactly "school" and "url" fields.')
+        school, url = entry['school'], entry['url']
+        if (
+            not isinstance(school, str) or not school or school != ' '.join(school.split())
+            or school.startswith(('.', '_')) or '/' in school or '\\' in school
+        ):
+            raise ValueError(f'{location} must use a valid school folder name without a prefix.')
+        if not isinstance(url, str) or not url or url != url.strip():
+            raise ValueError(f'{location} must have a nonempty URL or // note.')
+        if url.startswith('//'):
+            if not url.startswith('// ') or not url[3:].strip():
+                raise ValueError(f'{location} must use "// " followed by note text.')
+        else:
+            parsed = urlsplit(url)
+            if (
+                not parsed.hostname or url != f'https://{parsed.hostname}'
+                or not re.fullmatch(r'[a-z0-9-]+(?:\.[a-z0-9-]+)+', parsed.hostname)
+            ):
+                raise ValueError(f'{location} must use a bare HTTPS Canvas origin.')
+        if (school, url) in rows:
+            raise ValueError(f'{location} duplicates the {school!r} entry for {url!r}.')
+        rows.add((school, url))
+        names.add(school)
+
+    active = list_schools()
+    disabled = [
+        folder.name for folder in Path('.').glob('_*')
+        if folder.is_dir() and any(
+            (folder / file).is_file()
+            for file in (COURSE_CODES_SCRIPT_NAME, COURSE_CODES_SCRIPT_OUTPUT_NAME, GZIP_TRIE_NAME)
+        )
+    ]
+    for folder in sorted([*active, *disabled]):
+        school = folder.removeprefix('_')
+        if school not in names:
+            raise ValueError(f'School folder {folder!r} must match a school in canvas-urls.json.')
+        if folder in disabled and school in active:
+            raise ValueError(f'Both {school!r} and {folder!r} exist. Keep one school folder.')
+    for school in active:
+        for file in (COURSE_CODES_SCRIPT_NAME, COURSE_CODES_SCRIPT_OUTPUT_NAME, GZIP_TRIE_NAME):
+            if not (Path(school) / file).is_file():
+                raise ValueError(f'Active school {school!r} is missing {file}.')
+
+    exported = json.loads(Path('schools.json').read_text(encoding='utf-8'))
+    if exported != active:
+        raise ValueError('schools.json differs from the active folders. Run python3 main.py list-schools > schools.json.')
+    print(f'Validated {len(active)} active schools, {len(disabled)} disabled schools and {len(names)} Canvas registry schools.')
+
 
 def create_school(school_name: str):
     os.makedirs(school_name, exist_ok=True)
@@ -345,6 +406,7 @@ def main():
     subparsers = parser.add_subparsers(dest='command')
 
     subparsers.add_parser('list-schools', help='List all schools with course code data.')
+    subparsers.add_parser('validate-schools', help='Validate the Canvas registry and generated school list.')
 
     create_school_parser = subparsers.add_parser('create-school', help='Create a new school.')
     create_school_parser.add_argument('school_name', type=str, help='Name of the school to create.')
@@ -372,6 +434,12 @@ def main():
     elif args.command == 'list-schools':
         schools = list_schools()
         print(json.dumps(schools, indent=2))
+    elif args.command == 'validate-schools':
+        try:
+            validate_school_registry()
+        except (OSError, ValueError) as error:
+            print(f'School registry validation failed: {error}', file=sys.stderr)
+            return 1
     elif args.command == 'validate-all':
         validate_all()
     elif args.command == 'refresh':

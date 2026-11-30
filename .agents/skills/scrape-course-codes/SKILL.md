@@ -10,7 +10,11 @@ Adds a new school's course-code scraper to this repo, following the existing
 
 ## Procedure
 
-1. **Create the school folder.**
+1. **Find the school in `canvas-urls.json` and create its folder.** This
+   registry is edited manually. If the school is missing, add a
+   `{"school": "...", "url": "..."}` row with its bare HTTPS Canvas origin.
+   Use a `// ` note when no Canvas origin is verified. Match the registry
+   name exactly in the folder.
 
    ```
    source env/bin/activate
@@ -58,7 +62,7 @@ catalog` or `catalog.<school>.edu`. Common platforms (see
      that function. Use the shared `scraper_http.request()` helper.
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.
-   - For term-based sources, discover the school's offered term options on
+   - For term-based sources, discover every offered term option on
      each run and include both undergraduate and graduate courses. Raise an
      error when a required page, term, or level cannot be fetched.
 
@@ -66,6 +70,8 @@ catalog` or `catalog.<school>.edu`. Common platforms (see
 
    ```sh
    python3 main.py refresh "Exact School Name"
+   python3 main.py list-schools > schools.json
+   python3 main.py validate-schools
    python3 main.py validate-trie "Exact School Name"
    ```
 
@@ -73,8 +79,9 @@ catalog` or `catalog.<school>.edu`. Common platforms (see
    update to [course_code_regex.txt](../../../course_code_regex.txt). The trie
    reserves the literal `$` for its end marker.
 
-6. Report the source, coverage, and final code count. Leave changes to
-   `schools.json` and the README to the scope of the onboarding request.
+6. Include the scraper, both artifacts, the generated `schools.json`, and
+   any manual Canvas registry changes in the same PR. Report the source,
+   coverage, and final code count.
 
 ## Notes
 
