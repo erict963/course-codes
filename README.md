@@ -8,21 +8,49 @@ pip install -r requirements.txt
 
 ## Development
 
-Steps to add a new school:
+`canvas-urls.json` is the manually maintained school and Canvas registry.
+Each row has a `school` and `url`. Use a bare HTTPS Canvas origin, with no
+trailing slash. Schools can have multiple origins. For a school without a
+verified Canvas origin, use a `// ` note in the `url` field. A registry entry
+can exist before its scraper is ready.
 
-0. Create a new folder with the exact name of the school (e.g., `New School Name`).
+`schools.json` is generated from active folders. CI checks that it matches
+the folders, every school folder matches a registry name, and active schools
+have valid course-code artifacts. Prefix a folder with `_` to exclude it
+from `schools.json`. Keep its Canvas entry under the unprefixed school name.
+The disabled folder can retain its `codes.json` and gzipped trie. Regenerate
+`schools.json` whenever active folders change.
+
+### Add a school
+
+1. Find the school in `canvas-urls.json` or add its entry manually. Use its
+   exact registry name for the folder.
 
    ```
    python3 main.py create-school "New School Name"
    ```
 
-1. Implement `fetch_codes() -> list[str]` in the school's `get_codes.py`. Put network requests inside the function and raise an error if the scrape fails. The shared refresh command writes the artifacts.
+2. Implement `fetch_codes() -> list[str]` in the school's `get_codes.py`. Put network requests inside the function and raise an error if the scrape fails. The shared refresh command writes the artifacts.
 
-2. Fetch and validate the codes, then generate both artifacts.
+3. Refresh the school, regenerate the active-school list, and run the checks.
 
-   ```
+   ```sh
    python3 main.py refresh "New School Name"
+   python3 main.py list-schools > schools.json
+   python3 main.py validate-schools
+   python3 main.py validate-trie "New School Name"
    ```
+
+   Include both artifacts, the scraper, and the updated registry files in
+   the same PR.
+
+### Canvas feed migration
+
+After this registry is published on `main`, point the Canvas consumers at
+[the course-codes Canvas feed](https://raw.githubusercontent.com/erict963/course-codes/refs/heads/main/canvas-urls.json).
+The feed uses the existing array of `{school, url}` records. Retire the
+standalone Canvas repository after the desktop importer, EduSaver backend,
+and EduSaver support link have switched.
 
 ## Refresh existing schools
 
