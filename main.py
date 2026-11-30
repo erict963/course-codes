@@ -95,6 +95,7 @@ def validate_school_registry():
 
     names = set()
     rows = set()
+    origins = {}
     for index, entry in enumerate(entries, start=1):
         location = f'canvas-urls.json entry {index}'
         if not isinstance(entry, dict) or entry.keys() != {'school', 'url'}:
@@ -119,6 +120,10 @@ def validate_school_registry():
                 raise ValueError(f'{location} must use a bare HTTPS Canvas origin.')
         if (school, url) in rows:
             raise ValueError(f'{location} duplicates the {school!r} entry for {url!r}.')
+        if not url.startswith('//'):
+            if url in origins:
+                raise ValueError(f'{location} repeats Canvas origin {url!r} from entry {origins[url]}.')
+            origins[url] = index
         rows.add((school, url))
         names.add(school)
 
