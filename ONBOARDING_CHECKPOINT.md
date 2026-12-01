@@ -10,8 +10,8 @@
 
 ## Progress
 
-- Completed: 5 of 114.
-- Next batch: ATA Career Education.
+- Completed: 6 of 114.
+- Next batch: Auburn University, Baylor University, and Bellevue College.
 
 ### School checklist
 
@@ -20,7 +20,7 @@
 - [x] Adelphi University — Adelphi University uses eCampus · [2026–27 undergraduate and graduate bulletin](https://catalog.adelphi.edu/content.php?catoid=41&navoid=2497) · 3,228 hyphenated codes across all 33 pages. Python Playwright refresh verified.
 - [x] American River College — American River College uses lrccd.instructure.com too · [2026–27 official catalog](https://arc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 2,616 codes from 90 program pages.
 - [x] Arizona State University — https://canvas.asu.edu · [Public Course Catalog Search](https://catalog.apps.asu.edu/catalog/courses) · 16,938 codes across all 71 terms.
-- [ ] ATA Career Education — https://atacollege.instructure.com
+- [x] ATA Career Education — https://atacollege.instructure.com · [Campus catalogs and supplements](https://www.ata.edu/disclosures/) · 253 unique codes across all five campuses.
 - [ ] Auburn University — https://auburn.instructure.com
 - [ ] Baylor University — https://baylor.instructure.com
 - [ ] Bellevue College — https://bc.instructure.com
