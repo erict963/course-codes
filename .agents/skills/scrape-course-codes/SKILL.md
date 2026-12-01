@@ -40,12 +40,16 @@ Adds a new school's course-code scraper to this repo, following the existing
    returned codes and pagination with Chrome. If direct HTTP returns a challenge,
    an empty body, or a different payload, check for a public API or official
    catalog download and verify its coverage against the browser. Record the
-   difference if a source only works in Chrome so the refresh can account for it.
+   difference if a source only works in Chrome. Prefer `requests` whenever it
+   returns the complete catalog. Use Python Playwright for sources that require
+   browser execution and lack an equivalent public HTTP source. Verify a live
+   refresh and document any browser installation steps.
 
 4. **Write `get_codes.py`** using the shared template in
    [./references/script-template.py](./references/script-template.py):
    - Expose `fetch_codes() -> list[str]` and perform network requests inside
-     that function. Use the shared `scraper_http.request()` helper.
+     that function. Use the shared `scraper_http.request()` helper for direct
+     HTTP requests.
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.
    - For term-based sources, discover every offered term option on

@@ -65,7 +65,7 @@ multiple Canvas origins. Consider one record per unique origin with a
 
 ```json
 [
-  {"url": "https://canvas.pitt.edu", "schools": ["University Of Pittsburgh"]},
+  { "url": "https://canvas.pitt.edu", "schools": ["University Of Pittsburgh"] },
   {
     "url": "https://pittprofessional.instructure.com",
     "schools": ["University Of Pittsburgh"],
@@ -97,7 +97,11 @@ failure and exits with a nonzero status if any school failed. Underscore-prefixe
 directories are excluded from the batch. Refresh Mercer explicitly with
 `python3 main.py refresh "_Mercer University"`.
 
-Refreshing A.T. Still University uses Python Playwright. After installing
+Scrapers prefer `requests` when direct HTTP returns the complete catalog.
+Use Python Playwright when the catalog requires browser execution and has
+no equivalent public HTTP source.
+
+Some schools use Python Playwright. After installing
 `requirements.txt`, run `python3 -m playwright install chromium --no-shell`
 once to install the browser.
 
