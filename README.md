@@ -97,6 +97,10 @@ failure and exits with a nonzero status if any school failed. Underscore-prefixe
 directories are excluded from the batch. Refresh Mercer explicitly with
 `python3 main.py refresh "_Mercer University"`.
 
+Refreshing A.T. Still University uses Python Playwright. After installing
+`requirements.txt`, run `python3 -m playwright install chromium --no-shell`
+once to install the browser.
+
 Coverage comes from the scraper. For term-based sources, the intended coverage
 is every offered term option for both undergraduate and graduate courses, with
 terms discovered from the source each run. UCLA uses the Registrar’s current course

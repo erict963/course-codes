@@ -10,13 +10,13 @@
 
 ## Progress
 
-- Completed: 1 of 114.
+- Completed: 2 of 114.
 - Next batch: American River College, Arizona State University, and ATA Career Education.
-- Blockers: ATSU's course-description index returns an empty challenge response. Adelphi needs confirmation of its course-code format.
+- Blockers: Adelphi needs confirmation of its course-code format.
 
 ### School checklist
 
-- [ ] A.T. Still University — https://atsu.instructure.com · [2026–27 Course Descriptions](https://catalog.atsu.edu/content.php?catoid=29&navoid=1604) · Catalog coverage pending.
+- [x] A.T. Still University — https://atsu.instructure.com · [2026–27 course descriptions](https://catalog.atsu.edu/content.php?catoid=29&navoid=1604) · 922 codes across all 10 pages. Python Playwright refresh verified.
 - [x] Abilene Christian University — https://aculearning.instructure.com · [Public Banner catalog](https://banner.acu.edu:4445/pls/ssbprod/bwckctlg.p_disp_cat_term_date) · 4,050 codes across 65 terms.
 - [ ] Adelphi University — Adelphi University uses eCampus · **Needs human verification** · [Course detail](https://www.adelphi.edu/academics/course-tools/course-search/?num=0201500001&sem=27%2F02) shows `ACC-500` and section `0201-500-001`. Proposed output: `ACC 500` if the department code is the identifier students use, or `0201 500 FINANCIAL ACCOUNTING` if the numeric code is required.
 - [ ] American River College — American River College uses lrccd.instructure.com too
