@@ -52,6 +52,26 @@ The feed uses the existing array of `{school, url}` records. Retire the
 standalone Canvas repository after the desktop importer, EduSaver backend,
 and EduSaver support link have switched.
 
+**TODO:** Support the many-to-many relationship between schools and Canvas
+origins. A Canvas origin can serve multiple schools, and a school can use
+multiple Canvas origins. Consider one record per unique origin with a
+`schools` array, and coordinate the feed change with existing consumers.
+
+```json
+[
+  {"url": "https://canvas.pitt.edu", "schools": ["University Of Pittsburgh"]},
+  {
+    "url": "https://pittprofessional.instructure.com",
+    "schools": ["University Of Pittsburgh"],
+    "label": "Pitt Professional"
+  },
+  {
+    "url": "https://lrccd.instructure.com",
+    "schools": ["Sacramento City College", "Cosumnes River College", "American River College"]
+  }
+]
+```
+
 ## Refresh existing schools
 
 ```sh
