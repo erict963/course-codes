@@ -10,15 +10,15 @@
 
 ## Progress
 
-- Completed: 3 of 114.
-- Next batch: American River College, Arizona State University, and ATA Career Education.
+- Completed: 4 of 114.
+- Next batch: Arizona State University and ATA Career Education.
 
 ### School checklist
 
 - [x] A.T. Still University — https://atsu.instructure.com · [2026–27 course descriptions](https://catalog.atsu.edu/content.php?catoid=29&navoid=1604) · 922 codes across all 10 pages. Python Playwright refresh verified.
 - [x] Abilene Christian University — https://aculearning.instructure.com · [Public Banner catalog](https://banner.acu.edu:4445/pls/ssbprod/bwckctlg.p_disp_cat_term_date) · 4,050 codes across 65 terms.
 - [x] Adelphi University — Adelphi University uses eCampus · [2026–27 undergraduate and graduate bulletin](https://catalog.adelphi.edu/content.php?catoid=41&navoid=2497) · 3,228 hyphenated codes across all 33 pages. Python Playwright refresh verified.
-- [ ] American River College — American River College uses lrccd.instructure.com too
+- [x] American River College — American River College uses lrccd.instructure.com too · [2026–27 official catalog](https://arc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 2,616 codes from 90 program pages.
 - [ ] Arizona State University — https://canvas.asu.edu
 - [ ] ATA Career Education — https://atacollege.instructure.com
 - [ ] Auburn University — https://auburn.instructure.com
