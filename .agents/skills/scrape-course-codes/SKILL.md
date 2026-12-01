@@ -48,7 +48,7 @@ Adds a new school's course-code scraper to this repo, following the existing
 4. **Write `get_codes.py`** using the shared template in
    [./references/script-template.py](./references/script-template.py):
    - Expose `fetch_codes() -> list[str]` and perform network requests inside
-     that function. Use the shared `scraper_http.request()` helper for direct
+     that function. Use the shared `_common.scraper_http.request()` helper for direct
      HTTP requests.
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.

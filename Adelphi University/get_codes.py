@@ -2,7 +2,7 @@
 
 import re
 
-from acalog_catalog import fetch_course_identifiers
+from _common.acalog_catalog import fetch_course_identifiers
 
 # The bulletin sometimes omits or mistypes parentheses around the department ID.
 COURSE_IDENTIFIER = re.compile(r'([A-Z0-9&.]+) \(?[A-Z0-9]+[()]? ([A-Z0-9.-]+)')

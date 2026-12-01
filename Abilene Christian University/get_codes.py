@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
 
-from scraper_http import request
+from _common.scraper_http import request
 
 CATALOG_URL = 'https://banner.acu.edu:4445/pls/ssbprod/bwckctlg.p_disp_cat_term_date'
 SUBJECTS_PER_REQUEST = 24
