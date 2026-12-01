@@ -30,7 +30,13 @@ The disabled folder can retain its `codes.json` and gzipped trie. Regenerate
    python3 main.py create-school "New School Name"
    ```
 
-2. Implement `fetch_codes() -> list[str]` in the school's `get_codes.py`. Put network requests inside the function and raise an error if the scrape fails. The shared refresh command writes the artifacts.
+2. Open the public catalog in Chrome and inspect DevTools → **Network** while
+   loading listings, changing filters, and advancing pages. Verify the data
+   source before implementing `fetch_codes() -> list[str]` in the school's
+   `get_codes.py`. Put network requests inside the function and raise an error
+   if the scrape fails. The shared refresh command writes the artifacts.
+   See the [scraper skill](.agents/skills/scrape-course-codes/SKILL.md) for the
+   source discovery workflow.
 
 3. Refresh the school, regenerate the active-school list, and run the checks.
 
