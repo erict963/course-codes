@@ -7,6 +7,7 @@
 - Use `<DEPT> <COURSE_NUMBER>` when that is the school's standard format. For opaque official codes, propose appending a human-readable title or description using `<CODE> <TITLE OR DESCRIPTION>`. Rutgers is an example with `01:050:265 AM EXPER FILM&VIDEO`.
 - If official codes are opaque or contain characters disallowed by `course_code_regex.txt`, mark the school **Needs human verification** in the checklist. Record a representative official code and the proposed output or regex change. Leave the box unchecked and wait for human verification before implementing that school's scraper or changing the regex.
 - Stop at a commit boundary when possible. Record progress concisely here. Check off each school and append its public catalog URL and code count in that school's commit. Keep the next batch and any blockers to one line each.
+- For each new batch, delegate to one Codex subagent with `fork_turns="none"` on the same repository and onboarding branch. Give it a short prompt to read this checkpoint and the scrape-course-codes skill, then onboard the next batch one school at a time. Wait for its report and verify the commits and checkpoint in the parent chat. If subagents are unavailable, use a fresh Codex chat with the same prompt.
 - Rebuild the remaining list from the unique school names in `canvas-urls.json`, excluding names in `schools.json` and schools with underscore-prefixed directories. Include entries with URL notes. Count Pittsburgh once.
 
 ## Progress
