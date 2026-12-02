@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 7 of 114.
-- Next batch: Baylor University, Bellevue College, and Boston College.
+- Completed: 8 of 114.
+- Next batch: Bellevue College, Boston College, and California Polytechnic State University, Pomona.
 
 ### School checklist
 
@@ -25,7 +25,7 @@
 - [x] Arizona State University — https://canvas.asu.edu · [Public Course Catalog Search](https://catalog.apps.asu.edu/catalog/courses) · 16,938 codes across all 71 terms.
 - [x] ATA Career Education — https://atacollege.instructure.com · [Campus catalogs and supplements](https://www.ata.edu/disclosures/) · 253 unique codes across all five campuses.
 - [x] Auburn University — https://auburn.instructure.com · [2026–27 Bulletin](https://bulletin.auburn.edu/coursesofinstruction/) · 7,403 codes across 163 subjects, including Auburn instructional sites. Auburn University at Montgomery is a separately accredited institution.
-- [ ] Baylor University — https://baylor.instructure.com
+- [x] Baylor University — https://baylor.instructure.com · [2026–27 public course search](https://catalog.baylor.edu/course-search/) · 6,935 codes across all five catalogs, with off-campus program coverage verified. Python Playwright refresh verified.
 - [ ] Bellevue College — https://bc.instructure.com
 - [ ] Boston College — https://bostoncollege.instructure.com
 - [ ] California Polytechnic State University, Pomona — https://canvas.calpoly.edu
