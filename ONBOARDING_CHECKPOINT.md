@@ -3,6 +3,7 @@
 - Use one onboarding branch and one draft PR. Finish one school at a time and make one commit per school, without `Co-authored-by` trailers.
 - Start with up to three schools per session. Adjust based on Codex usage and give complex catalogs their own sessions. Stop early if you're nearing the usage limit or a source is taking longer than expected.
 - For each school, verify public catalog coverage, refresh the generated artifacts, update `schools.json`, and run registry and trie validation before committing.
+- For schools with multiple campuses, verify coverage against the official campus list and include separate campus catalogs and course catalog supplements where published.
 - Use `<DEPT> <COURSE_NUMBER>` when that is the school's standard format. For opaque official codes, propose appending a human-readable title or description using `<CODE> <TITLE OR DESCRIPTION>`. Rutgers is an example with `01:050:265 AM EXPER FILM&VIDEO`.
 - If official codes are opaque or contain characters disallowed by `course_code_regex.txt`, mark the school **Needs human verification** in the checklist. Record a representative official code and the proposed output or regex change. Leave the box unchecked and wait for human verification before implementing that school's scraper or changing the regex.
 - Stop at a commit boundary when possible. Record progress concisely here. Check off each school and append its public catalog URL and code count in that school's commit. Keep the next batch and any blockers to one line each.

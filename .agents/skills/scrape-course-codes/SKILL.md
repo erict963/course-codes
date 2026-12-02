@@ -29,6 +29,10 @@ Adds a new school's course-code scraper to this repo, following the existing
    student would. Open a subject, change a term or level when offered, and
    advance a page. Check **Fetch/XHR** for data requests and **Doc** for
    server-rendered pages and form submissions.
+   For schools with multiple locations, check the school's official campus list
+   and compare it with the catalog's scope. If the school publishes separate
+   campus catalogs, include each campus catalog and any supplements that update
+   course offerings. Verify coverage for each campus before deduplicating codes.
 
 3. **Verify the source and response before writing code.** Find a known course
    code in the Network request's **Response**. Inspect **Headers** and **Payload**

@@ -109,6 +109,9 @@ Coverage comes from the scraper. For term-based sources, the intended coverage
 is every offered term option for both undergraduate and graduate courses, with
 terms discovered from the source each run. UCLA uses the Registrar’s current course
 descriptions across course levels.
+For schools with multiple campuses, verify that the source covers every campus
+listed by the school. Where catalogs are published separately, combine all campus
+catalogs and course catalog supplements into the school's code list.
 
 ## Helpers
 
