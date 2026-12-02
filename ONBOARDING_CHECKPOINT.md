@@ -2,6 +2,7 @@
 
 - Use one onboarding branch and one draft PR. Finish one school at a time and make one commit per school, without `Co-authored-by` trailers.
 - Start with up to three schools per session. Adjust based on Codex usage and give complex catalogs their own sessions. Stop early if you're nearing the usage limit or a source is taking longer than expected.
+- Use Chrome first for each school. Start from the school's official website, open its public course catalog, and use Chrome DevTools → Network to inspect how course listings load. Try direct HTTP requests after that inspection. If Chrome is unavailable, record that limitation before relying on fallback results or marking catalog access blocked.
 - For each school, verify public catalog coverage, refresh the generated artifacts, update `schools.json`, and run registry and trie validation before committing.
 - For schools with multiple campuses, verify coverage against the official campus list and include separate campus catalogs and course catalog supplements where published.
 - Use `<DEPT> <COURSE_NUMBER>` when that is the school's standard format. For opaque official codes, propose appending a human-readable title or description using `<CODE> <TITLE OR DESCRIPTION>`. Rutgers is an example with `01:050:265 AM EXPER FILM&VIDEO`.
