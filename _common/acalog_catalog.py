@@ -6,7 +6,6 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import Page, sync_playwright
 
 COURSE_LINK = 'a[href*="preview_course_nopop.php"]'
-INDEX_LINK = 'a.navbar:text-is("Course Descriptions")'
 
 
 def fetch_page(browser_page: Page, url: str, ready: str) -> BeautifulSoup:
@@ -15,18 +14,28 @@ def fetch_page(browser_page: Page, url: str, ready: str) -> BeautifulSoup:
     return BeautifulSoup(browser_page.content(), 'html.parser')
 
 
-def fetch_course_identifiers(catalog_url: str) -> list[str]:
+def fetch_course_identifiers(
+    catalog_url: str,
+    *,
+    index_label: str = 'Course Descriptions',
+    course_link: str = COURSE_LINK,
+) -> list[str]:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(channel='chromium')
         try:
-            return fetch_catalog(browser.new_page(), catalog_url)
+            return fetch_catalog(browser.new_page(), catalog_url, index_label, course_link)
         finally:
             browser.close()
 
 
-def fetch_catalog(browser_page: Page, catalog_url: str) -> list[str]:
-    home = fetch_page(browser_page, catalog_url, INDEX_LINK)
-    index = home.find('a', class_='navbar', string='Course Descriptions')
+def fetch_catalog(
+    browser_page: Page,
+    catalog_url: str,
+    index_label: str = 'Course Descriptions',
+    course_link: str = COURSE_LINK,
+) -> list[str]:
+    home = fetch_page(browser_page, catalog_url, f'a.navbar:text-is("{index_label}")')
+    index = home.find('a', class_='navbar', string=index_label)
     if index is None:
         raise ValueError(f'No course-description link on {catalog_url}.')
     index_url = urljoin(catalog_url, index['href'])
@@ -37,8 +46,8 @@ def fetch_catalog(browser_page: Page, catalog_url: str) -> list[str]:
     while pages.keys() - visited:
         number = min(pages.keys() - visited)
         url = pages[number]
-        page = fetch_page(browser_page, url, COURSE_LINK)
-        links = page.select(COURSE_LINK)
+        page = fetch_page(browser_page, url, course_link)
+        links = page.select(course_link)
         if not links:
             raise ValueError(f'No courses found at {url}.')
         page_codes = set()
