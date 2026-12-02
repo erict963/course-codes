@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 6 of 114.
-- Next batch: Auburn University, Baylor University, and Bellevue College.
+- Completed: 7 of 114.
+- Next batch: Baylor University, Bellevue College, and Boston College.
 
 ### School checklist
 
@@ -24,7 +24,7 @@
 - [x] American River College — American River College uses lrccd.instructure.com too · [2026–27 official catalog](https://arc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 2,616 codes from 90 program pages.
 - [x] Arizona State University — https://canvas.asu.edu · [Public Course Catalog Search](https://catalog.apps.asu.edu/catalog/courses) · 16,938 codes across all 71 terms.
 - [x] ATA Career Education — https://atacollege.instructure.com · [Campus catalogs and supplements](https://www.ata.edu/disclosures/) · 253 unique codes across all five campuses.
-- [ ] Auburn University — https://auburn.instructure.com
+- [x] Auburn University — https://auburn.instructure.com · [2026–27 Bulletin](https://bulletin.auburn.edu/coursesofinstruction/) · 7,403 codes across 163 subjects, including Auburn instructional sites. Auburn University at Montgomery is a separately accredited institution.
 - [ ] Baylor University — https://baylor.instructure.com
 - [ ] Bellevue College — https://bc.instructure.com
 - [ ] Boston College — https://bostoncollege.instructure.com
