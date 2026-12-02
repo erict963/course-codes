@@ -1,0 +1,134 @@
+# School onboarding checkpoint
+
+- Use one onboarding branch and one draft PR. Finish one school at a time and make one commit per school, without `Co-authored-by` trailers.
+- Start with up to three schools per session. Adjust based on Codex usage and give complex catalogs their own sessions. Stop early if you're nearing the usage limit or a source is taking longer than expected.
+- Use Chrome first for each school. Start from the school's official website, open its public course catalog, and use Chrome DevTools → Network to inspect how course listings load. Try direct HTTP requests after that inspection. If Chrome is unavailable, record that limitation before relying on fallback results or marking catalog access blocked.
+- For each school, verify public catalog coverage, refresh the generated artifacts, update `schools.json`, and run registry and trie validation before committing.
+- For schools with multiple campuses, verify coverage against the official campus list and include separate campus catalogs and course catalog supplements where published.
+- Use `<DEPT> <COURSE_NUMBER>` when that is the school's standard format. For opaque official codes, propose appending a human-readable title or description using `<CODE> <TITLE OR DESCRIPTION>`. Rutgers is an example with `01:050:265 AM EXPER FILM&VIDEO`.
+- If official codes are opaque or contain characters disallowed by `course_code_regex.txt`, mark the school **Needs human verification** in the checklist. Record a representative official code and the proposed output or regex change. Leave the box unchecked and wait for human verification before implementing that school's scraper or changing the regex.
+- Stop at a commit boundary when possible. Record progress concisely here. Check off each school and append its public catalog URL and code count in that school's commit. Keep the next batch and any blockers to one line each.
+- For each new batch, delegate to one Codex subagent with `fork_turns="none"` on the same repository and onboarding branch. Give it a short prompt to read this checkpoint and the scrape-course-codes skill, then onboard the next batch one school at a time. Wait for its report and verify the commits and checkpoint in the parent chat. If subagents are unavailable, use a fresh Codex chat with the same prompt.
+- Rebuild the remaining list from the unique school names in `canvas-urls.json`, excluding names in `schools.json` and schools with underscore-prefixed directories. Include entries with URL notes. Count Pittsburgh once.
+
+## Progress
+
+- Completed: 9 of 114.
+- Next batch: Boston College, Cal Poly Pomona, and Cal Poly San Luis Obispo.
+
+### School checklist
+
+- [x] A.T. Still University — https://atsu.instructure.com · [2026–27 course descriptions](https://catalog.atsu.edu/content.php?catoid=29&navoid=1604) · 922 codes across all 10 pages. Python Playwright refresh verified.
+- [x] Abilene Christian University — https://aculearning.instructure.com · [Public Banner catalog](https://banner.acu.edu:4445/pls/ssbprod/bwckctlg.p_disp_cat_term_date) · 4,050 codes across 65 terms.
+- [x] Adelphi University — Adelphi University uses eCampus · [2026–27 undergraduate and graduate bulletin](https://catalog.adelphi.edu/content.php?catoid=41&navoid=2497) · 3,228 hyphenated codes across all 33 pages. Python Playwright refresh verified.
+- [x] American River College — American River College uses lrccd.instructure.com too · [2026–27 official catalog](https://arc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 2,616 codes from 90 program pages.
+- [x] Arizona State University — https://canvas.asu.edu · [Public Course Catalog Search](https://catalog.apps.asu.edu/catalog/courses) · 16,938 codes across all 71 terms.
+- [x] ATA Career Education — https://atacollege.instructure.com · [Campus catalogs and supplements](https://www.ata.edu/disclosures/) · 253 unique codes across all five campuses.
+- [x] Auburn University — https://auburn.instructure.com · [2026–27 Bulletin](https://bulletin.auburn.edu/coursesofinstruction/) · 7,403 codes across 163 subjects, including Auburn instructional sites. Auburn University at Montgomery is a separately accredited institution.
+- [x] Baylor University — https://baylor.instructure.com · [2026–27 public course search](https://catalog.baylor.edu/course-search/) · 6,935 codes across all five catalogs, with off-campus program coverage verified. Python Playwright refresh verified.
+- [x] Bellevue College — https://bc.instructure.com · [2026–27 course catalog](https://catalog.bellevuecollege.edu/content.php?catoid=16&navoid=1106) · 1,807 codes across all 19 pages. Python Playwright refresh verified. Course codes omit the catalog’s performance-class asterisk.
+- [ ] Boston College — https://bostoncollege.instructure.com
+- [ ] California Polytechnic State University, Pomona — https://canvas.calpoly.edu
+- [ ] California Polytechnic State University, San Luis Obispo — California Polytechnic State University, San Luis Obispo uses canvas.calpoly.edu too
+- [ ] California State University, Chico — https://canvas.csuchico.edu
+- [ ] California State University, Fullerton — https://canvas.fullerton.edu
+- [ ] California State University, Long Beach — https://csulb.instructure.com
+- [ ] California State University, Los Angeles — https://calstatelapage.instructure.com
+- [ ] California State University, Northridge — https://canvas.csun.edu
+- [ ] California State University, Sacramento — https://csus.instructure.com
+- [ ] Case Western Reserve University — https://canvas.case.edu
+- [ ] City College Of San Francisco — https://ccsf.instructure.com
+- [ ] Clemson University — https://clemson.instructure.com
+- [ ] Coastline College — https://coastdistrict.instructure.com
+- [ ] Colorado School Of Mines — https://elearning.mines.edu
+- [ ] Colorado State University Fort Collins — https://colostate.instructure.com
+- [ ] Cosumnes River College — Cosumnes River College uses lrccd.instructure.com too
+- [ ] CUNY Borough Of Manhattan Community College — CUNY Borough Of Manhattan Community College uses d2l brightspace
+- [ ] Cypress College — https://cypresscollege.instructure.com
+- [ ] De Anza College — https://deanza.instructure.com
+- [ ] East Carolina University — https://ecu.instructure.com
+- [ ] Fairleigh Dickinson University — Fairleigh Dickinson University uses blackboard
+- [ ] Florida International University — https://fiu.instructure.com
+- [ ] Florida State University — https://fsu.instructure.com
+- [ ] George Mason University — https://canvas.gmu.edu
+- [ ] Georgia Institute Of Technology — https://gatech.instructure.com
+- [ ] Glendale Community College — https://gcc.instructure.com
+- [ ] Highline College — https://canvas.highline.edu
+- [ ] Houston Community College — https://eagleonline.hccs.edu
+- [ ] Howard Community College — https://howardcc.instructure.com
+- [ ] Imperial Valley College — https://imperial.instructure.com
+- [ ] Indiana University — https://iu.instructure.com
+- [ ] Iowa State University — https://iastate.instructure.com
+- [ ] Irvine Valley College — https://canvas.socccd.edu
+- [ ] Kent State University — https://kentlearns.instructure.com
+- [ ] Lake-Sumter State College — https://lssc.instructure.com
+- [ ] Lone Star College — Lone Star College uses D2L Brightspace
+- [ ] Los Angeles Valley College — https://ilearn.laccd.edu
+- [ ] Louisiana State University — https://lsu.instructure.com
+- [ ] Loyola Marymount University — Loyola Marymount University uses brightspace
+- [ ] Miami University — https://miamioh.instructure.com
+- [ ] Michigan Technological University — https://mtu.instructure.com
+- [ ] Middlesex Community College — https://middlesexcc.instructure.com
+- [ ] Montclair State University — https://montclair.instructure.com
+- [ ] Moorpark College — https://vcccd.instructure.com
+- [ ] New York Institute Of Technology — https://nyit.instructure.com
+- [ ] Northeastern University — https://northeastern.instructure.com
+- [ ] Northern Virginia Community College — https://nvcc.instructure.com
+- [ ] Nova Southeastern University — https://nsu.instructure.com
+- [ ] Pasadena City College — https://canvas.pasadena.edu
+- [ ] Prairie View A&M University — https://ecourses.pvamu.edu
+- [ ] Purdue University — https://purdue.instructure.com
+- [ ] Ramapo College Of New Jersey — https://ramapo.instructure.com
+- [ ] Rowan University — https://canvas.rowan.edu
+- [ ] Sacramento City College — https://lrccd.instructure.com
+- [ ] Saint Joseph's University — https://sju.instructure.com
+- [ ] Saint Peter's University — Saint Peter's University uses blackboard
+- [ ] Salt Lake Community College — https://slcc.instructure.com
+- [ ] San Diego State University — https://sdsu.instructure.com
+- [ ] San Jose State University — https://sjsu.instructure.com
+- [ ] Seton Hall University — https://setonhall.instructure.com
+- [ ] South Louisiana Community College — https://solacc.instructure.com
+- [ ] Southeastern Louisiana University — https://southeastern.instructure.com
+- [ ] Southern Methodist University — https://smucommons.instructure.com
+- [ ] St. John's University — https://stjohnschs.instructure.com
+- [ ] Stevens Institute Of Technology — Stevens Institute Of Technology too hard to find
+- [ ] Tarrant County College — https://canvas.tccd.edu
+- [ ] Temple University — https://canvas.temple.edu
+- [ ] Texas Tech University — https://texastech.instructure.com
+- [ ] University Of Alabama — https://uab.instructure.com
+- [ ] University Of Alabama, Huntsville — https://uah.instructure.com
+- [ ] University Of Arizona — University of Arizona uses d2l brightspace
+- [ ] University Of California, Berkeley — https://ucberkeley.instructure.com
+- [ ] University Of California, Davis — https://canvas.ucdavis.edu
+- [ ] University Of California, Irvine — https://canvas.eee.uci.edu
+- [ ] University Of California, Riverside — https://elearn.ucr.edu
+- [ ] University Of California, San Diego — https://canvas.ucsd.edu
+- [ ] University Of California, Santa Barbara — https://ucsb.instructure.com
+- [ ] University Of California, Santa Cruz — https://canvas.ucsc.edu
+- [ ] University Of Central Florida — https://webcourses.ucf.edu
+- [ ] University Of Cincinnati, Main Campus — https://uc.instructure.com
+- [ ] University Of Delaware — https://udel.instructure.com
+- [ ] University Of Georgia — https://uga.instructure.com
+- [ ] University Of Houston — https://canvas.uh.edu
+- [ ] University Of Kansas — https://canvas.ku.edu
+- [ ] University Of Kentucky — https://uk.instructure.com
+- [ ] University Of Maryland, College Park — https://umd.instructure.com
+- [ ] University Of Massachusetts, Boston — https://umassboston.instructure.com
+- [ ] University Of Miami — https://miami.instructure.com
+- [ ] University Of Michigan — https://umich.instructure.com
+- [ ] University Of Michigan, Dearborn — https://canvas.umd.umich.edu
+- [ ] University Of Minnesota-Twin Cities — https://canvas.umn.edu
+- [ ] University Of Nebraska, Lincoln — https://canvas.unl.edu
+- [ ] University Of Nevada, Las Vegas — https://unlv.instructure.com
+- [ ] University Of New Haven — https://newhaven.instructure.com
+- [ ] University Of North Texas — https://unt.instructure.com
+- [ ] University Of Oregon — https://canvas.uoregon.edu
+- [ ] University Of Pennsylvania — https://canvas.upenn.edu
+- [ ] University Of Pittsburgh — https://pittprofessional.instructure.com · https://canvas.pitt.edu
+- [ ] University Of Southern California — https://usc.instructure.com
+- [ ] University Of Texas — https://utexas.instructure.com
+- [ ] University Of Texas, Dallas — https://utdallas.instructure.com
+- [ ] University Of Utah — https://utah.instructure.com
+- [ ] University Of Washington — https://canvas.uw.edu
+- [ ] Virginia Commonwealth University — https://virginiacommonwealth.instructure.com
+- [ ] Virginia Tech — https://canvas.vt.edu
