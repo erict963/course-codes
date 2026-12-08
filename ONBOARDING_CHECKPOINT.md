@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 11 of 114.
-- Next batch: Cal Poly San Luis Obispo.
+- Next batch: Cal State Chico, Cal State Fullerton, and Cal State Long Beach.
 
 ### School checklist
 
@@ -29,7 +29,7 @@
 - [x] Bellevue College — https://bc.instructure.com · [2026–27 course catalog](https://catalog.bellevuecollege.edu/content.php?catoid=16&navoid=1106) · 1,807 codes across all 19 pages. Python Playwright refresh verified. Course codes omit the catalog’s performance-class asterisk.
 - [x] Boston College — https://bostoncollege.instructure.com · [Public University Catalog](https://www.bc.edu/bc-web/academics/sites/university-catalog/courses.html) · 3,845 codes across all three published terms and four academic campuses.
 - [x] California Polytechnic State University, Pomona — https://canvas.cpp.edu · [2026–27 Index of Courses](https://catalog.cpp.edu/content.php?catoid=78&navoid=7093) · 4,829 codes across all 49 pages, including off-campus credential courses. Python Playwright refresh verified.
-- [ ] California Polytechnic State University, San Luis Obispo — California Polytechnic State University, San Luis Obispo uses canvas.calpoly.edu too
+- [ ] California Polytechnic State University, San Luis Obispo — **Needs human verification**. [2026–28 course catalog](https://catalog.calpoly.edu/courses/) and [catalog updates](https://catalog.calpoly.edu/about/updates/) · Confirm splitting the supplement’s `ARCE/ARCH 3382` into `ARCE 3382` and `ARCH 3382` under the existing regex. Verified Canvas origin: https://canvas.calpoly.edu.
 - [ ] California State University, Chico — https://canvas.csuchico.edu
 - [ ] California State University, Fullerton — https://canvas.fullerton.edu
 - [ ] California State University, Long Beach — https://csulb.instructure.com
