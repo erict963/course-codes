@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 15 of 114.
-- Next batch: Cal State Los Angeles, Cal State Northridge, and Cal State Sacramento.
+- Completed: 16 of 114.
+- Next batch: Cal State Northridge and Cal State Sacramento.
 
 ### School checklist
 
@@ -33,7 +33,7 @@
 - [x] California State University, Chico — https://canvas.csuchico.edu · [2026–27 University Catalog](https://catalog.csuchico.edu/courses/) · 3,576 codes across 113 subjects. The catalog covers Chico State’s [main campus](https://www.wscuc.org/institutions/california-state-university-chico/). Python Playwright refresh verified with installed Google Chrome.
 - [x] California State University, Fullerton — https://canvas.fullerton.edu · [2026–27 University Catalog](https://catalog.fullerton.edu/content.php?catoid=101&navoid=15189) · 3,849 codes across all 39 pages. Verified off-site coverage against the [accredited locations](https://www.wscuc.org/institutions/california-state-university-fullerton/) and [Urban Learning courses](https://ed.fullerton.edu/urban-learning/plan-and-prepare/). [Irvine Center closed in 2021](https://news.fullerton.edu/2021/01/irvine-center-to-close-in-june-2021/). Python Playwright refresh verified.
 - [x] California State University, Long Beach — https://csulb.instructure.com · [2026–27 University Catalog](https://csulb.catalog.acalog.com/content.php?catoid=12&navoid=1405) · 6,003 codes across all 61 pages. Checked [off-site locations](https://www.wscuc.org/institutions/california-state-university-long-beach/), including the nursing clinical partners and the Sonoma State and Channel Islands social work cohorts. Python Playwright refresh verified.
-- [ ] California State University, Los Angeles — https://calstatelapage.instructure.com
+- [x] California State University, Los Angeles — https://calstatelapage.instructure.com · [2026–27 University Catalog](https://ecatalog.calstatela.edu/content.php?catoid=77&navoid=11994) and [Downtown Paralegal Studies](https://www.calstatela.edu/dtla/paralegal-studies-certificate-program-downtown-la) · 4,958 unique codes across 50 catalog pages and the Downtown listing. Checked [accredited locations](https://www.wscuc.org/institutions/california-state-university-los-angeles/) and [prison degree sites](https://www.calstatela.edu/pgi/pgi-background). Python Playwright refresh verified.
 - [ ] California State University, Northridge — https://canvas.csun.edu
 - [ ] California State University, Sacramento — https://csus.instructure.com
 - [ ] Case Western Reserve University — https://canvas.case.edu
