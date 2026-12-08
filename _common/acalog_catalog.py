@@ -34,8 +34,11 @@ def fetch_catalog(
     index_label: str = 'Course Descriptions',
     course_link: str = COURSE_LINK,
 ) -> list[str]:
-    home = fetch_page(browser_page, catalog_url, f'a.navbar:text-is("{index_label}")')
-    index = home.find('a', class_='navbar', string=index_label)
+    home = fetch_page(browser_page, catalog_url, f'a.navbar:has-text("{index_label}")')
+    index = next(
+        (link for link in home.select('a.navbar[href]') if link.get_text(' ', strip=True) == index_label),
+        None,
+    )
     if index is None:
         raise ValueError(f'No course-description link on {catalog_url}.')
     index_url = urljoin(catalog_url, index['href'])

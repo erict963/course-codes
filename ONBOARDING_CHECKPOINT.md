@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 20 of 114.
-- Next batch: Clemson University.
+- Completed: 21 of 114.
+- Next batch: Coastline College, Colorado School of Mines, and Colorado State University Fort Collins.
 
 ### School checklist
 
@@ -38,7 +38,7 @@
 - [x] California State University, Sacramento — https://csus.instructure.com · [2026–27 University Catalog](https://catalog.csus.edu/courses-a-z/) · 5,325 codes across 127 subjects. Checked the [accredited locations](https://www.wscuc.org/institutions/california-state-university-sacramento/), [Downtown programs](https://www.csus.edu/experience/sac-state-downtown/spotlights/downtown-internship-graduate-doctorate-program.html), [prison degree program](https://www.csus.edu/undergraduate-studies/transforming-outcomes-project.html), and [future Placer campus](https://www.csus.edu/giving/how-you-can-help/placer-center.html).
 - [x] Case Western Reserve University — https://canvas.case.edu · [2026–27 General Bulletin](https://bulletin.case.edu/course-descriptions/) and [School of Medicine Course Catalog](https://med-ed.case.edu/RegistrarCatalog/) · 6,096 codes across 180 bulletin subjects, five school listings, and all three medical catalog years. Checked the [accredited locations](https://www.hlcommission.org/institution/1534/), including [anesthesia sites](https://bulletin.case.edu/medicine/anesthesia/) and [Riyadh’s financial integrity program](https://bulletin.case.edu/law/programs/financial-integrity-ma/), plus the [Health Education Campus](https://hec.case.edu/) and [University Farm](https://case.edu/farm/education/undergraduate-and-graduate-courses).
 - [x] City College Of San Francisco — https://ccsf.instructure.com · [2026–27 online catalog](https://ccsf.curricunet.com/catalog) and [official PDF](https://www.ccsf.edu/sites/default/files/2026/document/ccsf-catalog-2026-27.pdf) · 1,973 unique codes across the 123-subject index and the PDF. Verified the [campus and centers](https://www.ccsf.edu/about/our-locations) and the policy-only addendum. The PDF covers subjects whose online pages timed out.
-- [ ] Clemson University — https://clemson.instructure.com
+- [x] Clemson University — https://clemson.instructure.com · [2026–27 undergraduate catalog](https://catalog.clemson.edu/content.php?catoid=49&navoid=1988) and [graduate catalog](https://catalog.clemson.edu/content.php?catoid=50&navoid=2049) · 8,193 codes across all 83 pages. Checked the [state program locations](https://che.sc.gov/sites/che/files/Documents/Institutions%20and%20Educators/Academic%20Programs/Public_Institutions_06_2026.pdf), [architecture campuses](https://www.clemson.edu/caac/academics/architecture/campuses/), and [DVM catalog](https://www.clemson.edu/veterinary-medicine/students/curriculum.html). Refresh verified with Python Playwright and installed Google Chrome.
 - [ ] Coastline College — https://coastdistrict.instructure.com
 - [ ] Colorado School Of Mines — https://elearning.mines.edu
 - [ ] Colorado State University Fort Collins — https://colostate.instructure.com
