@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 18 of 114.
-- Next batch: Case Western Reserve University, City College of San Francisco, and Clemson University.
+- Completed: 19 of 114.
+- Next batch: City College of San Francisco and Clemson University.
 
 ### School checklist
 
@@ -36,7 +36,7 @@
 - [x] California State University, Los Angeles — https://calstatelapage.instructure.com · [2026–27 University Catalog](https://ecatalog.calstatela.edu/content.php?catoid=77&navoid=11994) and [Downtown Paralegal Studies](https://www.calstatela.edu/dtla/paralegal-studies-certificate-program-downtown-la) · 4,958 unique codes across 50 catalog pages and the Downtown listing. Checked [accredited locations](https://www.wscuc.org/institutions/california-state-university-los-angeles/) and [prison degree sites](https://www.calstatela.edu/pgi/pgi-background). Python Playwright refresh verified.
 - [x] California State University, Northridge — https://canvas.csun.edu · [University Catalog course directory](https://catalog.csun.edu/course-directory/) · 4,346 codes across 114 subjects. Checked [accredited locations](https://www.wscuc.org/institutions/california-state-university-northridge/) and verified all [off-campus MPA curriculum codes](https://tsengcollege.csun.edu/programs/mpa/public-sector-management-leadership/off-campus/curriculum). Python Playwright refresh verified. Preserved [`SPED 506MS(A-D)`](https://catalog.csun.edu/academics/sped/courses/sped-506ms/) after approval to allow parentheses.
 - [x] California State University, Sacramento — https://csus.instructure.com · [2026–27 University Catalog](https://catalog.csus.edu/courses-a-z/) · 5,325 codes across 127 subjects. Checked the [accredited locations](https://www.wscuc.org/institutions/california-state-university-sacramento/), [Downtown programs](https://www.csus.edu/experience/sac-state-downtown/spotlights/downtown-internship-graduate-doctorate-program.html), [prison degree program](https://www.csus.edu/undergraduate-studies/transforming-outcomes-project.html), and [future Placer campus](https://www.csus.edu/giving/how-you-can-help/placer-center.html).
-- [ ] Case Western Reserve University — https://canvas.case.edu
+- [x] Case Western Reserve University — https://canvas.case.edu · [2026–27 General Bulletin](https://bulletin.case.edu/course-descriptions/) and [School of Medicine Course Catalog](https://med-ed.case.edu/RegistrarCatalog/) · 6,096 codes across 180 bulletin subjects, five school listings, and all three medical catalog years. Checked the [accredited locations](https://www.hlcommission.org/institution/1534/), including [anesthesia sites](https://bulletin.case.edu/medicine/anesthesia/) and [Riyadh’s financial integrity program](https://bulletin.case.edu/law/programs/financial-integrity-ma/), plus the [Health Education Campus](https://hec.case.edu/) and [University Farm](https://case.edu/farm/education/undergraduate-and-graduate-courses).
 - [ ] City College Of San Francisco — https://ccsf.instructure.com
 - [ ] Clemson University — https://clemson.instructure.com
 - [ ] Coastline College — https://coastdistrict.instructure.com
