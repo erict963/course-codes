@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 22 of 114.
-- Next batch: Colorado State University Fort Collins.
+- Next batch: Cosumnes River College, CUNY Borough of Manhattan Community College, and Cypress College.
 
 ### School checklist
 
@@ -41,7 +41,7 @@
 - [x] Clemson University — https://clemson.instructure.com · [2026–27 undergraduate catalog](https://catalog.clemson.edu/content.php?catoid=49&navoid=1988) and [graduate catalog](https://catalog.clemson.edu/content.php?catoid=50&navoid=2049) · 8,193 codes across all 83 pages. Checked the [state program locations](https://che.sc.gov/sites/che/files/Documents/Institutions%20and%20Educators/Academic%20Programs/Public_Institutions_06_2026.pdf), [architecture campuses](https://www.clemson.edu/caac/academics/architecture/campuses/), and [DVM catalog](https://www.clemson.edu/veterinary-medicine/students/curriculum.html). Refresh verified with Python Playwright and installed Google Chrome.
 - [x] Coastline College — https://coastdistrict.instructure.com · [2026–27 course index](https://catalog.cccd.edu/coastline/courses/) and [catalog addendum](https://catalog.cccd.edu/coastline/catalog-addendum/) · 674 codes. Checked 83 credit and noncredit subject pages, the [three campus locations](https://www.coastline.edu/locations/index.php), and [Common Course Numbering changes](https://www.coastline.edu/academics/changes-and-updates.php). Used current course index identifiers for 14 renumbered courses.
 - [ ] Colorado School Of Mines — https://elearning.mines.edu · **Needs human verification**: the [2026–27 biology listing](https://catalog.mines.edu/coursesaz/biol/) lists the nonnumeric identifier `BIOLADD` for Special Topics. Proposed output `BIOLADD SPECIAL TOPICS`. Inspected 43 subjects and the [catalog addendum](https://catalog.mines.edu/catalogaddendum/), and identified [Mines–Guam](https://guam.mines.edu/) for coverage verification.
-- [ ] Colorado State University Fort Collins — https://colostate.instructure.com
+- [ ] Colorado State University Fort Collins — https://colostate.instructure.com · **Needs human verification**: the [2026–27 catalog](https://catalog.colostate.edu/general-catalog/courses-az/) lists three letter-only [Continuous Registration identifiers](https://catalog.colostate.edu/general-catalog/courses-az/cr/). Proposed output `CR CERT CONTINUOUS REGISTRATION CERTIFICATE`, `CR CONRG CONTINUOUS REGISTRATION`, and `CR EXCPT CONTINUOUS REGISTRATION EXCEPTION`. Inspected 143 subjects and checked [off-campus locations](https://www.ir.colostate.edu/wp-content/uploads/sites/21/2023/08/HLC-Assurance-Argument-FINAL-082123.pdf#page=103), including the [Fairbanks 2+2 DVM curriculum](https://www.uaf.edu/vmed/curriculum/).
 - [ ] Cosumnes River College — Cosumnes River College uses lrccd.instructure.com too
 - [ ] CUNY Borough Of Manhattan Community College — CUNY Borough Of Manhattan Community College uses d2l brightspace
 - [ ] Cypress College — https://cypresscollege.instructure.com
