@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 9 of 114.
-- Next batch: Boston College, Cal Poly Pomona, and Cal Poly San Luis Obispo.
+- Completed: 10 of 114.
+- Next batch: Cal Poly Pomona and Cal Poly San Luis Obispo.
 
 ### School checklist
 
@@ -27,7 +27,7 @@
 - [x] Auburn University — https://auburn.instructure.com · [2026–27 Bulletin](https://bulletin.auburn.edu/coursesofinstruction/) · 7,403 codes across 163 subjects, including Auburn instructional sites. Auburn University at Montgomery is a separately accredited institution.
 - [x] Baylor University — https://baylor.instructure.com · [2026–27 public course search](https://catalog.baylor.edu/course-search/) · 6,935 codes across all five catalogs, with off-campus program coverage verified. Python Playwright refresh verified.
 - [x] Bellevue College — https://bc.instructure.com · [2026–27 course catalog](https://catalog.bellevuecollege.edu/content.php?catoid=16&navoid=1106) · 1,807 codes across all 19 pages. Python Playwright refresh verified. Course codes omit the catalog’s performance-class asterisk.
-- [ ] Boston College — https://bostoncollege.instructure.com
+- [x] Boston College — https://bostoncollege.instructure.com · [Public University Catalog](https://www.bc.edu/bc-web/academics/sites/university-catalog/courses.html) · 3,845 codes across all three published terms and four academic campuses.
 - [ ] California Polytechnic State University, Pomona — https://canvas.calpoly.edu
 - [ ] California Polytechnic State University, San Luis Obispo — California Polytechnic State University, San Luis Obispo uses canvas.calpoly.edu too
 - [ ] California State University, Chico — https://canvas.csuchico.edu
