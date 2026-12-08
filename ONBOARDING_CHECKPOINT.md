@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 16 of 114.
-- Next batch: Cal State Sacramento.
+- Completed: 17 of 114.
+- Next batch: Case Western Reserve University, City College of San Francisco, and Clemson University.
 
 ### School checklist
 
@@ -35,7 +35,7 @@
 - [x] California State University, Long Beach — https://csulb.instructure.com · [2026–27 University Catalog](https://csulb.catalog.acalog.com/content.php?catoid=12&navoid=1405) · 6,003 codes across all 61 pages. Checked [off-site locations](https://www.wscuc.org/institutions/california-state-university-long-beach/), including the nursing clinical partners and the Sonoma State and Channel Islands social work cohorts. Python Playwright refresh verified.
 - [x] California State University, Los Angeles — https://calstatelapage.instructure.com · [2026–27 University Catalog](https://ecatalog.calstatela.edu/content.php?catoid=77&navoid=11994) and [Downtown Paralegal Studies](https://www.calstatela.edu/dtla/paralegal-studies-certificate-program-downtown-la) · 4,958 unique codes across 50 catalog pages and the Downtown listing. Checked [accredited locations](https://www.wscuc.org/institutions/california-state-university-los-angeles/) and [prison degree sites](https://www.calstatela.edu/pgi/pgi-background). Python Playwright refresh verified.
 - [ ] California State University, Northridge — https://canvas.csun.edu · **Needs human verification.** The [course directory](https://catalog.csun.edu/course-directory/) lists [`SPED 506MS(A-D)`](https://catalog.csun.edu/academics/sped/courses/sped-506ms/). Proposed regex expands the allowed character class to `[A-Z0-9& :.,/()-]` to preserve the official code.
-- [ ] California State University, Sacramento — https://csus.instructure.com
+- [x] California State University, Sacramento — https://csus.instructure.com · [2026–27 University Catalog](https://catalog.csus.edu/courses-a-z/) · 5,325 codes across 127 subjects. Checked the [accredited locations](https://www.wscuc.org/institutions/california-state-university-sacramento/), [Downtown programs](https://www.csus.edu/experience/sac-state-downtown/spotlights/downtown-internship-graduate-doctorate-program.html), [prison degree program](https://www.csus.edu/undergraduate-studies/transforming-outcomes-project.html), and [future Placer campus](https://www.csus.edu/giving/how-you-can-help/placer-center.html).
 - [ ] Case Western Reserve University — https://canvas.case.edu
 - [ ] City College Of San Francisco — https://ccsf.instructure.com
 - [ ] Clemson University — https://clemson.instructure.com
