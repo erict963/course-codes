@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 21 of 114.
-- Next batch: Coastline College, Colorado School of Mines, and Colorado State University Fort Collins.
+- Completed: 22 of 114.
+- Next batch: Colorado School of Mines and Colorado State University Fort Collins.
 
 ### School checklist
 
@@ -39,7 +39,7 @@
 - [x] Case Western Reserve University — https://canvas.case.edu · [2026–27 General Bulletin](https://bulletin.case.edu/course-descriptions/) and [School of Medicine Course Catalog](https://med-ed.case.edu/RegistrarCatalog/) · 6,096 codes across 180 bulletin subjects, five school listings, and all three medical catalog years. Checked the [accredited locations](https://www.hlcommission.org/institution/1534/), including [anesthesia sites](https://bulletin.case.edu/medicine/anesthesia/) and [Riyadh’s financial integrity program](https://bulletin.case.edu/law/programs/financial-integrity-ma/), plus the [Health Education Campus](https://hec.case.edu/) and [University Farm](https://case.edu/farm/education/undergraduate-and-graduate-courses).
 - [x] City College Of San Francisco — https://ccsf.instructure.com · [2026–27 online catalog](https://ccsf.curricunet.com/catalog) and [official PDF](https://www.ccsf.edu/sites/default/files/2026/document/ccsf-catalog-2026-27.pdf) · 1,973 unique codes across the 123-subject index and the PDF. Verified the [campus and centers](https://www.ccsf.edu/about/our-locations) and the policy-only addendum. The PDF covers subjects whose online pages timed out.
 - [x] Clemson University — https://clemson.instructure.com · [2026–27 undergraduate catalog](https://catalog.clemson.edu/content.php?catoid=49&navoid=1988) and [graduate catalog](https://catalog.clemson.edu/content.php?catoid=50&navoid=2049) · 8,193 codes across all 83 pages. Checked the [state program locations](https://che.sc.gov/sites/che/files/Documents/Institutions%20and%20Educators/Academic%20Programs/Public_Institutions_06_2026.pdf), [architecture campuses](https://www.clemson.edu/caac/academics/architecture/campuses/), and [DVM catalog](https://www.clemson.edu/veterinary-medicine/students/curriculum.html). Refresh verified with Python Playwright and installed Google Chrome.
-- [ ] Coastline College — https://coastdistrict.instructure.com
+- [x] Coastline College — https://coastdistrict.instructure.com · [2026–27 course index](https://catalog.cccd.edu/coastline/courses/) and [catalog addendum](https://catalog.cccd.edu/coastline/catalog-addendum/) · 674 codes. Checked 83 credit and noncredit subject pages, the [three campus locations](https://www.coastline.edu/locations/index.php), and [Common Course Numbering changes](https://www.coastline.edu/academics/changes-and-updates.php). Used current course index identifiers for 14 renumbered courses.
 - [ ] Colorado School Of Mines — https://elearning.mines.edu
 - [ ] Colorado State University Fort Collins — https://colostate.instructure.com
 - [ ] Cosumnes River College — Cosumnes River College uses lrccd.instructure.com too
