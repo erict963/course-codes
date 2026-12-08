@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 12 of 114.
-- Next batch: Cal State Chico, Cal State Fullerton, and Cal State Long Beach.
+- Completed: 13 of 114.
+- Next batch: Cal State Fullerton and Cal State Long Beach.
 
 ### School checklist
 
@@ -30,7 +30,7 @@
 - [x] Boston College — https://bostoncollege.instructure.com · [Public University Catalog](https://www.bc.edu/bc-web/academics/sites/university-catalog/courses.html) · 3,845 codes across all three published terms and four academic campuses.
 - [x] California Polytechnic State University, Pomona — https://canvas.cpp.edu · [2026–27 Index of Courses](https://catalog.cpp.edu/content.php?catoid=78&navoid=7093) · 4,829 codes across all 49 pages, including off-campus credential courses. Python Playwright refresh verified.
 - [x] California Polytechnic State University, San Luis Obispo — https://canvas.calpoly.edu · [2026–28 course catalog](https://catalog.calpoly.edu/courses/) and [catalog updates](https://catalog.calpoly.edu/about/updates/) · 4,371 codes from 128 subjects and the supplement, including Solano. Preserved slash identifiers such as `ARCE/ARCH 3382` as single codes.
-- [ ] California State University, Chico — https://canvas.csuchico.edu
+- [x] California State University, Chico — https://canvas.csuchico.edu · [2026–27 University Catalog](https://catalog.csuchico.edu/courses/) · 3,576 codes across 113 subjects. The catalog covers Chico State’s [main campus](https://www.wscuc.org/institutions/california-state-university-chico/). Python Playwright refresh verified with installed Google Chrome.
 - [ ] California State University, Fullerton — https://canvas.fullerton.edu
 - [ ] California State University, Long Beach — https://csulb.instructure.com
 - [ ] California State University, Los Angeles — https://calstatelapage.instructure.com
