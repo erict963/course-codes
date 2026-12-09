@@ -23,45 +23,58 @@ Adds a new school's course-code scraper to this repo, following the existing
 
    This makes `<School Name>/get_codes.py` with a placeholder `fetch_codes()` function.
 
-2. **Find the public course catalog.** Prefer a source that lists _every_
-   course code without auth/JS rendering. Search `site:<school>.edu course
-catalog` or `catalog.<school>.edu`. Common platforms (see
-   [./references/platforms.md](./references/platforms.md) for selectors):
-   - **Courseleaf/Acalog** (`catalog.<school>.edu/courses/...`) — most common,
-     static HTML, one page per subject prefix.
-   - **PeopleSoft Campus Solutions** — search form posts, needs hidden-field
-     payload replay (see Ohio State example).
-   - **Custom bulletin sites** — bespoke HTML, needs ad-hoc class/selector.
-   - If an undocumented JSON API exists (e.g. a public class-search endpoint
-     like Rutgers' `classes.rutgers.edu/soc/api/courses.json`), prefer it over
-     HTML scraping — it's more stable and faster.
+2. **Open the public course catalog in Chrome and inspect its network traffic.**
+   Find the catalog through the school's site. Open Chrome DevTools → **Network**
+   before reloading the page and enable **Preserve log**. Use the catalog as a
+   student would. Open a subject, change a term or level when offered, and
+   advance a page. Check **Fetch/XHR** for data requests and **Doc** for
+   server-rendered pages and form submissions.
+   For schools with multiple locations, check the school's official campus list
+   and compare it with the catalog's scope. If the school publishes separate
+   campus catalogs, include each campus catalog and any supplements that update
+   course offerings. Verify coverage for each campus before deduplicating codes.
 
-3. **Inspect the HTML/API structure before writing code.** Don't guess
-   selectors. Fetch one representative page/response and print raw HTML or
-   JSON around a known course code to find the exact tag/class/attribute to
-   target. A `run_in_terminal` one-off Python snippet (not `fetch_webpage`,
-   which strips classes) is the fastest way to confirm this:
+3. **Verify the source and response before writing code.** Find a known course
+   code in the Network request's **Response**. Inspect **Headers** and **Payload**
+   for the URL, method, query parameters or form fields, and how pagination
+   works. For HTML, inspect the rendered course row in **Elements** and look for
+   a stable attribute such as `data-coursecode`. See
+   [platform examples](./references/platforms.md) for common structures.
+   Reproduce the minimum public request with Python `requests` and compare the
+   returned codes and pagination with Chrome. If direct HTTP returns a challenge,
+   an empty body, or a different payload, check for a public API or official
+   catalog download and verify its coverage against the browser. Record the
+   difference if a source only works in Chrome. Prefer `requests` whenever it
+   returns the complete catalog. Use Python Playwright for sources that require
+   browser execution and lack an equivalent public HTTP source. Verify a live
+   refresh and document any browser installation steps.
 
-   ```python
-   import requests
-   from bs4 import BeautifulSoup
-   s = requests.Session()
-   s.headers.update({'User-Agent': 'Mozilla/5.0 ...'})  # see template below
-   r = s.get('https://catalog.<school>.edu/courses/<subject>/')
-   idx = r.text.find('<KNOWN COURSE CODE>')
-   print(r.text[max(0, idx-600):idx+600])
-   ```
-
-   Look for a `data-coursecode` attribute first (cleanest, e.g. James Madison
-   University) before falling back to parsing visible text out of a title
-   span/paragraph (e.g. University of Florida, UNC Chapel Hill).
+   If direct HTTP or headless Chrome returns HTTP 403 for a public catalog,
+   retry the same URL in a fresh, headed session with installed Google Chrome
+   (`playwright.chromium.launch(channel='chrome', headless=False)`). Check the
+   catalog index and follow its download link in that session. LA Valley's
+   index and PDF worked this way. Put the verified browser flow in the school's
+   `get_codes.py` and test it through `main.py refresh`. If headed Chrome also
+   fails, check official alternate sources and verify their coverage before
+   marking catalog access blocked.
 
 4. **Write `get_codes.py`** using the shared template in
    [./references/script-template.py](./references/script-template.py):
    - Expose `fetch_codes() -> list[str]` and perform network requests inside
-     that function. Use the shared `scraper_http.request()` helper.
+     that function. Use the shared `_common.scraper_http.request()` helper for direct
+     HTTP requests.
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.
+   - When a code breaks the expected pattern, read its official description
+     and check the schedule or curriculum if the entry's purpose is unclear.
+     Keep instructional offerings, including noncredit courses and clinical
+     rotations. Omit verified administrative or assessment-only entries such
+     as billing codes, graduation records, transfer or license credit,
+     program-level cohort registrations, and standalone proficiency exams.
+     An unusual identifier or zero credits alone does not establish whether
+     an entry is a course. For an actual course with an opaque or
+     regex-invalid identifier, record the proposed format or regex change
+     for human verification.
    - For term-based sources, discover every offered term option on
      each run and include both undergraduate and graduate courses. Raise an
      error when a required page, term, or level cannot be fetched.
