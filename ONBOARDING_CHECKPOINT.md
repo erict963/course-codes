@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 42 of 114.
-- Next batch: Kent State University, Lake-Sumter State College, and Lone Star College.
+- Completed: 43 of 114.
+- Next batch: Lake-Sumter State College and Lone Star College.
 
 ### School checklist
 
@@ -60,7 +60,7 @@
 - [x] Indiana University — https://iu.instructure.com · 15,001 codes. The [public course search](https://sisjee.iu.edu/sisigps-prd/web/igps/course/search/) covered all 33 published campus/term combinations across the nine [IU campus options](https://iu.edu/about/locations/). Checked [Capital Campus coursework](https://oneill.indiana.edu/undergraduate/academic-enrichment/wlp/courses-faculty.html) and supplemented with [Maurer Law](https://law.indiana.edu/academics/courses/index.html), [McKinney Law](https://mckinneylaw.iu.edu/courses/official-descriptions/index.html), [DDS](https://bulletin.iu.edu/iu/dentistry/2026-2027/dds/curriculum.shtml), [graduate dentistry](https://bulletin.iu.edu/iu/dentistry/2026-2027/graduate/graduate_courses.shtml), and [Kelley Direct](https://kelley.iu.edu/programs/online/mba-curriculum/index.html). The [School of Medicine](https://medicine.iu.edu/mse/education/electives) contributed 606 approved code-and-title identifiers across five lists, two years, and all nine medical campuses. Preserved identifiers such as `18SG700` and shortened titles as needed to fit the 40-character limit.
 - [x] Iowa State University — https://iastate.instructure.com · [2026–27 course catalog](https://catalog.iastate.edu/azcourses/) · 8,473 codes across 181 subject pages. Checked the [Ames accreditation listing](https://www.hlcommission.org/institution/1238/), [Iowa Lakeside Laboratory](https://catalog.iastate.edu/azcourses/ia_ll/), and [Rome Program](https://www.design.iastate.edu/experiences/study-abroad/rome-center/). Used the official [UXD listing](https://catalog.iastate.edu/azcourses/uxd/) in place of the index’s broken link. [New experimental courses](https://catalog.iastate.edu/aboutthecatalog/) may appear in Workday before catalog publication.
 - [x] Irvine Valley College — https://canvas.socccd.edu · [2026–27 September catalog](https://irvine.curriqunet.com/Catalog) · 1,179 unique codes from the 72-subject index, Emeritus Institute, Common Course Numbering, and September additions. Checked [ATEP](https://www.ivc.edu/atep), [off-campus locations](https://www.ivc.edu/getting-campus), and [dual enrollment](https://www.ivc.edu/dual-enrollment/ccap). All 103 codes returned by 20 site searches across the [Fall 2026 and Spring 2027 schedules](https://www.ivc.edu/class-schedule) appear in the catalog output. Direct HTTP returned 403. Live refresh verified with Python Playwright and installed Google Chrome in headed mode.
-- [ ] Kent State University — https://kentlearns.instructure.com
+- [x] Kent State University — https://kentlearns.instructure.com · [2026–27 course catalog](https://catalog.kent.edu/coursesaz/) and [Florence semester courses](https://www.kent.edu/globaleducation/education-abroad/florence-semester-courses) · 8,543 codes across 187 subjects and the supplement. Checked the [campus list](https://www.kent.edu/locations) and [catalog program locations](https://catalog.kent.edu/programs/), all 63 podiatric medicine codes, and offerings for New York City, Paris, Columbus, and Washington, D.C. Live HTTP refresh verified.
 - [ ] Lake-Sumter State College — https://lssc.instructure.com
 - [ ] Lone Star College — Lone Star College uses D2L Brightspace
 - [ ] Los Angeles Valley College — https://ilearn.laccd.edu
