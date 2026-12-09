@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 24 of 114.
-- Next batch: Cosumnes River College, CUNY Borough of Manhattan Community College, and Cypress College.
+- Completed: 25 of 114.
+- Next batch: CUNY Borough of Manhattan Community College and Cypress College.
 
 ### School checklist
 
@@ -42,7 +42,7 @@
 - [x] Coastline College — https://coastdistrict.instructure.com · [2026–27 course index](https://catalog.cccd.edu/coastline/courses/) and [catalog addendum](https://catalog.cccd.edu/coastline/catalog-addendum/) · 674 codes. Checked 83 credit and noncredit subject pages, the [three campus locations](https://www.coastline.edu/locations/index.php), and [Common Course Numbering changes](https://www.coastline.edu/academics/changes-and-updates.php). Used current course index identifiers for 14 renumbered courses.
 - [x] Colorado School Of Mines — https://elearning.mines.edu · [2026–27 undergraduate and graduate course index](https://catalog.mines.edu/coursesaz/) and [catalog addendum](https://catalog.mines.edu/catalogaddendum/) · 2,079 codes from 43 subjects, the addendum, and the [mechanical engineering curriculum](https://catalog.mines.edu/undergraduate/academics/degrees/bsinmechanicalengineering/) checked for [Mines–Guam](https://guam.mines.edu/). Preserved the approved `BIOLADD SPECIAL TOPICS` identifier.
 - [x] Colorado State University Fort Collins — https://colostate.instructure.com · [2026–27 General Catalog](https://catalog.colostate.edu/general-catalog/courses-az/) and [Ascend DVM curriculum map](https://vetmedbiosci.colostate.edu/dvm/wp-content/uploads/sites/6/2019/06/dvm-curriculum.pdf) · 7,531 codes across 143 subjects and the DVM supplement. Checked [Spur](https://provost.colostate.edu/csuspurstart/csu-spur-start-course-offerings/), [Sturm](https://learn.colostate.edu/about-us/sturm-collaboration-campus/), [Adams State](https://www.engr.colostate.edu/me/csu-asu/), and [Fairbanks](https://irpe-reports.colostate.edu/pdf/accreditation/Multi-Location%20Visit%202016%20HLC%20Response.pdf#page=3). Used CSU’s transcript identifiers for the Fairbanks 2+2 program. The standard parser preserves `CR CERT`, `CR CONRG`, and `CR EXCPT` as listed.
-- [ ] Cosumnes River College — Cosumnes River College uses lrccd.instructure.com too
+- [x] Cosumnes River College — Cosumnes River College uses lrccd.instructure.com too · [2026–27 official catalog](https://crc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 1,425 codes across 89 program pages. The [catalog introduction](https://crc.losrios.edu/2026-2027-official-catalog/catalog-introduction) covers the main campus and Elk Grove Center and identifies the online catalog as the current source.
 - [ ] CUNY Borough Of Manhattan Community College — CUNY Borough Of Manhattan Community College uses d2l brightspace
 - [ ] Cypress College — https://cypresscollege.instructure.com
 - [ ] De Anza College — https://deanza.instructure.com
