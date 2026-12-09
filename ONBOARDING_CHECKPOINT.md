@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 38 of 114.
-- Next batch: Imperial Valley College, Indiana University.
+- Completed: 39 of 114.
+- Next batch: Indiana University.
 
 ### School checklist
 
@@ -56,7 +56,7 @@
 - [x] Highline College — https://canvas.highline.edu · [2026–27 course catalog](https://catalog.highline.edu/content.php?catoid=32&navoid=2138) and [catalog updates](https://academicaffairs.highline.edu/wp-content/uploads/sites/74/2026/07/2026-27-Catalog-Updates.pdf) · 1,528 unique codes across all 16 catalog pages and the supplement. Verified the [locations](https://www.highline.edu/student-life/location-directions.html), all 11 [Federal Way Hub winter credit courses](https://fwhub.org/pages/classes.html), and [MaST](https://mast.highline.edu/) samples. The separate [Community Education registration site](https://ce.highline.edu/highline/category/category.aspx) displays section item numbers. Live refresh verified with Python Playwright and installed Google Chrome.
 - [x] Houston Community College — https://eagleonline.hccs.edu · [2026–27 credit catalog](https://catalog.hccs.edu/content.php?catoid=26&navoid=1773) and [Continuing Education catalog](https://catalog.hccs.edu/content.php?catoid=27&navoid=1828) · 2,268 unique codes from 1,950 credit and 319 continuing education codes with one overlap. Checked [all seven colleges and their campus locations](https://www.hccs.edu/about-us/campus-locations/). Kept the existing registry name for Houston City College. Live refresh verified with Python Playwright and installed Google Chrome.
 - [x] Howard Community College — https://howardcc.instructure.com · [2026–27 credit catalog](https://howardcc.smartcatalogiq.com/en/2026-2027/catalog/courses) · 935 codes across 88 subjects. Checked the [official locations](https://www.howardcc.edu/about-us/hcc-at-a-glance/locations-and-directions/) and [Bell Trades Center programs](https://www.howardcc.edu/programs-courses/academics/departments/skilled-trades/). The [catalog and schedules page](https://www.howardcc.edu/programs-courses/academics/program-information/schedules--catalogs/) links one credit catalog.
-- [ ] Imperial Valley College — https://imperial.instructure.com
+- [x] Imperial Valley College — https://imperial.instructure.com · [2026–27 catalog](https://www.imperial.edu/faculty-and-staff/archives/catalogs/2026-26-27-ivc-catalog-web.pdf) and [noncredit course descriptions](https://www.imperial.edu/faculty-and-staff/archives/catalogs/2026-2027-IVC-Catalog-2026-06-08_165323.pdf) · 673 codes including apprenticeships. Checked [off-campus locations](https://imperial.edu/about/_docs-images/2026-off-campus-locations.pdf) and every code in the [Spring 2027 dual-enrollment table](https://imperial.edu/students/dual-enrollment/current-courses.html). CurriQunet returned HTTP 403 in Chrome and direct HTTP. Used the official PDFs and preserved spaced prefixes such as `AU T 075`.
 - [ ] Indiana University — https://iu.instructure.com
 - [ ] Iowa State University — https://iastate.instructure.com
 - [ ] Irvine Valley College — https://canvas.socccd.edu
