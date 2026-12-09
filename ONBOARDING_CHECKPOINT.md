@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 44 of 114.
-- Next batch: Lone Star College.
+- Next batch: Los Angeles Valley College, Louisiana State University, and Loyola Marymount University.
 
 ### School checklist
 
@@ -62,7 +62,7 @@
 - [x] Irvine Valley College — https://canvas.socccd.edu · [2026–27 September catalog](https://irvine.curriqunet.com/Catalog) · 1,179 unique codes from the 72-subject index, Emeritus Institute, Common Course Numbering, and September additions. Checked [ATEP](https://www.ivc.edu/atep), [off-campus locations](https://www.ivc.edu/getting-campus), and [dual enrollment](https://www.ivc.edu/dual-enrollment/ccap). All 103 codes returned by 20 site searches across the [Fall 2026 and Spring 2027 schedules](https://www.ivc.edu/class-schedule) appear in the catalog output. Direct HTTP returned 403. Live refresh verified with Python Playwright and installed Google Chrome in headed mode.
 - [x] Kent State University — https://kentlearns.instructure.com · [2026–27 course catalog](https://catalog.kent.edu/coursesaz/) and [Florence semester courses](https://www.kent.edu/globaleducation/education-abroad/florence-semester-courses) · 8,543 codes across 187 subjects and the supplement. Checked the [campus list](https://www.kent.edu/locations) and [catalog program locations](https://catalog.kent.edu/programs/), all 63 podiatric medicine codes, and offerings for New York City, Paris, Columbus, and Washington, D.C. Live HTTP refresh verified.
 - [x] Lake-Sumter State College — https://lssc.instructure.com · [2026–27 course catalog](https://lssc-public.courseleaf.com/courses/) · 425 codes across 109 subject pages. All 597 Spring 2027 [scheduled sections](https://www.lssc.edu/future-students/browse-classes/) matched codes in the catalog, including Four Corners, Leesburg, South Lake, Sumter, and online. Checked the [site list](https://www.lssc.edu/wp-content/uploads/clery-report-2026.pdf#page=5), including the AdventHealth Waterman nursing instructional site. Catalog updates are made in place. Direct HTTP returned empty HTTP 202 responses. Live refresh verified with Python Playwright and installed Google Chrome.
-- [ ] Lone Star College — Lone Star College uses D2L Brightspace
+- [ ] Lone Star College — Lone Star College uses D2L Brightspace · **Needs human verification.** The [2026–27 credit catalog](https://www.lonestar.edu/catalog/#/courses) publishes three exam identifiers with placeholder letters. Proposed output: `MUSIXXXX PIANO PROFICIENCY EXAM`, `WLDGXXX1 ULTRASONIC CAPSTONE EXAM II`, and `WLDGXXXX AWS ENTRY WELDER CAPSTONE EXAM`. Checked [campuses and centers](https://www.lonestar.edu/centers), the [credit](https://lonestar.kuali.co/api/v1/catalog/courses/69260d733f301dd9df660bd4?q=), [continuing education](https://lonestar.kuali.co/api/v1/catalog/courses/6ad8d0e72761da980f72bd6c?q=), and [dual-credit](https://lonestar.kuali.co/api/v1/catalog/courses/68fbb9aafebbe5c458804922?q=) catalogs (2,131 unique identifiers), and [continuing education addenda](https://lonestar.kuali.co/api/v1/catalog/addenda/6ad8d0e72761da980f72bd6c) with three additional codes effective January 2027.
 - [ ] Los Angeles Valley College — https://ilearn.laccd.edu
 - [ ] Louisiana State University — https://lsu.instructure.com
 - [ ] Loyola Marymount University — Loyola Marymount University uses brightspace
