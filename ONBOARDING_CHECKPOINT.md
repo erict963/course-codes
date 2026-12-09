@@ -13,7 +13,7 @@
 
 ## Progress
 
-- Completed: 55 of 114.
+- Completed: 56 of 114.
 - Next batch: Northeastern University, Northern Virginia Community College, and Nova Southeastern University.
 
 ### School checklist
@@ -78,7 +78,7 @@
 - [ ] Pasadena City College — https://canvas.pasadena.edu · **Needs human verification**. The [credit catalog](https://curriculum.pasadena.edu/course-descriptions/), [noncredit catalog](https://curriculum.pasadena.edu/noncredit-courses/), and [addendum](https://curriculum.pasadena.edu/addendum/) are public. [PCC Extension](https://www.pasadena.edu/academics/continuing-education.php) publishes opaque codes for instructional offerings. Propose [`3531X EVERYDAY CHINESE`](https://pasadena.augusoft.net/connect/ClassInfo/ClassInformation?int_class_id=72679&int_category_id=8&int_sub_category_id=79&int_catalog_id=0).
 - [x] Prairie View A&M University — https://ecourses.pvamu.edu · [2026–27 University Courses](https://catalog.pvamu.edu/universitycourses/) · 2,306 codes across 99 subject pages. Checked the [three locations](https://www.pvamu.edu/visitors/locations/) and [catalog coverage](https://catalog.pvamu.edu/generalacademicinformation/graduate/) for Northwest Houston and the Texas Medical Center. The legacy CRJS page is empty and current criminal justice courses use CRIJ. All six public [Continuing Education listings](https://keeplearning.pvamu.edu/) publish titles without course numbers. Live HTTP refresh verified.
 - [ ] Purdue University — https://purdue.instructure.com · **Needs human verification**. The [2026–27 University Catalog](https://catalog.purdue.edu/content.php?catoid=19&navoid=25468) loads in headed Chrome. The [Purdue Online supplement](https://www.eventreg.purdue.edu/ec2k/Heading.aspx) uses opaque area and course numbers for instruction. Propose [`1335 798-00 STERILE COMPOUNDING`](https://www.eventreg.purdue.edu/ec2k/CourseListing.aspx?master_id=6534&master_version=1&course_area=1335&course_number=798&course_subtitle=00). Checked the [systemwide campus list](https://www.purdue.edu/home/about/systemwide-campuses/) and [Polytechnic locations](https://polytechnic.purdue.edu/locations).
-- [ ] Ramapo College Of New Jersey — https://ramapo.instructure.com
+- [x] Ramapo College Of New Jersey — https://ramapo.instructure.com · [2026–27 course catalog](https://catalog.ramapo.edu/courses) and [Banner schedule](https://myssb.ramapo.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search) · 2,085 unique codes across undergraduate, graduate, doctorate, and both continuing education terms. Checked [accredited locations](https://www.msche.org/institution/0246/), verified all Fall 2026, Winter 2027, and Spring 2027 academic schedule codes including Paterson and off-campus sections, and included the [noncredit genealogy course](https://www.ramapo.edu/igg/certificate-program/).
 - [ ] Rowan University — https://canvas.rowan.edu
 - [ ] Sacramento City College — https://lrccd.instructure.com
 - [ ] Saint Joseph's University — https://sju.instructure.com
