@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 34 of 114.
-- Next batch: Glendale Community College, Highline College, Houston Community College.
+- Completed: 35 of 114.
+- Next batch: Highline College, Houston Community College.
 
 ### School checklist
 
@@ -52,7 +52,7 @@
 - [x] Florida State University — https://fsu.instructure.com · [2026–27 General Bulletin](https://bulletin.fsu.edu/courses) and [International Programs course directory](https://international.fsu.edu/courses) · 8,575 unique codes. Verified 8,941 bulletin listings across undergraduate, graduate, law, and medicine and 48 study-abroad pages contributing seven additional codes. Checked the [campus list](https://www.fsu.edu/academics/campuses), all 202 [Panama City Applied Studies courses](https://ap.bulletin.fsu.edu/courses), [Republic of Panama programs](https://panama.fsu.edu/academics), Sarasota [Ringling museum curriculum](https://cfa.fsu.edu/wp-content/uploads/2026/08/MA-Handbook-Museum-Education-Visitor-Centered-Education-2026-2027.pdf), and [regional medical clerkships](https://med.fsu.edu/medicaleducation/preview-new-ay-syllabi). Omitted the `LAW****` transfer-credit placeholder as approved.
 - [x] George Mason University — https://canvas.gmu.edu · [2026–27 course catalog](https://catalog.gmu.edu/courses/), [new JD offerings](https://www.law.gmu.edu/academics/catalog/), and [Mason Korea Flex LLM schedules](https://www.law.gmu.edu/academics/schedule/) · 8,289 unique codes across 171 subjects and the law supplements. Checked the [campuses and instructional sites](https://www.gmu.edu/about/campuses). [Mason Korea](https://masonkorea.gmu.edu/course_sections) identifies the university catalog as authoritative. Verified Korea schedule samples against the catalog and included six additional Korea law codes.
 - [x] Georgia Institute Of Technology — https://gatech.instructure.com · [2026–27 course catalog](https://catalog.gatech.edu/coursesaz/) · 5,374 codes across 90 undergraduate and graduate subjects. Checked [accredited locations](https://academiceffectiveness.gatech.edu/sacscoc-accreditation-process), [international and online coverage](https://catalog.gatech.edu/academics/distance-learning-international-sites/), and [Savannah professional education](https://pe.gatech.edu/savannah). All published Georgia Tech-Europe Summer 2026, Fall 2026, and Spring 2027 schedule codes appear in the combined catalog.
-- [ ] Glendale Community College — https://gcc.instructure.com
+- [x] Glendale Community College — https://gcc.instructure.com · [2026–27 course catalog](https://gccaz.catalog.maricopa.edu/courses) and [district schedule](https://classes.sis.maricopa.edu/?all_classes=true&institutions%5B%5D=GCC02) · 985 unique codes. Verified [Main and North campuses](https://www.gccaz.edu/academics/catalog) in both published terms, including noncredit listings. Used the published compact codes and mapped the EXS270 lab section to `EXS270`. Live HTTP refresh verified.
 - [ ] Highline College — https://canvas.highline.edu
 - [ ] Houston Community College — https://eagleonline.hccs.edu
 - [ ] Howard Community College — https://howardcc.instructure.com
