@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 45 of 114.
-- Next batch: Michigan Technological University and Middlesex Community College.
+- Completed: 46 of 114.
+- Next batch: Middlesex Community College.
 
 ### School checklist
 
@@ -67,7 +67,7 @@
 - [ ] Louisiana State University — https://lsu.instructure.com · **Needs human verification.** The [August 2026 merger](https://www.lsu.edu/mediacenter/news/2026/08/05_research_merger_approved.php) added two health sciences branch campuses. Inspected all 85 pages across the [General Catalog](https://catalog.lsu.edu/content.php?catoid=35&navoid=3486), [Law Catalog](https://catalog.lsu.edu/content.php?catoid=36&navoid=3607), [New Orleans catalog](https://lsuhsc.catalog.acalog.com/content.php?catoid=18&navoid=3861), and [Shreveport catalog](https://catalog.lsuhs.edu/content.php?catoid=37&navoid=1773) in installed Chrome. Proposed appending titles to Shreveport’s opaque elective identifiers, for example `ELECT EAHEC RURAL PRIMARY CARE` and `SELECT SANEA SUB-INTERNSHIP IN ANESTHESIOLOGY`. The second example exceeds the current 40-character limit, so title length needs a decision. New Orleans also lists graduation-only placeholders such as `DIPLOMA AHPG`. The [DVM bulletin](https://www.lsu.edu/vetmed/dvm_program/bulletin.pdf) course-description identifiers checked also appear in the General Catalog.
 - [ ] Loyola Marymount University — Loyola Marymount University uses brightspace · **Needs human verification.** Verified 4,628 codes in the [2026–27 Academic Bulletin](https://bulletin.lmu.edu/course-descriptions/all-programs/) and 394 in the [Downtown Law catalog](https://webdb.lls.edu/courses/crs-listing.php). The bulletin covers the [Playa Vista programs](https://www.lmu.edu/siliconbeach/academics/), [Oakland credential](https://www.wscuc.org/locations/bishop-odowd-high-school/), and [Barcelona program](https://bulletin.lmu.edu/course-descriptions/mgem/). The separate [LMU Extension catalog](https://registration.xendirect.com/lmuextension/search.cfm) has 81 listings across all three offered sessions, including opaque non-degree program identifiers such as [`SDCXCohort 17`](https://registration.xendirect.com/lmuextension/courseDisplay.cfm?schID=11059). Proposed `SDCXCOHORT 17 SUBSTANCE USE DISORDERS COUNSELING`, which exceeds 40 characters. Confirm whether to omit program-level cohort registrations or include them with descriptive labels.
 - [x] Miami University — https://miamioh.instructure.com · [2026–27 General Bulletin](https://bulletin.miamioh.edu/courses-instruction/) · 4,841 codes across 113 subjects. The [bulletin covers all campuses](https://bulletin.miamioh.edu/courses-instruction/general-information/), including the [Oxford, regional, and Luxembourg locations](https://miamioh.edu/campuses-and-locations/). Split paired undergraduate and graduate listings such as `ACC 422/ACC 522` into their separately scheduled identifiers.
-- [ ] Michigan Technological University — https://mtu.instructure.com
+- [x] Michigan Technological University — https://mtu.instructure.com · [2026–27 undergraduate and graduate catalogs](https://www.mtu.edu/catalog/courses/) · 2,509 codes (1,724 undergraduate and 785 graduate). Checked the Houghton campus, [Ann Arbor research institute](https://www.mtu.edu/mtri/about/), [Keweenaw Research Center](https://www.mtu.edu/research/about/centers-institutes/krc/), and [Traverse City research workspace and transfer partnership](https://www.mtu.edu/news/2021/10/michigan-tech-launches-traverse-city-research-workspace.html).
 - [ ] Middlesex Community College — https://middlesexcc.instructure.com
 - [ ] Montclair State University — https://montclair.instructure.com
 - [ ] Moorpark College — https://vcccd.instructure.com
