@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 36 of 114.
-- Next batch: Houston Community College.
+- Completed: 37 of 114.
+- Next batch: Howard Community College, Imperial Valley College, Indiana University.
 
 ### School checklist
 
@@ -54,7 +54,7 @@
 - [x] Georgia Institute Of Technology — https://gatech.instructure.com · [2026–27 course catalog](https://catalog.gatech.edu/coursesaz/) · 5,374 codes across 90 undergraduate and graduate subjects. Checked [accredited locations](https://academiceffectiveness.gatech.edu/sacscoc-accreditation-process), [international and online coverage](https://catalog.gatech.edu/academics/distance-learning-international-sites/), and [Savannah professional education](https://pe.gatech.edu/savannah). All published Georgia Tech-Europe Summer 2026, Fall 2026, and Spring 2027 schedule codes appear in the combined catalog.
 - [x] Glendale Community College — https://gcc.instructure.com · [2026–27 course catalog](https://gccaz.catalog.maricopa.edu/courses) and [district schedule](https://classes.sis.maricopa.edu/?all_classes=true&institutions%5B%5D=GCC02) · 985 unique codes. Verified [Main and North campuses](https://www.gccaz.edu/academics/catalog) in both published terms, including noncredit listings. Used the published compact codes and mapped the EXS270 lab section to `EXS270`. Live HTTP refresh verified.
 - [x] Highline College — https://canvas.highline.edu · [2026–27 course catalog](https://catalog.highline.edu/content.php?catoid=32&navoid=2138) and [catalog updates](https://academicaffairs.highline.edu/wp-content/uploads/sites/74/2026/07/2026-27-Catalog-Updates.pdf) · 1,528 unique codes across all 16 catalog pages and the supplement. Verified the [locations](https://www.highline.edu/student-life/location-directions.html), all 11 [Federal Way Hub winter credit courses](https://fwhub.org/pages/classes.html), and [MaST](https://mast.highline.edu/) samples. The separate [Community Education registration site](https://ce.highline.edu/highline/category/category.aspx) displays section item numbers. Live refresh verified with Python Playwright and installed Google Chrome.
-- [ ] Houston Community College — https://eagleonline.hccs.edu
+- [x] Houston Community College — https://eagleonline.hccs.edu · [2026–27 credit catalog](https://catalog.hccs.edu/content.php?catoid=26&navoid=1773) and [Continuing Education catalog](https://catalog.hccs.edu/content.php?catoid=27&navoid=1828) · 2,268 unique codes from 1,950 credit and 319 continuing education codes with one overlap. Checked [all seven colleges and their campus locations](https://www.hccs.edu/about-us/campus-locations/). Kept the existing registry name for Houston City College. Live refresh verified with Python Playwright and installed Google Chrome.
 - [ ] Howard Community College — https://howardcc.instructure.com
 - [ ] Imperial Valley College — https://imperial.instructure.com
 - [ ] Indiana University — https://iu.instructure.com
