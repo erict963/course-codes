@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 28 of 114.
-- Next batch: Florida State University and George Mason University.
+- Next batch: George Mason University.
 
 ### School checklist
 
@@ -49,7 +49,7 @@
 - [ ] East Carolina University — https://ecu.instructure.com · **Needs human verification.** The [dental course listing](https://dental.ecu.edu/ecu-sodm-course-map-with-hours/) uses numeric identifiers such as `8110`. Proposed output `8110 FOUNDATIONAL BIOLOGICAL SCIENCES I`. The [current undergraduate and graduate catalogs](https://registrar.ecu.edu/about-catalog/) and the [Brody medical electives](https://medicine.ecu.edu/studentaffairs/m4-course-availability/) provide department codes. Brody’s current [M3 syllabi](https://medicine.ecu.edu/studentaffairs/m3-elective-information/) link to SharePoint, so their public coverage is still unverified.
 - [ ] Fairleigh Dickinson University — Fairleigh Dickinson University uses blackboard · **Needs human verification.** The [official Self-Service catalog](https://selfservice.fdu.edu/Student/Courses/Search?keyword=dsci%2A) renders `DSCI_1142`. Proposed output `DSCI 1142` matches the [university schedule](https://www.fdu.edu/wp-content/uploads/2019/11/Fall2021SCHOnline2.pdf) and keeps the existing regex. [Coursefinder](https://www.fdu.edu/cf/) links Florham, Metropolitan, Vancouver, Wroxton, and online searches. Chrome returned course data. The minimal direct POST returned HTTP 400.
 - [ ] Florida International University — https://fiu.instructure.com · **Needs human verification.** The [2026–27 course catalog](https://catalog.fiu.edu/courses) has 8,607 listings across five designations and is institution-wide across the [official locations](https://www.fiu.edu/locations/). The Chrome CSV and direct search agree on the count. Some published listings have prefix-only identifiers, including [independent research](https://catalog.fiu.edu/courses/jcigC7Qq1PqrJLJCzd4v) as `MDE`. Proposed output `MDE INDEPENDENT RESEARCH EXPERIENCE`.
-- [ ] Florida State University — https://fsu.instructure.com
+- [ ] Florida State University — https://fsu.instructure.com · **Needs human verification.** The [2026–27 General Bulletin](https://bulletin.fsu.edu/courses) has 8,941 active listings across undergraduate, graduate, law, and medicine. The Chrome and direct API counts match. It publishes `LAW****` for law transfer credit. Proposed regex change allows asterisks only in the exact `LAW****` identifier. Checked the [campus list](https://www.fsu.edu/academics/campuses), [Republic of Panama programs](https://panama.fsu.edu/academics), [Panama City Applied Studies Bulletin](https://ap.bulletin.fsu.edu/), and [medical teaching sites](https://med.fsu.edu/home/regionalMap).
 - [ ] George Mason University — https://canvas.gmu.edu
 - [ ] Georgia Institute Of Technology — https://gatech.instructure.com
 - [ ] Glendale Community College — https://gcc.instructure.com
