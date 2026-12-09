@@ -49,6 +49,15 @@ Adds a new school's course-code scraper to this repo, following the existing
    browser execution and lack an equivalent public HTTP source. Verify a live
    refresh and document any browser installation steps.
 
+   If direct HTTP or headless Chrome returns HTTP 403 for a public catalog,
+   retry the same URL in a fresh, headed session with installed Google Chrome
+   (`playwright.chromium.launch(channel='chrome', headless=False)`). Check the
+   catalog index and follow its download link in that session. LA Valley's
+   index and PDF worked this way. Put the verified browser flow in the school's
+   `get_codes.py` and test it through `main.py refresh`. If headed Chrome also
+   fails, check official alternate sources and verify their coverage before
+   marking catalog access blocked.
+
 4. **Write `get_codes.py`** using the shared template in
    [./references/script-template.py](./references/script-template.py):
    - Expose `fetch_codes() -> list[str]` and perform network requests inside
@@ -56,6 +65,16 @@ Adds a new school's course-code scraper to this repo, following the existing
      HTTP requests.
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.
+   - When a code breaks the expected pattern, read its official description
+     and check the schedule or curriculum if the entry's purpose is unclear.
+     Keep instructional offerings, including noncredit courses and clinical
+     rotations. Omit verified administrative or assessment-only entries such
+     as billing codes, graduation records, transfer or license credit,
+     program-level cohort registrations, and standalone proficiency exams.
+     An unusual identifier or zero credits alone does not establish whether
+     an entry is a course. For an actual course with an opaque or
+     regex-invalid identifier, record the proposed format or regex change
+     for human verification.
    - For term-based sources, discover every offered term option on
      each run and include both undergraduate and graduate courses. Raise an
      error when a required page, term, or level cannot be fetched.
