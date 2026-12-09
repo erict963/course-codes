@@ -13,7 +13,7 @@
 
 ## Progress
 
-- Completed: 57 of 114.
+- Completed: 58 of 114.
 - Next batch: Northeastern University, Northern Virginia Community College, and Nova Southeastern University.
 
 ### School checklist
@@ -81,7 +81,7 @@
 - [x] Ramapo College Of New Jersey — https://ramapo.instructure.com · [2026–27 course catalog](https://catalog.ramapo.edu/courses) and [Banner schedule](https://myssb.ramapo.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search) · 2,085 unique codes across undergraduate, graduate, doctorate, and both continuing education terms. Checked [accredited locations](https://www.msche.org/institution/0246/), verified all Fall 2026, Winter 2027, and Spring 2027 academic schedule codes including Paterson and off-campus sections, and included the [noncredit genealogy course](https://www.ramapo.edu/igg/certificate-program/).
 - [ ] Rowan University — https://canvas.rowan.edu · **Needs human verification**. The [2026–27 academic catalog](https://catalog.rowan.edu/content.php?catoid=18&navoid=1667) yielded 4,586 codes across 46 pages in headed Chrome. [Section Tally](https://sectiontally.rowan.edu/) includes Cooper, Rowan-Virtua, and Shreiber veterinary medicine. Rowan’s [continuing education supplement](https://www.rowan.edu/academics/degrees-programs/professional-development/) links instructional courses with opaque identifiers. Propose [`GES147 MEDICAL ADMINISTRATIVE ASSISTANT`](https://careertraining.rowan.edu/training-programs/certified-medical-administrative-assistant-overview/).
 - [x] Sacramento City College — https://lrccd.instructure.com · [2026–27 official catalog](https://scc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 1,723 unique codes across 87 program pages. The [catalog](https://scc.losrios.edu/catalog) incorporates the January 2027 update and lists the main campus and both centers. Verified all [Fall 2026 and Spring 2027 schedule codes](https://scc.losrios.edu/classes) for the Davis and West Sacramento centers. Live HTTP refresh verified.
-- [ ] Saint Joseph's University — https://sju.instructure.com
+- [x] Saint Joseph's University — https://sju.instructure.com · [2026–27 course catalog](https://academiccatalog.sju.edu/courses/) · 3,459 codes total across 89 subjects, including 16 codes from [Lancaster cohort worksheets](https://www.sju.edu/lancaster/offices/advising/advising-resources). Checked [Hawk Hill, University City, and Lancaster](https://www.sju.edu/location). Both pages of the [continuing education catalog](https://continuing-ed.sju.edu/) publish titles without course numbers. Headed Google Chrome refresh verified.
 - [ ] Saint Peter's University — Saint Peter's University uses blackboard
 - [ ] Salt Lake Community College — https://slcc.instructure.com
 - [ ] San Diego State University — https://sdsu.instructure.com
