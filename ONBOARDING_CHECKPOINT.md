@@ -13,7 +13,7 @@
 
 ## Progress
 
-- Completed: 54 of 114.
+- Completed: 55 of 114.
 - Next batch: Northeastern University, Northern Virginia Community College, and Nova Southeastern University.
 
 ### School checklist
@@ -76,7 +76,7 @@
 - [ ] Northern Virginia Community College — https://nvcc.instructure.com · **Needs human verification**. The [2026–27 credit catalog](https://catalog.nvcc.edu/courses/) works in headed Chrome and returns empty HTTP 202 responses to direct requests. The [Workforce supplement](https://nvcc.augusoft.net/index.cfm?fuseaction=1010) uses opaque course numbers for Canvas instruction. Propose [`3030003 DENTAL RADIATION SAFETY`](https://nvcc.augusoft.net/connect/ClassInfo/ClassInformation?int_class_id=24194&int_category_id=3&int_sub_category_id=26&int_catalog_id=0).
 - [ ] Nova Southeastern University — https://nsu.instructure.com · **Coverage pending**. Verified sample results in [public Banner](https://ssb.nova.edu/pls/PROD/bwlkffcs.p_disp_dyn_ctlg) and [Course Wizard](https://coursewizard.nova.edu/search/searchByCourse). Banner exposes 52 terms, but several Fall 2026 subject batches timed out. Course Wizard advertises 11 terms and needs reconciliation with [college catalogs and addenda](https://www.nova.edu/academics/course-catalog.html) for all [instructional locations](https://www.nova.edu/degrees.html).
 - [ ] Pasadena City College — https://canvas.pasadena.edu
-- [ ] Prairie View A&M University — https://ecourses.pvamu.edu
+- [x] Prairie View A&M University — https://ecourses.pvamu.edu · [2026–27 University Courses](https://catalog.pvamu.edu/universitycourses/) · 2,306 codes across 99 subject pages. Checked the [three locations](https://www.pvamu.edu/visitors/locations/) and [catalog coverage](https://catalog.pvamu.edu/generalacademicinformation/graduate/) for Northwest Houston and the Texas Medical Center. The legacy CRJS page is empty and current criminal justice courses use CRIJ. All six public [Continuing Education listings](https://keeplearning.pvamu.edu/) publish titles without course numbers. Live HTTP refresh verified.
 - [ ] Purdue University — https://purdue.instructure.com
 - [ ] Ramapo College Of New Jersey — https://ramapo.instructure.com
 - [ ] Rowan University — https://canvas.rowan.edu
