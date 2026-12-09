@@ -13,7 +13,7 @@
 
 ## Progress
 
-- Completed: 56 of 114.
+- Completed: 57 of 114.
 - Next batch: Northeastern University, Northern Virginia Community College, and Nova Southeastern University.
 
 ### School checklist
@@ -80,7 +80,7 @@
 - [ ] Purdue University — https://purdue.instructure.com · **Needs human verification**. The [2026–27 University Catalog](https://catalog.purdue.edu/content.php?catoid=19&navoid=25468) loads in headed Chrome. The [Purdue Online supplement](https://www.eventreg.purdue.edu/ec2k/Heading.aspx) uses opaque area and course numbers for instruction. Propose [`1335 798-00 STERILE COMPOUNDING`](https://www.eventreg.purdue.edu/ec2k/CourseListing.aspx?master_id=6534&master_version=1&course_area=1335&course_number=798&course_subtitle=00). Checked the [systemwide campus list](https://www.purdue.edu/home/about/systemwide-campuses/) and [Polytechnic locations](https://polytechnic.purdue.edu/locations).
 - [x] Ramapo College Of New Jersey — https://ramapo.instructure.com · [2026–27 course catalog](https://catalog.ramapo.edu/courses) and [Banner schedule](https://myssb.ramapo.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search) · 2,085 unique codes across undergraduate, graduate, doctorate, and both continuing education terms. Checked [accredited locations](https://www.msche.org/institution/0246/), verified all Fall 2026, Winter 2027, and Spring 2027 academic schedule codes including Paterson and off-campus sections, and included the [noncredit genealogy course](https://www.ramapo.edu/igg/certificate-program/).
 - [ ] Rowan University — https://canvas.rowan.edu
-- [ ] Sacramento City College — https://lrccd.instructure.com
+- [x] Sacramento City College — https://lrccd.instructure.com · [2026–27 official catalog](https://scc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 1,723 unique codes across 87 program pages. The [catalog](https://scc.losrios.edu/catalog) incorporates the January 2027 update and lists the main campus and both centers. Verified all [Fall 2026 and Spring 2027 schedule codes](https://scc.losrios.edu/classes) for the Davis and West Sacramento centers. Live HTTP refresh verified.
 - [ ] Saint Joseph's University — https://sju.instructure.com
 - [ ] Saint Peter's University — Saint Peter's University uses blackboard
 - [ ] Salt Lake Community College — https://slcc.instructure.com
