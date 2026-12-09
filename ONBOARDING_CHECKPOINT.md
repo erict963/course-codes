@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 46 of 114.
-- Next batch: Middlesex Community College.
+- Completed: 47 of 114.
+- Next batch: Montclair State University, Moorpark College, and New York Institute Of Technology.
 
 ### School checklist
 
@@ -68,7 +68,7 @@
 - [ ] Loyola Marymount University — Loyola Marymount University uses brightspace · **Needs human verification.** Verified 4,628 codes in the [2026–27 Academic Bulletin](https://bulletin.lmu.edu/course-descriptions/all-programs/) and 394 in the [Downtown Law catalog](https://webdb.lls.edu/courses/crs-listing.php). The bulletin covers the [Playa Vista programs](https://www.lmu.edu/siliconbeach/academics/), [Oakland credential](https://www.wscuc.org/locations/bishop-odowd-high-school/), and [Barcelona program](https://bulletin.lmu.edu/course-descriptions/mgem/). The separate [LMU Extension catalog](https://registration.xendirect.com/lmuextension/search.cfm) has 81 listings across all three offered sessions, including opaque non-degree program identifiers such as [`SDCXCohort 17`](https://registration.xendirect.com/lmuextension/courseDisplay.cfm?schID=11059). Proposed `SDCXCOHORT 17 SUBSTANCE USE DISORDERS COUNSELING`, which exceeds 40 characters. Confirm whether to omit program-level cohort registrations or include them with descriptive labels.
 - [x] Miami University — https://miamioh.instructure.com · [2026–27 General Bulletin](https://bulletin.miamioh.edu/courses-instruction/) · 4,841 codes across 113 subjects. The [bulletin covers all campuses](https://bulletin.miamioh.edu/courses-instruction/general-information/), including the [Oxford, regional, and Luxembourg locations](https://miamioh.edu/campuses-and-locations/). Split paired undergraduate and graduate listings such as `ACC 422/ACC 522` into their separately scheduled identifiers.
 - [x] Michigan Technological University — https://mtu.instructure.com · [2026–27 undergraduate and graduate catalogs](https://www.mtu.edu/catalog/courses/) · 2,509 codes (1,724 undergraduate and 785 graduate). Checked the Houghton campus, [Ann Arbor research institute](https://www.mtu.edu/mtri/about/), [Keweenaw Research Center](https://www.mtu.edu/research/about/centers-institutes/krc/), and [Traverse City research workspace and transfer partnership](https://www.mtu.edu/news/2021/10/michigan-tech-launches-traverse-city-research-workspace.html).
-- [ ] Middlesex Community College — https://middlesexcc.instructure.com
+- [x] Middlesex Community College — https://middlesexcc.instructure.com · [2026–27 academic catalog](https://catalog.middlesex.mass.edu/content.php?catoid=37&navoid=3646) and [Community Education listings](https://www.middlesex.edu/community/index.html) · 841 codes across eight academic catalog pages and seven noncredit pages. Checked Bedford, Lowell, [dual enrollment](https://www.middlesex.edu/admissions/dualenrollment/index.html), and the Lexington offerings in Personal Enrichment and Youth Programs. The [summer youth page](https://www.middlesex.edu/community/summeryouth.html) says there are no summer 2027 offerings. Direct HTTP returned an empty HTTP 202 for the academic course index. Live academic catalog refresh verified in installed Chrome.
 - [ ] Montclair State University — https://montclair.instructure.com
 - [ ] Moorpark College — https://vcccd.instructure.com
 - [ ] New York Institute Of Technology — https://nyit.instructure.com
