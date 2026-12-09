@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 43 of 114.
-- Next batch: Lake-Sumter State College and Lone Star College.
+- Completed: 44 of 114.
+- Next batch: Lone Star College.
 
 ### School checklist
 
@@ -61,7 +61,7 @@
 - [x] Iowa State University — https://iastate.instructure.com · [2026–27 course catalog](https://catalog.iastate.edu/azcourses/) · 8,473 codes across 181 subject pages. Checked the [Ames accreditation listing](https://www.hlcommission.org/institution/1238/), [Iowa Lakeside Laboratory](https://catalog.iastate.edu/azcourses/ia_ll/), and [Rome Program](https://www.design.iastate.edu/experiences/study-abroad/rome-center/). Used the official [UXD listing](https://catalog.iastate.edu/azcourses/uxd/) in place of the index’s broken link. [New experimental courses](https://catalog.iastate.edu/aboutthecatalog/) may appear in Workday before catalog publication.
 - [x] Irvine Valley College — https://canvas.socccd.edu · [2026–27 September catalog](https://irvine.curriqunet.com/Catalog) · 1,179 unique codes from the 72-subject index, Emeritus Institute, Common Course Numbering, and September additions. Checked [ATEP](https://www.ivc.edu/atep), [off-campus locations](https://www.ivc.edu/getting-campus), and [dual enrollment](https://www.ivc.edu/dual-enrollment/ccap). All 103 codes returned by 20 site searches across the [Fall 2026 and Spring 2027 schedules](https://www.ivc.edu/class-schedule) appear in the catalog output. Direct HTTP returned 403. Live refresh verified with Python Playwright and installed Google Chrome in headed mode.
 - [x] Kent State University — https://kentlearns.instructure.com · [2026–27 course catalog](https://catalog.kent.edu/coursesaz/) and [Florence semester courses](https://www.kent.edu/globaleducation/education-abroad/florence-semester-courses) · 8,543 codes across 187 subjects and the supplement. Checked the [campus list](https://www.kent.edu/locations) and [catalog program locations](https://catalog.kent.edu/programs/), all 63 podiatric medicine codes, and offerings for New York City, Paris, Columbus, and Washington, D.C. Live HTTP refresh verified.
-- [ ] Lake-Sumter State College — https://lssc.instructure.com
+- [x] Lake-Sumter State College — https://lssc.instructure.com · [2026–27 course catalog](https://lssc-public.courseleaf.com/courses/) · 425 codes across 109 subject pages. All 597 Spring 2027 [scheduled sections](https://www.lssc.edu/future-students/browse-classes/) matched codes in the catalog, including Four Corners, Leesburg, South Lake, Sumter, and online. Checked the [site list](https://www.lssc.edu/wp-content/uploads/clery-report-2026.pdf#page=5), including the AdventHealth Waterman nursing instructional site. Catalog updates are made in place. Direct HTTP returned empty HTTP 202 responses. Live refresh verified with Python Playwright and installed Google Chrome.
 - [ ] Lone Star College — Lone Star College uses D2L Brightspace
 - [ ] Los Angeles Valley College — https://ilearn.laccd.edu
 - [ ] Louisiana State University — https://lsu.instructure.com
