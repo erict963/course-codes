@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 28 of 114.
-- Next batch: Florida International University, Florida State University, and George Mason University.
+- Next batch: Florida State University and George Mason University.
 
 ### School checklist
 
@@ -48,7 +48,7 @@
 - [x] De Anza College — https://deanza.instructure.com · [2026–27 course catalog](https://deanza.elumenapp.com/catalog/2026-2027/course-listings) · 1,786 codes across 84 subjects and the [noncredit index](https://deanza.elumenapp.com/catalog/2026-2027/noncredit-course-listings). Verified all codes in the published Fall 2026 and Winter 2027 schedules, including [off-campus sites](https://www.deanza.edu/scheduling/offcampus.html). The current catalog links no separate addendum. [College minutes](https://www.deanza.edu/career-training/meetings/2026-02-25.html) confirm there is no Spring 2027 addendum.
 - [ ] East Carolina University — https://ecu.instructure.com · **Needs human verification.** The [dental course listing](https://dental.ecu.edu/ecu-sodm-course-map-with-hours/) uses numeric identifiers such as `8110`. Proposed output `8110 FOUNDATIONAL BIOLOGICAL SCIENCES I`. The [current undergraduate and graduate catalogs](https://registrar.ecu.edu/about-catalog/) and the [Brody medical electives](https://medicine.ecu.edu/studentaffairs/m4-course-availability/) provide department codes. Brody’s current [M3 syllabi](https://medicine.ecu.edu/studentaffairs/m3-elective-information/) link to SharePoint, so their public coverage is still unverified.
 - [ ] Fairleigh Dickinson University — Fairleigh Dickinson University uses blackboard · **Needs human verification.** The [official Self-Service catalog](https://selfservice.fdu.edu/Student/Courses/Search?keyword=dsci%2A) renders `DSCI_1142`. Proposed output `DSCI 1142` matches the [university schedule](https://www.fdu.edu/wp-content/uploads/2019/11/Fall2021SCHOnline2.pdf) and keeps the existing regex. [Coursefinder](https://www.fdu.edu/cf/) links Florham, Metropolitan, Vancouver, Wroxton, and online searches. Chrome returned course data. The minimal direct POST returned HTTP 400.
-- [ ] Florida International University — https://fiu.instructure.com
+- [ ] Florida International University — https://fiu.instructure.com · **Needs human verification.** The [2026–27 course catalog](https://catalog.fiu.edu/courses) has 8,607 listings across five designations and is institution-wide across the [official locations](https://www.fiu.edu/locations/). The Chrome CSV and direct search agree on the count. Some published listings have prefix-only identifiers, including [independent research](https://catalog.fiu.edu/courses/jcigC7Qq1PqrJLJCzd4v) as `MDE`. Proposed output `MDE INDEPENDENT RESEARCH EXPERIENCE`.
 - [ ] Florida State University — https://fsu.instructure.com
 - [ ] George Mason University — https://canvas.gmu.edu
 - [ ] Georgia Institute Of Technology — https://gatech.instructure.com
