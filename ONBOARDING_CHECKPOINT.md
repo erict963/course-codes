@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 28 of 114.
-- Next batch: George Mason University.
+- Completed: 29 of 114.
+- Next batch: Georgia Institute Of Technology.
 
 ### School checklist
 
@@ -50,7 +50,7 @@
 - [ ] Fairleigh Dickinson University — Fairleigh Dickinson University uses blackboard · **Needs human verification.** The [official Self-Service catalog](https://selfservice.fdu.edu/Student/Courses/Search?keyword=dsci%2A) renders `DSCI_1142`. Proposed output `DSCI 1142` matches the [university schedule](https://www.fdu.edu/wp-content/uploads/2019/11/Fall2021SCHOnline2.pdf) and keeps the existing regex. [Coursefinder](https://www.fdu.edu/cf/) links Florham, Metropolitan, Vancouver, Wroxton, and online searches. Chrome returned course data. The minimal direct POST returned HTTP 400.
 - [ ] Florida International University — https://fiu.instructure.com · **Needs human verification.** The [2026–27 course catalog](https://catalog.fiu.edu/courses) has 8,607 listings across five designations and is institution-wide across the [official locations](https://www.fiu.edu/locations/). The Chrome CSV and direct search agree on the count. Some published listings have prefix-only identifiers, including [independent research](https://catalog.fiu.edu/courses/jcigC7Qq1PqrJLJCzd4v) as `MDE`. Proposed output `MDE INDEPENDENT RESEARCH EXPERIENCE`.
 - [ ] Florida State University — https://fsu.instructure.com · **Needs human verification.** The [2026–27 General Bulletin](https://bulletin.fsu.edu/courses) has 8,941 active listings across undergraduate, graduate, law, and medicine. The Chrome and direct API counts match. It publishes `LAW****` for law transfer credit. Proposed regex change allows asterisks only in the exact `LAW****` identifier. Checked the [campus list](https://www.fsu.edu/academics/campuses), [Republic of Panama programs](https://panama.fsu.edu/academics), [Panama City Applied Studies Bulletin](https://ap.bulletin.fsu.edu/), and [medical teaching sites](https://med.fsu.edu/home/regionalMap).
-- [ ] George Mason University — https://canvas.gmu.edu
+- [x] George Mason University — https://canvas.gmu.edu · [2026–27 course catalog](https://catalog.gmu.edu/courses/), [new JD offerings](https://www.law.gmu.edu/academics/catalog/), and [Mason Korea Flex LLM schedules](https://www.law.gmu.edu/academics/schedule/) · 8,289 unique codes across 171 subjects and the law supplements. Checked the [campuses and instructional sites](https://www.gmu.edu/about/campuses). [Mason Korea](https://masonkorea.gmu.edu/course_sections) identifies the university catalog as authoritative. Verified Korea schedule samples against the catalog and included six additional Korea law codes.
 - [ ] Georgia Institute Of Technology — https://gatech.instructure.com
 - [ ] Glendale Community College — https://gcc.instructure.com
 - [ ] Highline College — https://canvas.highline.edu
