@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 25 of 114.
-- Next batch: CUNY Borough of Manhattan Community College and Cypress College.
+- Completed: 26 of 114.
+- Next batch: Cypress College.
 
 ### School checklist
 
@@ -43,7 +43,7 @@
 - [x] Colorado School Of Mines — https://elearning.mines.edu · [2026–27 undergraduate and graduate course index](https://catalog.mines.edu/coursesaz/) and [catalog addendum](https://catalog.mines.edu/catalogaddendum/) · 2,079 codes from 43 subjects, the addendum, and the [mechanical engineering curriculum](https://catalog.mines.edu/undergraduate/academics/degrees/bsinmechanicalengineering/) checked for [Mines–Guam](https://guam.mines.edu/). Preserved the approved `BIOLADD SPECIAL TOPICS` identifier.
 - [x] Colorado State University Fort Collins — https://colostate.instructure.com · [2026–27 General Catalog](https://catalog.colostate.edu/general-catalog/courses-az/) and [Ascend DVM curriculum map](https://vetmedbiosci.colostate.edu/dvm/wp-content/uploads/sites/6/2019/06/dvm-curriculum.pdf) · 7,531 codes across 143 subjects and the DVM supplement. Checked [Spur](https://provost.colostate.edu/csuspurstart/csu-spur-start-course-offerings/), [Sturm](https://learn.colostate.edu/about-us/sturm-collaboration-campus/), [Adams State](https://www.engr.colostate.edu/me/csu-asu/), and [Fairbanks](https://irpe-reports.colostate.edu/pdf/accreditation/Multi-Location%20Visit%202016%20HLC%20Response.pdf#page=3). Used CSU’s transcript identifiers for the Fairbanks 2+2 program. The standard parser preserves `CR CERT`, `CR CONRG`, and `CR EXCPT` as listed.
 - [x] Cosumnes River College — Cosumnes River College uses lrccd.instructure.com too · [2026–27 official catalog](https://crc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 1,425 codes across 89 program pages. The [catalog introduction](https://crc.losrios.edu/2026-2027-official-catalog/catalog-introduction) covers the main campus and Elk Grove Center and identifies the online catalog as the current source.
-- [ ] CUNY Borough Of Manhattan Community College — CUNY Borough Of Manhattan Community College uses d2l brightspace
+- [x] CUNY Borough Of Manhattan Community College — CUNY Borough Of Manhattan Community College uses d2l brightspace · [2026–27 course catalog](https://bmcc.catalog.cuny.edu/courses) · 1,278 unique codes from 1,280 published listings. Checked the [catalog’s campus profile](https://bmcc.catalog.cuny.edu/about/profile) and verified all codes in the Fall 2026 and Spring 2027 [CUNY in the Heights schedules](https://www.bmcc.cuny.edu/cuny-in-the-heights/academic-course-schedule/). Used the catalog subject and number fields to preserve the standard spaced format.
 - [ ] Cypress College — https://cypresscollege.instructure.com
 - [ ] De Anza College — https://deanza.instructure.com
 - [ ] East Carolina University — https://ecu.instructure.com
