@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 40 of 114.
-- Next batch: Irvine Valley College.
+- Completed: 41 of 114.
+- Next batch: Kent State University, Lake-Sumter State College, and Lone Star College.
 
 ### School checklist
 
@@ -59,7 +59,7 @@
 - [x] Imperial Valley College — https://imperial.instructure.com · [2026–27 catalog](https://www.imperial.edu/faculty-and-staff/archives/catalogs/2026-26-27-ivc-catalog-web.pdf) and [noncredit course descriptions](https://www.imperial.edu/faculty-and-staff/archives/catalogs/2026-2027-IVC-Catalog-2026-06-08_165323.pdf) · 673 codes including apprenticeships. Checked [off-campus locations](https://imperial.edu/about/_docs-images/2026-off-campus-locations.pdf) and every code in the [Spring 2027 dual-enrollment table](https://imperial.edu/students/dual-enrollment/current-courses.html). CurriQunet returned HTTP 403 in Chrome and direct HTTP. Used the official PDFs and preserved spaced prefixes such as `AU T 075`.
 - [ ] Indiana University — https://iu.instructure.com · **Needs human verification.** Verified 33 campus/term combinations in the [public course search](https://sisjee.iu.edu/sisigps-prd/web/igps/course/search/) across all nine [IU campus options](https://iu.edu/about/locations/). The separate [School of Medicine elective catalog](https://medicine.iu.edu/mse/education/electives) lists opaque identifiers across its nine regional campuses. For example, the [2026–27 feed](https://medicine.iu.edu/api/sitecore/PageContent/GetElectivesList?itemId=%7BC9288D3C-8CBC-4B09-912C-25C68E59DFC0%7D&academicYearId=b1e4e2a8-9c86-453d-6131-08dd7eaac4ec) lists Muncie General Surgery as `18SG700`. Proposed output is `18SG700 GENERAL SURGERY`.
 - [x] Iowa State University — https://iastate.instructure.com · [2026–27 course catalog](https://catalog.iastate.edu/azcourses/) · 8,473 codes across 181 subject pages. Checked the [Ames accreditation listing](https://www.hlcommission.org/institution/1238/), [Iowa Lakeside Laboratory](https://catalog.iastate.edu/azcourses/ia_ll/), and [Rome Program](https://www.design.iastate.edu/experiences/study-abroad/rome-center/). Used the official [UXD listing](https://catalog.iastate.edu/azcourses/uxd/) in place of the index’s broken link. [New experimental courses](https://catalog.iastate.edu/aboutthecatalog/) may appear in Workday before catalog publication.
-- [ ] Irvine Valley College — https://canvas.socccd.edu
+- [x] Irvine Valley College — https://canvas.socccd.edu · [2026–27 September catalog](https://irvine.curriqunet.com/Catalog) · 1,179 unique codes from the 72-subject index, Emeritus Institute, Common Course Numbering, and September additions. Checked [ATEP](https://www.ivc.edu/atep), [off-campus locations](https://www.ivc.edu/getting-campus), and [dual enrollment](https://www.ivc.edu/dual-enrollment/ccap). All 103 codes returned by 20 site searches across the [Fall 2026 and Spring 2027 schedules](https://www.ivc.edu/class-schedule) appear in the catalog output. Direct HTTP returned 403. Live refresh verified with Python Playwright and installed Google Chrome in headed mode.
 - [ ] Kent State University — https://kentlearns.instructure.com
 - [ ] Lake-Sumter State College — https://lssc.instructure.com
 - [ ] Lone Star College — Lone Star College uses D2L Brightspace
