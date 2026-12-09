@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 48 of 114.
-- Next batch: Moorpark College and New York Institute Of Technology.
+- Completed: 49 of 114.
+- Next batch: New York Institute Of Technology.
 
 ### School checklist
 
@@ -70,7 +70,7 @@
 - [x] Michigan Technological University — https://mtu.instructure.com · [2026–27 undergraduate and graduate catalogs](https://www.mtu.edu/catalog/courses/) · 2,509 codes (1,724 undergraduate and 785 graduate). Checked the Houghton campus, [Ann Arbor research institute](https://www.mtu.edu/mtri/about/), [Keweenaw Research Center](https://www.mtu.edu/research/about/centers-institutes/krc/), and [Traverse City research workspace and transfer partnership](https://www.mtu.edu/news/2021/10/michigan-tech-launches-traverse-city-research-workspace.html).
 - [x] Middlesex Community College — https://middlesexcc.instructure.com · [2026–27 academic catalog](https://catalog.middlesex.mass.edu/content.php?catoid=37&navoid=3646) and [Community Education listings](https://www.middlesex.edu/community/index.html) · 841 codes across eight academic catalog pages and seven noncredit pages. Checked Bedford, Lowell, [dual enrollment](https://www.middlesex.edu/admissions/dualenrollment/index.html), and the Lexington offerings in Personal Enrichment and Youth Programs. The [summer youth page](https://www.middlesex.edu/community/summeryouth.html) says there are no summer 2027 offerings. Direct HTTP returned an empty HTTP 202 for the academic course index. Live academic catalog refresh verified in installed Chrome.
 - [x] Montclair State University — https://montclair.instructure.com · [2026–27 Courses A–Z](http://catalog.montclair.edu/coursesaz/) · 5,532 codes across 193 undergraduate and graduate subjects, including 29 designated Bloomfield subjects. Checked the [Montclair and Bloomfield campus list](https://www.montclair.edu/campus-life/our-campuses). Preserved catalog identifiers such as `GRAD CMP` and `SASE FTE`.
-- [ ] Moorpark College — https://vcccd.instructure.com
+- [x] Moorpark College — https://vcccd.instructure.com · [2026–27 catalog index](https://catalog.vcccd.edu/moorpark/programs-courses/) and [addendum](https://catalog.vcccd.edu/moorpark/addendum/) · 1,122 codes across 77 catalog pages and the supplement, including noncredit and renamed course `TTHA M30`. Checked the [district campus profile](https://www.vcccd.edu/index.php/about-the-district), [Teaching Zoo](https://zoo.moorparkcollege.edu/), and [dual enrollment partnerships](https://www.moorparkcollege.edu/departments/student-services/dual-enrollment/high-school-partnership-pathway).
 - [ ] New York Institute Of Technology — https://nyit.instructure.com
 - [ ] Northeastern University — https://northeastern.instructure.com
 - [ ] Northern Virginia Community College — https://nvcc.instructure.com
