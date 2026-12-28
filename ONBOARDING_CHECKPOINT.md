@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 64 of 114.
-- Next unreviewed batch: San Diego State University, San Jose State University, and Seton Hall University.
+- Next unreviewed batch: San Jose State University, Seton Hall University, and South Louisiana Community College.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -85,7 +85,7 @@
 - [x] Saint Joseph's University — https://sju.instructure.com · [2026–27 course catalog](https://academiccatalog.sju.edu/courses/) · 3,459 codes total across 89 subjects, including 16 codes from [Lancaster cohort worksheets](https://www.sju.edu/lancaster/offices/advising/advising-resources). Checked [Hawk Hill, University City, and Lancaster](https://www.sju.edu/location). Both pages of the [continuing education catalog](https://continuing-ed.sju.edu/) publish titles without course numbers. Headed Google Chrome refresh verified.
 - [x] Saint Peter's University — Saint Peter's University uses blackboard · 2,039 codes from the 2026–27 [undergraduate](https://catalogs.saintpeters.edu/undergraduate/coursesofinstruction/) and [graduate](https://catalogs.saintpeters.edu/graduate/coursesofinstruction/) catalogs. Checked [accredited sites](https://www.msche.org/institution/0232/) and [Lakewood partner programs](https://www.saintpeters.edu/academics/adult-programs/partners/). Excluded six placeholders, status and exam entries. Live HTTP refresh verified.
 - [ ] Salt Lake Community College — https://slcc.instructure.com · **Needs human verification**. [Workforce Training](https://www.slcc.edu/workforce-training/index.aspx) links to the SLCC-branded [Medical Billing and Coding course](https://careertraining.slcc.edu/training-programs/medical-billing-coding-voucher-included/), which explicitly lists Course Code GES1014. Propose `GES1014 MEDICAL BILLING AND CODING` using the shared ed2go convention. The [academic index](https://catalog.slcc.edu/content.php?catoid=28&navoid=9704) needs headed Chrome (HTTP 202) and a listing-only selector. Include [Enrole](https://www.enrole.com/slcc/jsp/index.jsp) and check the [addendum](https://catalog.slcc.edu/content.php?catoid=28&navoid=10554).
-- [ ] San Diego State University — https://sdsu.instructure.com
+- [ ] San Diego State University — https://sdsu.instructure.com · **Needs human verification**. [Global Campus](https://globalcampus.sdsu.edu/explore/sdsu-global-campus-online-programs/online-personal-enrichment-courses/) links to [Accounting Fundamentals](https://www.ed2go.com/cessdsu/online-courses/accounting-fundamentals/), which publishes both instructor-moderated and self-guided codes. Propose `FUN ACCOUNTING FUNDAMENTALS` and `T9186 ACCOUNTING FUNDAMENTALS`. [Academic course descriptions](https://catalog.sdsu.edu/content.php?catoid=12&navoid=1121) returned HTTP 202 directly and loaded pages 1 and 2 in headed Chrome.
 - [ ] San Jose State University — https://sjsu.instructure.com
 - [ ] Seton Hall University — https://setonhall.instructure.com
 - [ ] South Louisiana Community College — https://solacc.instructure.com
