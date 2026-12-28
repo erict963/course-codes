@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 64 of 114.
-- Next unreviewed batch: San Jose State University, Seton Hall University, and South Louisiana Community College.
+- Next unreviewed batch: Seton Hall University, South Louisiana Community College, and Southeastern Louisiana University.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -86,7 +86,7 @@
 - [x] Saint Peter's University — Saint Peter's University uses blackboard · 2,039 codes from the 2026–27 [undergraduate](https://catalogs.saintpeters.edu/undergraduate/coursesofinstruction/) and [graduate](https://catalogs.saintpeters.edu/graduate/coursesofinstruction/) catalogs. Checked [accredited sites](https://www.msche.org/institution/0232/) and [Lakewood partner programs](https://www.saintpeters.edu/academics/adult-programs/partners/). Excluded six placeholders, status and exam entries. Live HTTP refresh verified.
 - [ ] Salt Lake Community College — https://slcc.instructure.com · **Needs human verification**. [Workforce Training](https://www.slcc.edu/workforce-training/index.aspx) links to the SLCC-branded [Medical Billing and Coding course](https://careertraining.slcc.edu/training-programs/medical-billing-coding-voucher-included/), which explicitly lists Course Code GES1014. Propose `GES1014 MEDICAL BILLING AND CODING` using the shared ed2go convention. The [academic index](https://catalog.slcc.edu/content.php?catoid=28&navoid=9704) needs headed Chrome (HTTP 202) and a listing-only selector. Include [Enrole](https://www.enrole.com/slcc/jsp/index.jsp) and check the [addendum](https://catalog.slcc.edu/content.php?catoid=28&navoid=10554).
 - [ ] San Diego State University — https://sdsu.instructure.com · **Needs human verification**. [Global Campus](https://globalcampus.sdsu.edu/explore/sdsu-global-campus-online-programs/online-personal-enrichment-courses/) links to [Accounting Fundamentals](https://www.ed2go.com/cessdsu/online-courses/accounting-fundamentals/), which publishes both instructor-moderated and self-guided codes. Propose `FUN ACCOUNTING FUNDAMENTALS` and `T9186 ACCOUNTING FUNDAMENTALS`. [Academic course descriptions](https://catalog.sdsu.edu/content.php?catoid=12&navoid=1121) returned HTTP 202 directly and loaded pages 1 and 2 in headed Chrome.
-- [ ] San Jose State University — https://sjsu.instructure.com
+- [ ] San Jose State University — https://sjsu.instructure.com · **Needs human verification**. [Continuing Education](https://www.sjsu.edu/online/programs/continuing-education/index.php) links to the [Pharmacy Technician course](https://careertraining.ed2go.com/sjsu/training-programs/pharmacy-technician/) with Course Code GES117. Propose `GES117 PHARMACY TECHNICIAN`. Check VESi and [Main, South, and Moss Landing](https://www.sjsu.edu/aiie/docs/accreditation/2025/SJSU%20-%20Team%20Report%20SV%20Spring%202025.pdf#page=3). [Academic course descriptions](https://catalog.sjsu.edu/content.php?catoid=23&navoid=8469) loaded in headed Chrome, empty over HTTP.
 - [ ] Seton Hall University — https://setonhall.instructure.com
 - [ ] South Louisiana Community College — https://solacc.instructure.com
 - [ ] Southeastern Louisiana University — https://southeastern.instructure.com
