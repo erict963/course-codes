@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 64 of 114.
-- Next unreviewed batch: Salt Lake Community College, San Diego State University, and San Jose State University.
+- Next unreviewed batch: San Diego State University, San Jose State University, and Seton Hall University.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -84,7 +84,7 @@
 - [x] Sacramento City College — https://lrccd.instructure.com · [2026–27 official catalog](https://scc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 1,723 unique codes across 87 program pages. The [catalog](https://scc.losrios.edu/catalog) incorporates the January 2027 update and lists the main campus and both centers. Verified all [Fall 2026 and Spring 2027 schedule codes](https://scc.losrios.edu/classes) for the Davis and West Sacramento centers. Live HTTP refresh verified.
 - [x] Saint Joseph's University — https://sju.instructure.com · [2026–27 course catalog](https://academiccatalog.sju.edu/courses/) · 3,459 codes total across 89 subjects, including 16 codes from [Lancaster cohort worksheets](https://www.sju.edu/lancaster/offices/advising/advising-resources). Checked [Hawk Hill, University City, and Lancaster](https://www.sju.edu/location). Both pages of the [continuing education catalog](https://continuing-ed.sju.edu/) publish titles without course numbers. Headed Google Chrome refresh verified.
 - [x] Saint Peter's University — Saint Peter's University uses blackboard · 2,039 codes from the 2026–27 [undergraduate](https://catalogs.saintpeters.edu/undergraduate/coursesofinstruction/) and [graduate](https://catalogs.saintpeters.edu/graduate/coursesofinstruction/) catalogs. Checked [accredited sites](https://www.msche.org/institution/0232/) and [Lakewood partner programs](https://www.saintpeters.edu/academics/adult-programs/partners/). Excluded six placeholders, status and exam entries. Live HTTP refresh verified.
-- [ ] Salt Lake Community College — https://slcc.instructure.com
+- [ ] Salt Lake Community College — https://slcc.instructure.com · **Needs human verification**. [Workforce Training](https://www.slcc.edu/workforce-training/index.aspx) links to the SLCC-branded [Medical Billing and Coding course](https://careertraining.slcc.edu/training-programs/medical-billing-coding-voucher-included/), which explicitly lists Course Code GES1014. Propose `GES1014 MEDICAL BILLING AND CODING` using the shared ed2go convention. The [academic index](https://catalog.slcc.edu/content.php?catoid=28&navoid=9704) needs headed Chrome (HTTP 202) and a listing-only selector. Include [Enrole](https://www.enrole.com/slcc/jsp/index.jsp) and check the [addendum](https://catalog.slcc.edu/content.php?catoid=28&navoid=10554).
 - [ ] San Diego State University — https://sdsu.instructure.com
 - [ ] San Jose State University — https://sjsu.instructure.com
 - [ ] Seton Hall University — https://setonhall.instructure.com
