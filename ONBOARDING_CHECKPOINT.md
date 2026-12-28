@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 65 of 114.
-- Next unreviewed batch: South Louisiana Community College, Southeastern Louisiana University, and Southern Methodist University.
+- Next unreviewed batch: Southeastern Louisiana University, Southern Methodist University, and St. John's University.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -88,7 +88,7 @@
 - [ ] San Diego State University — https://sdsu.instructure.com · **Needs human verification**. [Global Campus](https://globalcampus.sdsu.edu/explore/sdsu-global-campus-online-programs/online-personal-enrichment-courses/) links to [Accounting Fundamentals](https://www.ed2go.com/cessdsu/online-courses/accounting-fundamentals/), which publishes both instructor-moderated and self-guided codes. Propose `FUN ACCOUNTING FUNDAMENTALS` and `T9186 ACCOUNTING FUNDAMENTALS`. [Academic course descriptions](https://catalog.sdsu.edu/content.php?catoid=12&navoid=1121) returned HTTP 202 directly and loaded pages 1 and 2 in headed Chrome.
 - [ ] San Jose State University — https://sjsu.instructure.com · **Needs human verification**. [Continuing Education](https://www.sjsu.edu/online/programs/continuing-education/index.php) links to the [Pharmacy Technician course](https://careertraining.ed2go.com/sjsu/training-programs/pharmacy-technician/) with Course Code GES117. Propose `GES117 PHARMACY TECHNICIAN`. Check VESi and [Main, South, and Moss Landing](https://www.sjsu.edu/aiie/docs/accreditation/2025/SJSU%20-%20Team%20Report%20SV%20Spring%202025.pdf#page=3). [Academic course descriptions](https://catalog.sjsu.edu/content.php?catoid=23&navoid=8469) loaded in headed Chrome, empty over HTTP.
 - [x] Seton Hall University — https://setonhall.instructure.com · 5,701 codes from the [2026–27 catalog search](https://catalogue.shu.edu/course-search/) covering undergraduate, graduate, and law. Verified [campuses](https://www.shu.edu/about.html) and checked the [professional education index](https://www.shu.edu/continuing-education/non-credit-and-professional-certificate-programs.html), which lists titles without identifiers. All 5,742 search records retrieved across 156 subjects, plus three confirmed empty filters. Excluded 40 registration and external study records and the matriculation exam. Retained mentored research RGCN 8000. Headed Chrome verified after direct HTTP 202.
-- [ ] South Louisiana Community College — https://solacc.instructure.com
+- [ ] South Louisiana Community College — https://solacc.instructure.com · **Needs human verification**. [Continuing Education](https://www.solacc.edu/continuing-education/continuing-education-test-prep) links to [Accounting Fundamentals](https://www.ed2go.com/solacc/online-courses/accounting-fundamentals/). Propose `FUN ACCOUNTING FUNDAMENTALS` and `T9186 ACCOUNTING FUNDAMENTALS` for its two delivery modes. The [academic index](https://catalog.solacc.edu/content.php?catoid=23&navoid=11125) loaded two pages in headed Chrome, empty over HTTP. Listings such as CIVL 1321 Surveying III Lab omit the usual hyphen delimiter.
 - [ ] Southeastern Louisiana University — https://southeastern.instructure.com
 - [ ] Southern Methodist University — https://smucommons.instructure.com
 - [ ] St. John's University — https://stjohnschs.instructure.com
