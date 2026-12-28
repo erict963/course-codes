@@ -9,8 +9,15 @@ from playwright.sync_api import sync_playwright
 from _common.augusoft_catalog import course_identifier
 
 
+def ed2go_identifier(code, title):
+    identifier = course_identifier(code.upper(), title)
+    # Truncation can leave fragments such as "(VOUCHER" or "(EXAM COST".
+    shortened = re.sub(r'\s*\([^()]*$', '', identifier)
+    return shortened if ' ' in shortened else identifier
+
+
 def ed2go_page(page, url):
-    response = page.goto(url, wait_until='domcontentloaded', timeout=45000)
+    response = page.goto(url, wait_until='domcontentloaded', timeout=90000)
     if response.status != 200:
         raise ValueError(f'Ed2go catalog returned HTTP {response.status} at {url}')
     return BeautifulSoup(page.content(), 'html.parser')
@@ -32,7 +39,7 @@ def fundamentals_codes(page, fundamentals_url):
             records = [entry['item'] for entry in item['itemListElement']]
             if len(records) != total:
                 raise ValueError(f'Ed2go Fundamentals returned {len(records)} of {total} courses')
-            return {course_identifier(course['courseCode'].upper(), course['name']) for course in records}
+            return {ed2go_identifier(course['courseCode'], course['name']) for course in records}
     raise ValueError('Missing ed2go Fundamentals course records')
 
 
@@ -51,13 +58,16 @@ def career_codes(page, career_url):
             payload = link['onclick'].partition('publishAnalyticsEvent(')[2]
             data, _ = json.JSONDecoder().raw_decode(payload)
             product, = data['ecommerce']['click']['products']
-            records[link['href']] = course_identifier(product['id'].upper(), product['name'])
+            records[link['href']] = ed2go_identifier(product['id'], product['name'])
     if len(records) != int(total[1]):
         raise ValueError(f'Ed2go Career Training returned {len(records)} of {total[1]} courses')
     return set(records.values())
 
 
 def fetch_ed2go_codes(fundamentals_url, career_url):
+    """Pass None for a catalog the school does not offer."""
+    if not fundamentals_url and not career_url:
+        raise ValueError('Expected an ed2go catalog URL')
     with sync_playwright() as playwright:
         # Both school-branded ed2go sites reject direct HTTP outside installed Chrome.
         browser = playwright.chromium.launch(channel='chrome', headless=False)
@@ -66,8 +76,10 @@ def fetch_ed2go_codes(fundamentals_url, career_url):
             '**/*', lambda route: route.continue_()
             if route.request.resource_type == 'document' else route.abort(),
         )
-        fundamentals = fundamentals_codes(page, fundamentals_url)
-        career = career_codes(page, career_url)
-        browser.close()
+        try:
+            fundamentals = fundamentals_codes(page, fundamentals_url) if fundamentals_url else set()
+            career = career_codes(page, career_url) if career_url else set()
+        finally:
+            browser.close()
     print(f'Ed2go: {len(fundamentals)} Fundamentals codes and {len(career)} Career Training codes')
     return fundamentals | career
