@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 66 of 114.
-- Next unreviewed batch: Southern Methodist University, St. John's University, and Stevens Institute Of Technology.
+- Completed: 67 of 114.
+- Next unreviewed batch: St. John's University, Stevens Institute Of Technology, and Tarrant County College.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -90,7 +90,7 @@
 - [x] Seton Hall University — https://setonhall.instructure.com · 5,701 codes from the [2026–27 catalog search](https://catalogue.shu.edu/course-search/) covering undergraduate, graduate, and law. Verified [campuses](https://www.shu.edu/about.html) and checked the [professional education index](https://www.shu.edu/continuing-education/non-credit-and-professional-certificate-programs.html), which lists titles without identifiers. All 5,742 search records retrieved across 156 subjects, plus three confirmed empty filters. Excluded 40 registration and external study records and the matriculation exam. Retained mentored research RGCN 8000. Headed Chrome verified after direct HTTP 202.
 - [ ] South Louisiana Community College — https://solacc.instructure.com · **Needs human verification**. [Continuing Education](https://www.solacc.edu/continuing-education/continuing-education-test-prep) links to [Accounting Fundamentals](https://www.ed2go.com/solacc/online-courses/accounting-fundamentals/). Propose `FUN ACCOUNTING FUNDAMENTALS` and `T9186 ACCOUNTING FUNDAMENTALS` for its two delivery modes. The [academic index](https://catalog.solacc.edu/content.php?catoid=23&navoid=11125) loaded two pages in headed Chrome, empty over HTTP. Listings such as CIVL 1321 Surveying III Lab omit the usual hyphen delimiter.
 - [x] Southeastern Louisiana University — https://southeastern.instructure.com · 2,861 codes from the [2026–27 course descriptions](https://catalog.southeastern.edu/content.php?catoid=6&navoid=190). Checked [Hammond](https://www.southeastern.edu/visit/), [Baton Rouge nursing and Livingston](https://www.southeastern.edu/admin/student-technology-center/labs/hours/). The [Lifelong Learning listings](https://southeastern.nbsstore.net/life-long-learning) at both sites publish titles without course identifiers. Headed Chrome refresh verified after an empty direct HTTP response.
-- [ ] Southern Methodist University — https://smucommons.instructure.com
+- [x] Southern Methodist University — https://smucommons.instructure.com · 6,777 unique codes from 6,693 published [academic listings](https://catalog.smu.edu/courses) and 85 [CAPE codes](https://go.smu.edu/search/publicCourseAdvancedSearch.do?method=doPaginatedSearch&searchType=direct&courseSearch.courseDescriptionKeyword=) across two search pages and nine program areas. Excluded conference sponsorships. Checked [campuses](https://www.smu.edu/aboutsmu/facts/location) and the Taos [January](https://www.smu.edu/taos/students/courses/jan-term-courses) and [summer](https://www.smu.edu/taos/students/courses/summer-courses) offerings. Four legacy prerequisite references omitted. Live HTTP refresh verified.
 - [ ] St. John's University — https://stjohnschs.instructure.com
 - [ ] Stevens Institute Of Technology — Stevens Institute Of Technology too hard to find
 - [ ] Tarrant County College — https://canvas.tccd.edu
