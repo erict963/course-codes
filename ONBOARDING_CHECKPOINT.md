@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 63 of 114.
-- Next unreviewed batch: Saint Peter's University, Salt Lake Community College, and San Diego State University.
+- Completed: 64 of 114.
+- Next unreviewed batch: Salt Lake Community College, San Diego State University, and San Jose State University.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -83,7 +83,7 @@
 - [x] Rowan University — https://canvas.rowan.edu · 6,116 codes from the [2026–27 academic catalog](https://catalog.rowan.edu/content.php?catoid=18&navoid=1667), all five current [Section Tally](https://sectiontally.rowan.edu/) terms, [ed2go Fundamentals](https://www.ed2go.com/rowan/), [Career Training](https://careertraining.rowan.edu/training-programs/), and two Bargaining Table Academy codes in the [Professional Development catalog](https://onlinepd.rowan.edu/). Verified [campuses](https://www.rowan.edu/about/fast-facts/), [accredited sites](https://www.msche.org/institution/0218/), [county-college pathways](https://www.rowan.edu/admissions/alternate-admissions-paths/county-college-partners/), and Cooper, Rowan-Virtua, and Shreiber offerings in Section Tally. The other Professional Development listings, including medical continuing education, publish titles without distinct course codes. Live refresh verified with headed Google Chrome and HTTP.
 - [x] Sacramento City College — https://lrccd.instructure.com · [2026–27 official catalog](https://scc.losrios.edu/2026-2027-official-catalog/programs-of-study/list-of-programs) · 1,723 unique codes across 87 program pages. The [catalog](https://scc.losrios.edu/catalog) incorporates the January 2027 update and lists the main campus and both centers. Verified all [Fall 2026 and Spring 2027 schedule codes](https://scc.losrios.edu/classes) for the Davis and West Sacramento centers. Live HTTP refresh verified.
 - [x] Saint Joseph's University — https://sju.instructure.com · [2026–27 course catalog](https://academiccatalog.sju.edu/courses/) · 3,459 codes total across 89 subjects, including 16 codes from [Lancaster cohort worksheets](https://www.sju.edu/lancaster/offices/advising/advising-resources). Checked [Hawk Hill, University City, and Lancaster](https://www.sju.edu/location). Both pages of the [continuing education catalog](https://continuing-ed.sju.edu/) publish titles without course numbers. Headed Google Chrome refresh verified.
-- [ ] Saint Peter's University — Saint Peter's University uses blackboard
+- [x] Saint Peter's University — Saint Peter's University uses blackboard · 2,039 codes from the 2026–27 [undergraduate](https://catalogs.saintpeters.edu/undergraduate/coursesofinstruction/) and [graduate](https://catalogs.saintpeters.edu/graduate/coursesofinstruction/) catalogs. Checked [accredited sites](https://www.msche.org/institution/0232/) and [Lakewood partner programs](https://www.saintpeters.edu/academics/adult-programs/partners/). Excluded six placeholders, status and exam entries. Live HTTP refresh verified.
 - [ ] Salt Lake Community College — https://slcc.instructure.com
 - [ ] San Diego State University — https://sdsu.instructure.com
 - [ ] San Jose State University — https://sjsu.instructure.com
