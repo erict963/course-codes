@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 67 of 114.
-- Next unreviewed batch: St. John's University, Stevens Institute Of Technology, and Tarrant County College.
+- Next unreviewed batch: Stevens Institute Of Technology, Tarrant County College, and Temple University.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -91,7 +91,7 @@
 - [ ] South Louisiana Community College — https://solacc.instructure.com · **Needs human verification**. [Continuing Education](https://www.solacc.edu/continuing-education/continuing-education-test-prep) links to [Accounting Fundamentals](https://www.ed2go.com/solacc/online-courses/accounting-fundamentals/). Propose `FUN ACCOUNTING FUNDAMENTALS` and `T9186 ACCOUNTING FUNDAMENTALS` for its two delivery modes. The [academic index](https://catalog.solacc.edu/content.php?catoid=23&navoid=11125) loaded two pages in headed Chrome, empty over HTTP. Listings such as CIVL 1321 Surveying III Lab omit the usual hyphen delimiter.
 - [x] Southeastern Louisiana University — https://southeastern.instructure.com · 2,861 codes from the [2026–27 course descriptions](https://catalog.southeastern.edu/content.php?catoid=6&navoid=190). Checked [Hammond](https://www.southeastern.edu/visit/), [Baton Rouge nursing and Livingston](https://www.southeastern.edu/admin/student-technology-center/labs/hours/). The [Lifelong Learning listings](https://southeastern.nbsstore.net/life-long-learning) at both sites publish titles without course identifiers. Headed Chrome refresh verified after an empty direct HTTP response.
 - [x] Southern Methodist University — https://smucommons.instructure.com · 6,777 unique codes from 6,693 published [academic listings](https://catalog.smu.edu/courses) and 85 [CAPE codes](https://go.smu.edu/search/publicCourseAdvancedSearch.do?method=doPaginatedSearch&searchType=direct&courseSearch.courseDescriptionKeyword=) across two search pages and nine program areas. Excluded conference sponsorships. Checked [campuses](https://www.smu.edu/aboutsmu/facts/location) and the Taos [January](https://www.smu.edu/taos/students/courses/jan-term-courses) and [summer](https://www.smu.edu/taos/students/courses/summer-courses) offerings. Four legacy prerequisite references omitted. Live HTTP refresh verified.
-- [ ] St. John's University — https://stjohnschs.instructure.com
+- [ ] St. John's University — https://stjohnschs.instructure.com · **Needs human verification**. [Banner Course Search](https://reg-prod.stjohns.elluciancloud.com:8103/StudentRegistrationSsb/ssb/term/termSelection?mode=courseSearch) offers 96 terms. Fall 2027 lists three-credit `BUS HON_I` (Business Honors I, EIRP), also found in Spring 2022. See [experiential consulting](https://www.stjohns.edu/academics/schools/peter-j-tobin-college-business/tobins-experiential-learning/tobin-strategic-consulting). Propose allowing an underscore for this identifier. The registered Canvas host belongs to [St. John’s College High School](https://www.stjohnschs.org/userfiles/sjchsmvc/documents/parents-resources/Creating-Parent-Canvas-Account.pdf). Verify [stjohns.instructure.com](https://www.stjohns.edu/sites/default/files/uploads/Grants_Bulletin_Fall_2020.pdf#page=3) before onboarding.
 - [ ] Stevens Institute Of Technology — Stevens Institute Of Technology too hard to find
 - [ ] Tarrant County College — https://canvas.tccd.edu
 - [ ] Temple University — https://canvas.temple.edu
