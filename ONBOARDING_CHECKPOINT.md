@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 74 of 114.
-- Next unreviewed batch: Texas Tech University, University Of Alabama, and University Of Alabama, Huntsville.
+- Completed: 75 of 114.
+- Next unreviewed batch: University Of Alabama, University Of Alabama, Huntsville, and University Of Arizona.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -95,7 +95,7 @@
 - [x] Stevens Institute Of Technology — Stevens Institute Of Technology too hard to find · 2,132 codes across 2,176 published [2026–27 catalog records](https://stevens.catalog.prod.coursedog.com/courses). Omitted 44 standalone examinations and proposal defenses. Preserved the approved cross-listed identifiers up to 46 characters. Checked [Hoboken and Picatinny Arsenal](https://www.msche.org/institution/0235/?pss=true) and [Picatinny engineering programs](https://www.stevens.edu/corporate-relations/graduate-corporate-education/corporate-education-partners/corporate-education-for-picatinny-employees). Live HTTP refresh verified.
 - [x] Tarrant County College — https://canvas.tccd.edu · 1,781 codes from the district [academic](https://catalog.tccd.edu/courses) and [continuing education](https://ce.catalog.tccd.edu/courses) searches. Verified all six [campuses](https://www.tccd.edu/locations/), [academic addenda](https://catalog.tccd.edu/addenda) and [CE updates](https://ce.catalog.tccd.edu/ceaddenda). Excluded five standalone FAA and fire assessments. Live HTTP refresh verified.
 - [ ] Temple University — https://canvas.temple.edu · **Needs human verification**. [Noncredit design course](https://noncredit.temple.edu/search/publicCourseSearchDetails.do?method=load&courseId=44984662) uses numeric `1003`. Propose `1003 NORTH PHILLY MICRO DESIGN CHALLENGE` and concise titles for opaque codes alongside all 93 [Banner terms](https://prd-xereg.temple.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=courseSearch).
-- [ ] Texas Tech University — https://texastech.instructure.com
+- [x] Texas Tech University — https://texastech.instructure.com · 6,590 codes from 6,427 [undergraduate and graduate](https://catalog.ttu.edu/content.php?catoid=26&navoid=2326) and 166 [law](https://catalog.ttu.edu/content.php?catoid=27&navoid=2398) codes. Checked the [addendum](https://catalog.ttu.edu/content.php?catoid=26&navoid=2338), [regional sites](https://www.depts.ttu.edu/irim/Reports/StateReports/TTU/LAR/TTU-LAR-2026-2027.pdf#page=6), [Costa Rica](https://www.ttu.edu/costa-rica/about-us/faq.php), and [online programs](https://catalog.ttu.edu/preview_entity.php?catoid=26&ent_oid=2072). Live headed Chrome refresh verified after HTTP 202.
 - [ ] University Of Alabama — https://uab.instructure.com
 - [ ] University Of Alabama, Huntsville — https://uah.instructure.com
 - [ ] University Of Arizona — University of Arizona uses d2l brightspace

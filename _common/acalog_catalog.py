@@ -43,6 +43,11 @@ def fetch_catalog(
         raise ValueError(f'No course-description link on {catalog_url}.')
     index_url = urljoin(catalog_url, index['href'])
 
+    return fetch_index(browser_page, index_url, course_link)
+
+
+def fetch_index(browser_page: Page, index_url: str, course_link: str = COURSE_LINK) -> list[str]:
+    """Read an Acalog course index, including catalogs without a sidebar link."""
     pages = {1: index_url}
     visited = set()
     codes = set()
