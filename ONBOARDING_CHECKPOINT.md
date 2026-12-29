@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 73 of 114.
-- Next unreviewed batch: Tarrant County College, Temple University, and Texas Tech University.
+- Completed: 74 of 114.
+- Next unreviewed batch: Temple University, Texas Tech University, and University Of Alabama.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -93,7 +93,7 @@
 - [x] Southern Methodist University — https://smucommons.instructure.com · 6,777 unique codes from 6,693 published [academic listings](https://catalog.smu.edu/courses) and 85 [CAPE codes](https://go.smu.edu/search/publicCourseAdvancedSearch.do?method=doPaginatedSearch&searchType=direct&courseSearch.courseDescriptionKeyword=) across two search pages and nine program areas. Excluded conference sponsorships. Checked [campuses](https://www.smu.edu/aboutsmu/facts/location) and the Taos [January](https://www.smu.edu/taos/students/courses/jan-term-courses) and [summer](https://www.smu.edu/taos/students/courses/summer-courses) offerings. Four legacy prerequisite references omitted. Live HTTP refresh verified.
 - [x] St. John's University — https://stjohns.instructure.com · 12,895 codes from [Banner Course Search](https://reg-prod.stjohns.elluciancloud.com:8103/StudentRegistrationSsb/ssb/term/termSelection?mode=courseSearch) across all 96 public terms (730,308 listings), including law and professional education. Checked [campuses and international locations](https://www.stjohns.edu/sites/default/files/2025-05/St._John%27s_University_Brand_Identity_Guide_2025.pdf#page=13), kept the approved `BUS HON_I`, and verified the [Canvas origin](https://www.stjohns.edu/sites/default/files/uploads/Grants_Bulletin_Fall_2020.pdf#page=3) against the live university-branded sign-in. Live HTTP refresh verified.
 - [x] Stevens Institute Of Technology — Stevens Institute Of Technology too hard to find · 2,132 codes across 2,176 published [2026–27 catalog records](https://stevens.catalog.prod.coursedog.com/courses). Omitted 44 standalone examinations and proposal defenses. Preserved the approved cross-listed identifiers up to 46 characters. Checked [Hoboken and Picatinny Arsenal](https://www.msche.org/institution/0235/?pss=true) and [Picatinny engineering programs](https://www.stevens.edu/corporate-relations/graduate-corporate-education/corporate-education-partners/corporate-education-for-picatinny-employees). Live HTTP refresh verified.
-- [ ] Tarrant County College — https://canvas.tccd.edu
+- [x] Tarrant County College — https://canvas.tccd.edu · 1,781 codes from the district [academic](https://catalog.tccd.edu/courses) and [continuing education](https://ce.catalog.tccd.edu/courses) searches. Verified all six [campuses](https://www.tccd.edu/locations/), [academic addenda](https://catalog.tccd.edu/addenda) and [CE updates](https://ce.catalog.tccd.edu/ceaddenda). Excluded five standalone FAA and fire assessments. Live HTTP refresh verified.
 - [ ] Temple University — https://canvas.temple.edu
 - [ ] Texas Tech University — https://texastech.instructure.com
 - [ ] University Of Alabama — https://uab.instructure.com

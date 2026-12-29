@@ -20,7 +20,18 @@ ACTIVE_COURSE = {
 }
 
 
-def fetch_active_courses(origin: str, *course_filters: dict) -> list[dict]:
+def _expand(payload, index):
+    value = payload[index]
+    if isinstance(value, dict):
+        return {key: _expand(payload, child) for key, child in value.items()}
+    if isinstance(value, list):
+        return [_expand(payload, child) for child in value]
+    return value
+
+
+def fetch_active_courses(
+    origin: str, *course_filters: dict, use_catalog_filters: bool = False,
+) -> list[dict]:
     url = f'{origin}/courses'
     with requests.Session() as session:
         response = request(session, 'GET', url)
@@ -48,13 +59,15 @@ def fetch_active_courses(origin: str, *course_filters: dict) -> list[dict]:
             'effectiveDatesRange': f'{start},{end}',
             'ignoreEffectiveDating': 'false',
             'ignoreTotalCount': 'false',
-            'columns': 'code,subjectCode,courseNumber',
+            'columns': 'code,subjectCode,courseNumber,name',
         }
         headers = {'Origin': origin, 'Referer': f'{origin}/', 'X-Requested-With': 'catalog'}
         filters = {
             'condition': 'AND',
             'filters': [{'condition': 'and', 'filters': [ACTIVE_COURSE, *course_filters]}],
         }
+        if use_catalog_filters:
+            filters['filters'] = [_expand(payload, settings['coursesFilters']), *course_filters]
         rows = []
         seen_ids = set()
         total = None
