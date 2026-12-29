@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 77 of 114.
-- Next unreviewed batch: University Of California, Berkeley, University Of California, Davis, and University Of California, Irvine.
+- Completed: 78 of 114.
+- Next unreviewed batch: University Of California, Davis, University Of California, Irvine, and University Of California, Riverside.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -99,7 +99,7 @@
 - [x] University Of Alabama — University Of Alabama uses [Blackboard](https://oit.ua.edu/software/blackboard-learn/) · 7,177 codes from [undergraduate](https://catalog.ua.edu/undergraduate/about/academic-regulations/records/all-courses/), [graduate](https://catalog.ua.edu/graduate/about/academic-policies/all-courses/) and [law](https://catalog.ua.edu/law/) inventories. Used Tuscaloosa per registry name, removing the Birmingham login after checking the [three universities](https://uasystem.edu/impact/), [Gadsden Center](https://stories.ua.edu/coe-newsletter/editions/2025/july/index.html) and [continuing education events](https://training.ua.edu/events-calendar/). Excluded two standalone assessments. Live HTTP refresh verified.
 - [ ] University Of Alabama, Huntsville — https://uah.instructure.com · **Needs human verification**. The [academic catalog](https://catalog.uah.edu/#/courses) has 2,750 listings. [Building DevOps](https://www.enrole.com/uah/jsp/course.jsp?courseId=BD) uses `BD` in Enrole. Propose `BD BUILDING DEVOPS` and concise titles for similar OPCE identifiers.
 - [x] University Of Arizona — University of Arizona uses d2l brightspace · 18,090 codes from 18,101 [catalog records](https://catalog.arizona.edu/courses). Checked the [Near You Network](https://nyn-students.arizona.edu/contact-us), Tucson and Phoenix medicine offerings including `MEDP 815A-T1`, and three [professional development pages](https://ce.arizona.edu/catalog) listing titles without identifiers. Live HTTP refresh verified.
-- [ ] University Of California, Berkeley — https://ucberkeley.instructure.com
+- [x] University Of California, Berkeley — https://ucberkeley.instructure.com · 11,512 codes from the [undergraduate](https://undergraduate.catalog.berkeley.edu/courses) and [graduate](https://graduate.catalog.berkeley.edu/courses) catalogs and [Extension](https://extension.berkeley.edu/search/publicCourseAdvancedSearch.do?method=load). Verified 11,057 records in each overlapping catalog, 469 Extension codes across search and nine subject feeds, and [accredited locations](https://www.wscuc.org/institutions/university-of-california-berkeley/). Live HTTP refresh verified.
 - [ ] University Of California, Davis — https://canvas.ucdavis.edu
 - [ ] University Of California, Irvine — https://canvas.eee.uci.edu
 - [ ] University Of California, Riverside — https://elearn.ucr.edu
