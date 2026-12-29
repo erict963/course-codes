@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 78 of 114.
-- Next unreviewed batch: University Of California, Irvine, University Of California, Riverside, and University Of California, San Diego.
+- Next unreviewed batch: University Of California, Riverside, University Of California, San Diego, and University Of California, Santa Barbara.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -101,7 +101,7 @@
 - [x] University Of Arizona — University of Arizona uses d2l brightspace · 18,090 codes from 18,101 [catalog records](https://catalog.arizona.edu/courses). Checked the [Near You Network](https://nyn-students.arizona.edu/contact-us), Tucson and Phoenix medicine offerings including `MEDP 815A-T1`, and three [professional development pages](https://ce.arizona.edu/catalog) listing titles without identifiers. Live HTTP refresh verified.
 - [x] University Of California, Berkeley — https://ucberkeley.instructure.com · 11,512 codes from the [undergraduate](https://undergraduate.catalog.berkeley.edu/courses) and [graduate](https://graduate.catalog.berkeley.edu/courses) catalogs and [Extension](https://extension.berkeley.edu/search/publicCourseAdvancedSearch.do?method=load). Verified 11,057 records in each overlapping catalog, 469 Extension codes across search and nine subject feeds, and [accredited locations](https://www.wscuc.org/institutions/university-of-california-berkeley/). Live HTTP refresh verified.
 - [ ] University Of California, Davis — https://canvas.ucdavis.edu · **Needs human verification**. [Continuing Education](https://extensionpv.ucdavis.edu/search/publicCourseSearchDetails.do?method=load&courseId=42145836) uses numeric identifiers. Propose `508757 40-HOUR MEDIATION` and concise titles for similar codes. Include [DVM rotations](https://behavior.vetmed.ucdavis.edu/index.php/dvm/top-level-competencies) omitted from the [general catalog](https://catalog.ucdavis.edu/courses-subject-code/).
-- [ ] University Of California, Irvine — https://canvas.eee.uci.edu
+- [ ] University Of California, Irvine — https://canvas.eee.uci.edu · **Needs human verification**. The [MD elective catalog](https://ucisom.instructure.com/courses/115) uses department-free codes. Propose `630E ENDOCRINOLOGY` for the [clinical elective](https://ucisom.instructure.com/courses/115/pages/630e-endocrinology). Also checked the [general catalog](https://catalogue.uci.edu/allcourses/) and [continuing education search](https://ce.uci.edu/courses).
 - [ ] University Of California, Riverside — https://elearn.ucr.edu
 - [ ] University Of California, San Diego — https://canvas.ucsd.edu
 - [ ] University Of California, Santa Barbara — https://ucsb.instructure.com
