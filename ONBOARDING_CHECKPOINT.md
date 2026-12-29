@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 78 of 114.
-- Next unreviewed batch: University Of California, Davis, University Of California, Irvine, and University Of California, Riverside.
+- Next unreviewed batch: University Of California, Irvine, University Of California, Riverside, and University Of California, San Diego.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -100,7 +100,7 @@
 - [ ] University Of Alabama, Huntsville — https://uah.instructure.com · **Needs human verification**. The [academic catalog](https://catalog.uah.edu/#/courses) has 2,750 listings. [Building DevOps](https://www.enrole.com/uah/jsp/course.jsp?courseId=BD) uses `BD` in Enrole. Propose `BD BUILDING DEVOPS` and concise titles for similar OPCE identifiers.
 - [x] University Of Arizona — University of Arizona uses d2l brightspace · 18,090 codes from 18,101 [catalog records](https://catalog.arizona.edu/courses). Checked the [Near You Network](https://nyn-students.arizona.edu/contact-us), Tucson and Phoenix medicine offerings including `MEDP 815A-T1`, and three [professional development pages](https://ce.arizona.edu/catalog) listing titles without identifiers. Live HTTP refresh verified.
 - [x] University Of California, Berkeley — https://ucberkeley.instructure.com · 11,512 codes from the [undergraduate](https://undergraduate.catalog.berkeley.edu/courses) and [graduate](https://graduate.catalog.berkeley.edu/courses) catalogs and [Extension](https://extension.berkeley.edu/search/publicCourseAdvancedSearch.do?method=load). Verified 11,057 records in each overlapping catalog, 469 Extension codes across search and nine subject feeds, and [accredited locations](https://www.wscuc.org/institutions/university-of-california-berkeley/). Live HTTP refresh verified.
-- [ ] University Of California, Davis — https://canvas.ucdavis.edu
+- [ ] University Of California, Davis — https://canvas.ucdavis.edu · **Needs human verification**. [Continuing Education](https://extensionpv.ucdavis.edu/search/publicCourseSearchDetails.do?method=load&courseId=42145836) uses numeric identifiers. Propose `508757 40-HOUR MEDIATION` and concise titles for similar codes. Include [DVM rotations](https://behavior.vetmed.ucdavis.edu/index.php/dvm/top-level-competencies) omitted from the [general catalog](https://catalog.ucdavis.edu/courses-subject-code/).
 - [ ] University Of California, Irvine — https://canvas.eee.uci.edu
 - [ ] University Of California, Riverside — https://elearn.ucr.edu
 - [ ] University Of California, San Diego — https://canvas.ucsd.edu
