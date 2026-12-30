@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 84 of 114.
-- Next unreviewed batch: University Of Cincinnati, Main Campus, University Of Delaware, University Of Georgia.
+- Next unreviewed batch: University Of Delaware, University Of Georgia, University Of Houston.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -107,7 +107,7 @@
 - [x] University Of California, Santa Barbara — https://ucsb.instructure.com · 8,356 codes from 8,039 [academic records](https://catalog.ucsb.edu/courses) and 318 of 328 [PaCE listings](https://professional.ucsb.edu/courses). Checked [Corcoran’s fall 2027 launch](https://news.ucsb.edu/2026/022551/ucsb-launches-bachelors-degree-incarcerated-individuals-corcoran-state-prison), [credit designations](https://help.professional.ucsb.edu/general-information/academic-information/course-numbers) and individual noncredit descriptions. Kept [ABA prep](https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=34919015) with mock exams and omitted internal visiting scholar registration. Live HTTP refresh verified.
 - [ ] University Of California, Santa Cruz — https://canvas.ucsc.edu · **Needs human verification**. The [Silicon Valley Extension portal](https://course.ucsc-extension.edu/modules/shop/index.html?action=courseSearch) has 273 offerings including teacher induction workshops with formative assessment and [individual learning plans](https://santacruzcoe.org/scsvntp/teachers/). Propose `30445 NTP INDUCTION YEAR 1 (B-5)` and `30446 NTP INDUCTION YEAR 2 (B-5)`. Verified 6,168 [academic codes](https://catalog.ucsc.edu/en/current/general-catalog/courses). Reconcile [Extension sitemap](https://www.ucsc-extension.edu/sitemap.xml) profiles returning HTTP 403 in Chrome, requests and curl with the portal.
 - [ ] University Of Central Florida — https://webcourses.ucf.edu · **Needs human verification**. [Basic Fire Debris Analysis](https://www.ce.ucf.edu/ucf/course/course.aspx?C=26) includes exercises and quizzes after each lesson. The sole published item number includes a fiscal year and section. Propose `27FYBFDA100-01 BASIC FIRE DEBRIS ANALYSIS`. Checked [locations](https://www.ucf.edu/locations/), 3,676 [undergraduate](https://www.ucf.edu/catalog/undergraduate/#/courses) and 4,060 [graduate](https://www.ucf.edu/catalog/graduate/#/courses) listings. Include both ed2go catalogs and verify medical coverage on approval.
-- [ ] University Of Cincinnati, Main Campus — https://uc.instructure.com
+- [ ] University Of Cincinnati, Main Campus — https://uc.instructure.com · **Needs human verification**. Reviewed 107 [Skills](https://skillsofferings.uc.edu/search/publicCourseAdvancedSearch.do?method=load) listings. [OASiS 02](https://skillsofferings.uc.edu/search/publicCourseSearchDetails.do?method=load&courseId=1076279) requires course quizzes. Propose `CE-20PA1002X SEMICONDUCTOR CHEMICAL SAFETY` and [`0004 PLATOS REFLECTIONS ON THE MEANING OF LOVE`](https://skillsofferings.uc.edu/search/publicCourseSearchDetails.do?method=load&courseId=1860935) for weekly required reading and discussion. [Catalyst](https://classes.catalyst-services.uc.edu/browse/) loaded in headed Chrome, requests failed certificate verification. Verify main campus filters on approval.
 - [ ] University Of Delaware — https://udel.instructure.com
 - [ ] University Of Georgia — https://uga.instructure.com
 - [ ] University Of Houston — https://canvas.uh.edu
