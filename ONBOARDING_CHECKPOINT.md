@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 85 of 114.
-- Next unreviewed batch: University Of Kansas, University Of Kentucky, University Of Maryland, College Park.
+- Next unreviewed batch: University Of Kentucky, University Of Maryland, College Park, University Of Massachusetts, Boston.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -111,7 +111,7 @@
 - [ ] University Of Delaware — https://udel.instructure.com · **Needs human verification**. [OLLI](https://www.olli.udel.edu/digital-catalog/) lists 419 Spring 2027 profiles across Wilmington, Kent/Sussex and online. [French for Beginners](https://www.olli.udel.edu/digital-catalog/course/mtbsq) has weekly vocabulary and grammar assignments. Propose `O291 FRENCH FOR BEGINNERS - ONWARD`. Include [undergraduate](https://catalog.udel.edu/content.php?catoid=97&navoid=35898) and [graduate](https://catalog.udel.edu/content.php?catoid=96&navoid=35419) catalogs and verify PCS on approval.
 - [ ] University Of Georgia — https://uga.instructure.com · **Needs human verification**. [Principles of Market Research](https://outreachregistration.uga.edu/search/publicCourseSearchDetails.do?method=load&courseId=6215935) uses [interactive exercises with continuous feedback](https://www.georgiacenter.uga.edu/professional-programs/principles-of-market-research/). Propose `0531 PRINCIPLES OF MARKET RESEARCH`. Use headed Chrome for outreach search and verify [Bulletin](https://bulletin.uga.edu/Course/Index) pagination, campuses and professional supplements on approval.
 - [x] University Of Houston — https://canvas.uh.edu · 10,040 codes from 43 [undergraduate](https://publications.uh.edu/content.php?catoid=63&navoid=24653) and 46 [graduate](https://publications.uh.edu/content.php?catoid=64&navoid=25265) pages, 15 extra [Law Center courses](https://www.law.uh.edu/schedule/) and 769 [Fundamentals](https://www.ed2go.com/uh/) and 492 [Career Training](https://careertraining.uh.edu/training-programs/) codes. Excluded COMM 6198, COMM 6395 and PHCA 8199 standalone assessments. Checked [Katy](https://www.uh.edu/katy/programs-courses/), [Sugar Land](https://www.uh.edu/sugarland/programs-courses/) and [MD program](https://www.uh.edu/medicine/education/md-program/). No formal MD identifiers found in the public calendar or handbooks, [class search](https://www.uh.edu/online/students/class-search) under maintenance. Live headed Chrome and HTTP refresh verified.
-- [ ] University Of Kansas — https://canvas.ku.edu
+- [ ] University Of Kansas — https://canvas.ku.edu · **Needs human verification**. Checked [campuses](https://www.ku.edu/about-ku), [academic subjects](https://catalog.ku.edu/course-search/) and 332 Jayhawk Global profiles. Propose [`BFIE BASIC FIRE INVESTIGATION ESSENTIALS`](https://www.enrole.com/kupce/jsp/course.jsp?categoryId=10023&courseId=BFIE) for written assignments and group projects and [`COMM COMMAND SCHOOL`](https://www.enrole.com/kupce/jsp/course.jsp?categoryId=F92D1AB8&courseId=COMM) for the required capstone.
 - [ ] University Of Kentucky — https://uk.instructure.com
 - [ ] University Of Maryland, College Park — https://umd.instructure.com
 - [ ] University Of Massachusetts, Boston — https://umassboston.instructure.com
