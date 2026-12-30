@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 84 of 114.
-- Next unreviewed batch: University Of California, Santa Cruz, University Of Central Florida, University Of Cincinnati, Main Campus.
+- Next unreviewed batch: University Of Central Florida, University Of Cincinnati, Main Campus, University Of Delaware.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -105,7 +105,7 @@
 - [x] University Of California, Riverside — https://elearn.ucr.edu · 6,861 codes from 6,066 [2026–27 General Catalog](https://documents.ucr.edu/registrar/UCR_Catalog_2026-2027_Updated_V2.pdf) identifiers and 795 [Extension](https://extension.ucr.edu/program/finder) pages. Verified [accredited locations](https://www.wscuc.org/institutions/university-of-california-riverside/), [Palm Desert](https://palmdesertmfa.ucr.edu/degree-requirements) and the [Norco to Ironwood transition](https://news.ucr.edu/index.php/articles/2026/12/03/ucr-expands-prison-education). Preserved topic ranges and corrected nine duplicated PDF initials. Live HTTP and headed Chrome refresh verified.
 - [ ] University Of California, San Diego — https://canvas.ucsd.edu · **Deferred**. Checked 86 [catalog](https://catalog.ucsd.edu/front/courses.html) subjects and [Chula Vista](https://undergrad.ucsd.edu/academics/chula-vista/index.html). [Extended Studies](https://extendedstudies.ucsd.edu/courses) lists 2,320 offerings but profiles such as [BIOL-X403.92](https://extendedstudies.ucsd.edu/courses/admet-tox-properties-for-commercial-success-biol-x403-92) lack summaries and return HTTP 404 in headed Chrome and requests. Resolve profile gaps and pharmacy coverage. [Full medical electives](https://ortho.ucsd.edu/education/medical-student-opportunities/index.html) require MedHub.
 - [x] University Of California, Santa Barbara — https://ucsb.instructure.com · 8,356 codes from 8,039 [academic records](https://catalog.ucsb.edu/courses) and 318 of 328 [PaCE listings](https://professional.ucsb.edu/courses). Checked [Corcoran’s fall 2027 launch](https://news.ucsb.edu/2026/022551/ucsb-launches-bachelors-degree-incarcerated-individuals-corcoran-state-prison), [credit designations](https://help.professional.ucsb.edu/general-information/academic-information/course-numbers) and individual noncredit descriptions. Kept [ABA prep](https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=34919015) with mock exams and omitted internal visiting scholar registration. Live HTTP refresh verified.
-- [ ] University Of California, Santa Cruz — https://canvas.ucsc.edu
+- [ ] University Of California, Santa Cruz — https://canvas.ucsc.edu · **Needs human verification**. The [Silicon Valley Extension portal](https://course.ucsc-extension.edu/modules/shop/index.html?action=courseSearch) has 273 offerings including teacher induction workshops with formative assessment and [individual learning plans](https://santacruzcoe.org/scsvntp/teachers/). Propose `30445 NTP INDUCTION YEAR 1 (B-5)` and `30446 NTP INDUCTION YEAR 2 (B-5)`. Verified 6,168 [academic codes](https://catalog.ucsc.edu/en/current/general-catalog/courses). Reconcile [Extension sitemap](https://www.ucsc-extension.edu/sitemap.xml) profiles returning HTTP 403 in Chrome, requests and curl with the portal.
 - [ ] University Of Central Florida — https://webcourses.ucf.edu
 - [ ] University Of Cincinnati, Main Campus — https://uc.instructure.com
 - [ ] University Of Delaware — https://udel.instructure.com
