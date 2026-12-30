@@ -2,7 +2,7 @@
 
 - Use one onboarding branch and one draft PR. Finish one school at a time and make one commit per school, without `Co-authored-by` trailers.
 - Start with up to three schools per session. Adjust based on Codex usage and give complex catalogs their own sessions. Stop early if you're nearing the usage limit or a source is taking longer than expected.
-- Use Chrome first for each school. Start from the school's official website, open its public course catalog, and use Chrome DevTools → Network to inspect how course listings load. Try direct HTTP requests after that inspection. If Chrome is unavailable, record that limitation before relying on fallback results or marking catalog access blocked.
+- Keep discovery and refresh off the desktop. Use headless Chrome with Playwright network events or direct HTTP from official sources. Reuse browser sessions. Check existing helpers for visible launches. Never switch to a visible browser without explicit permission. Pass this rule to delegated agents.
 - For each school, verify public catalog coverage, refresh the generated artifacts, update `schools.json`, and run registry and trie validation before committing.
 - For schools with multiple campuses, verify coverage against the official campus list and include separate campus catalogs and course catalog supplements where published.
 - Preserve standard codes such as `<DEPT> <COURSE_NUMBER>`. Standing approval applies to this and future batches. Append a concise title to eligible opaque course IDs, e.g. `0531 PRINCIPLES OF MARKET RESEARCH`. Skip transient year/section-only identifiers.

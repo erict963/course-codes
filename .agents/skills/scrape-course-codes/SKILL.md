@@ -35,12 +35,12 @@ For current and future schools, the user approves `<CODE> <SHORT TITLE>` for eli
 
    This makes `<School Name>/get_codes.py` with a placeholder `fetch_codes()` function.
 
-2. **Open the public course catalog in Chrome and inspect its network traffic.**
-   Find the catalog through the school's site. Open Chrome DevTools → **Network**
-   before reloading the page and enable **Preserve log**. Use the catalog as a
-   student would. Open a subject, change a term or level when offered, and
-   advance a page. Check **Fetch/XHR** for data requests and **Doc** for
-   server-rendered pages and form submissions.
+2. **Inspect the public catalog without opening desktop windows.**
+   Start from the official site. Use HTTP or Playwright with headless Chrome.
+   Register request and response listeners before navigation. Inspect document
+   and Fetch/XHR requests as you change subjects, terms, levels and pages.
+   Reuse a browser process and close it on errors. Check existing scrapers and
+   helpers for visible launches before running them. Pass this rule to delegates.
    For schools with multiple locations, check the school's official campus list
    and compare it with the catalog's scope. If the school publishes separate
    campus catalogs, include each campus catalog and any supplements that update
@@ -61,14 +61,9 @@ For current and future schools, the user approves `<CODE> <SHORT TITLE>` for eli
    browser execution and lack an equivalent public HTTP source. Verify a live
    refresh and document any browser installation steps.
 
-   If direct HTTP or headless Chrome returns HTTP 403 for a public catalog,
-   retry the same URL in a fresh, headed session with installed Google Chrome
-   (`playwright.chromium.launch(channel='chrome', headless=False)`). Check the
-   catalog index and follow its download link in that session. LA Valley's
-   index and PDF worked this way. Put the verified browser flow in the school's
-   `get_codes.py` and test it through `main.py refresh`. If headed Chrome also
-   fails, check official alternate sources and verify their coverage before
-   marking catalog access blocked.
+   If HTTP and headless browsing fail, check official alternate catalogs,
+   APIs and downloads. Record unresolved gaps. Do not open visible windows
+   without explicit user permission, including during retries or refreshes.
 
 4. **Write `get_codes.py`** using the shared template in
    [./references/script-template.py](./references/script-template.py):
