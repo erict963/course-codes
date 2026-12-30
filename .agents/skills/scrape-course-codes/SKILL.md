@@ -10,13 +10,15 @@ Adds a new school's course-code scraper to this repo, following the existing
 
 ## Course selection
 
-Apply these rules to new and updated scrapers before formatting codes. The goal is to find courses likely to generate study materials such as handouts, slides, assignments, practice problems or exams. Public downloads and a written exam are not prerequisites.
+Apply these rules to new and updated scrapers before formatting codes. Prioritize courses likely to generate electronic study materials, especially exams, homework and worked solutions. Judge likelihood from public course descriptions and syllabi. No public download is required. Distinguish inferred availability from verified materials.
 
 - Include undergraduate, graduate and professional degree courses. Include medical electives and clinical rotations with academic assessment.
-- Include structured continuing education and noncredit courses when the description or syllabus indicates lectures, coursework, exercises, assignments or exams. Evaluate individual offerings in mixed catalogs, including third-party listings.
+- For continuing education and noncredit offerings, look for evidence such as online quizzes, graded assignments, problem sets, feedback on exercises, practice exams, answer keys or structured digital coursework. Reading lists, discussion, attendance and a delivery platform alone are weak signals. Evaluate individual offerings in mixed catalogs, including third-party listings.
 - Exclude recreational workshops, summer camps, one-off seminars, corporate training without evidence of coursework, and other activities unlikely to produce study materials. A topic list, contact hours or a registration ID alone is insufficient evidence for these offerings.
 - Exclude administrative records, billing, transfer or license credit, graduation or cohort registration, and standalone assessments such as placement, proficiency or certification exams. Keep qualifying courses that prepare students for exams.
 - Check official descriptions, schedules or curricula when uncertain. Zero credits and unusual codes alone do not decide eligibility. Filter by the specific offering when codes are reused. Record significant borderline decisions and sources in the checkpoint.
+
+For current and future schools, the user approves `<CODE> <SHORT TITLE>` for eligible courses with stable opaque identifiers, e.g. `0531 PRINCIPLES OF MARKET RESEARCH`. Preserve leading zeros and shorten only the title to fit the repository regex. Keep standard subject and number codes unchanged. Exclude transient registration, year or section numbers when no stable course identifier is published. Never infer a course code by stripping section text without independent evidence.
 
 ## Procedure
 
@@ -76,8 +78,8 @@ Apply these rules to new and updated scrapers before formatting codes. The goal 
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.
    - Apply [course selection](#course-selection) before requesting identifier review.
-     Preserve standard codes. For eligible opaque or regex-invalid codes, follow
-     checkpoint approvals or record a proposed format or regex change for review.
+     Preserve standard codes. Apply the standing approval above to eligible opaque codes.
+     Request review before changing the regex for an unsupported official identifier.
      Excluded offerings do not block onboarding.
    - For term-based sources, discover every offered term option on
      each run and include both undergraduate and graduate courses. Raise an
