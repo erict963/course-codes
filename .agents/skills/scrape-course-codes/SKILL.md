@@ -8,6 +8,16 @@ description: "Add a new school to this course-codes repo by writing its get_code
 Adds a new school's course-code scraper to this repo, following the existing
 `get_codes.py` conventions so `main.py` can build and validate its trie.
 
+## Course selection
+
+Apply these rules to new and updated scrapers before formatting codes. The goal is to find courses likely to generate study materials such as handouts, slides, assignments, practice problems or exams. Public downloads and a written exam are not prerequisites.
+
+- Include undergraduate, graduate and professional degree courses. Include medical electives and clinical rotations with academic assessment.
+- Include structured continuing education and noncredit courses when the description or syllabus indicates lectures, coursework, exercises, assignments or exams. Evaluate individual offerings in mixed catalogs, including third-party listings.
+- Exclude recreational workshops, summer camps, one-off seminars, corporate training without evidence of coursework, and other activities unlikely to produce study materials. A topic list, contact hours or a registration ID alone is insufficient evidence for these offerings.
+- Exclude administrative records, billing, transfer or license credit, graduation or cohort registration, and standalone assessments such as placement, proficiency or certification exams. Keep qualifying courses that prepare students for exams.
+- Check official descriptions, schedules or curricula when uncertain. Zero credits and unusual codes alone do not decide eligibility. Filter by the specific offering when codes are reused. Record significant borderline decisions and sources in the checkpoint.
+
 ## Procedure
 
 1. **Find the school in `canvas-urls.json` and create its folder.** This
@@ -65,16 +75,10 @@ Adds a new school's course-code scraper to this repo, following the existing
      HTTP requests.
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.
-   - When a code breaks the expected pattern, read its official description
-     and check the schedule or curriculum if the entry's purpose is unclear.
-     Keep instructional offerings, including noncredit courses and clinical
-     rotations. Omit verified administrative or assessment-only entries such
-     as billing codes, graduation records, transfer or license credit,
-     program-level cohort registrations, and standalone proficiency exams.
-     An unusual identifier or zero credits alone does not establish whether
-     an entry is a course. For an actual course with an opaque or
-     regex-invalid identifier, record the proposed format or regex change
-     for human verification.
+   - Apply [course selection](#course-selection) before requesting identifier review.
+     Preserve standard codes. For eligible opaque or regex-invalid codes, follow
+     checkpoint approvals or record a proposed format or regex change for review.
+     Excluded offerings do not block onboarding.
    - For term-based sources, discover every offered term option on
      each run and include both undergraduate and graduate courses. Raise an
      error when a required page, term, or level cannot be fetched.
