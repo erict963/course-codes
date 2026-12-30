@@ -14,7 +14,7 @@
 ## Progress
 
 - Completed: 84 of 114.
-- Next unreviewed batch: University Of Delaware, University Of Georgia, University Of Houston.
+- Next unreviewed batch: University Of Georgia, University Of Houston, University Of Kansas.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -108,7 +108,7 @@
 - [ ] University Of California, Santa Cruz — https://canvas.ucsc.edu · **Needs human verification**. The [Silicon Valley Extension portal](https://course.ucsc-extension.edu/modules/shop/index.html?action=courseSearch) has 273 offerings including teacher induction workshops with formative assessment and [individual learning plans](https://santacruzcoe.org/scsvntp/teachers/). Propose `30445 NTP INDUCTION YEAR 1 (B-5)` and `30446 NTP INDUCTION YEAR 2 (B-5)`. Verified 6,168 [academic codes](https://catalog.ucsc.edu/en/current/general-catalog/courses). Reconcile [Extension sitemap](https://www.ucsc-extension.edu/sitemap.xml) profiles returning HTTP 403 in Chrome, requests and curl with the portal.
 - [ ] University Of Central Florida — https://webcourses.ucf.edu · **Needs human verification**. [Basic Fire Debris Analysis](https://www.ce.ucf.edu/ucf/course/course.aspx?C=26) includes exercises and quizzes after each lesson. The sole published item number includes a fiscal year and section. Propose `27FYBFDA100-01 BASIC FIRE DEBRIS ANALYSIS`. Checked [locations](https://www.ucf.edu/locations/), 3,676 [undergraduate](https://www.ucf.edu/catalog/undergraduate/#/courses) and 4,060 [graduate](https://www.ucf.edu/catalog/graduate/#/courses) listings. Include both ed2go catalogs and verify medical coverage on approval.
 - [ ] University Of Cincinnati, Main Campus — https://uc.instructure.com · **Needs human verification**. Reviewed 107 [Skills](https://skillsofferings.uc.edu/search/publicCourseAdvancedSearch.do?method=load) listings. [OASiS 02](https://skillsofferings.uc.edu/search/publicCourseSearchDetails.do?method=load&courseId=1076279) requires course quizzes. Propose `CE-20PA1002X SEMICONDUCTOR CHEMICAL SAFETY` and [`0004 PLATOS REFLECTIONS ON THE MEANING OF LOVE`](https://skillsofferings.uc.edu/search/publicCourseSearchDetails.do?method=load&courseId=1860935) for weekly required reading and discussion. [Catalyst](https://classes.catalyst-services.uc.edu/browse/) loaded in headed Chrome, requests failed certificate verification. Verify main campus filters on approval.
-- [ ] University Of Delaware — https://udel.instructure.com
+- [ ] University Of Delaware — https://udel.instructure.com · **Needs human verification**. [OLLI](https://www.olli.udel.edu/digital-catalog/) lists 419 Spring 2027 profiles across Wilmington, Kent/Sussex and online. [French for Beginners](https://www.olli.udel.edu/digital-catalog/course/mtbsq) has weekly vocabulary and grammar assignments. Propose `O291 FRENCH FOR BEGINNERS - ONWARD`. Include [undergraduate](https://catalog.udel.edu/content.php?catoid=97&navoid=35898) and [graduate](https://catalog.udel.edu/content.php?catoid=96&navoid=35419) catalogs and verify PCS on approval.
 - [ ] University Of Georgia — https://uga.instructure.com
 - [ ] University Of Houston — https://canvas.uh.edu
 - [ ] University Of Kansas — https://canvas.ku.edu
