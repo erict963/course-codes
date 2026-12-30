@@ -56,7 +56,7 @@ def listings(page):
 
 async def bulletins():
     async with async_playwright() as playwright:
-        browser = await playwright.chromium.launch(channel='chrome', headless=False)
+        browser = await playwright.chromium.launch(channel='chrome', headless=True)
         context = await browser.new_context()
         await context.route('**/*', lambda route: route.abort() if route.request.resource_type in
                             ('image', 'font', 'media', 'stylesheet') else route.continue_())
