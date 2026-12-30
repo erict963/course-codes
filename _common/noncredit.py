@@ -31,7 +31,7 @@ NEGATED = re.compile(
 )
 
 
-def instructional(title, description):
+def instructional(title, description, *, extra_evidence=None):
     if EXCLUDED.search(title):
         return False
     # Faculty biographies can mention lectures taught elsewhere.
@@ -39,12 +39,14 @@ def instructional(title, description):
                            description, maxsplit=1, flags=re.I)[0]
     if re.search(r'\b(?:campers|workshop has been cancel+ed|one.time seminar)\b', description, re.I):
         return False
-    for evidence in INSTRUCTION.finditer(description):
-        before = description[:evidence.start()]
-        after = description[evidence.end():]
-        if NEGATED.search(before) or re.match(r' (?:are |is )?not required', after, re.I):
-            continue
-        return True
+    patterns = (INSTRUCTION, extra_evidence) if extra_evidence else (INSTRUCTION,)
+    for pattern in patterns:
+        for evidence in pattern.finditer(description):
+            before = description[:evidence.start()]
+            after = description[evidence.end():]
+            if NEGATED.search(before) or re.match(r' (?:are |is )?not required', after, re.I):
+                continue
+            return True
     return False
 
 
