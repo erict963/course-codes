@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 83 of 114.
-- Next unreviewed batch: University Of California, Santa Barbara, University Of California, Santa Cruz, University Of Central Florida.
+- Completed: 84 of 114.
+- Next unreviewed batch: University Of California, Santa Cruz, University Of Central Florida, University Of Cincinnati, Main Campus.
 - Deferred: Nova Southeastern University pending catalog coverage verification.
 
 ### School checklist
@@ -104,7 +104,7 @@
 - [x] University Of California, Irvine — https://canvas.eee.uci.edu · 6,525 codes from 5,933 [general catalog](https://catalogue.uci.edu/allcourses/) courses, 309 [WebSOC](https://www.reg.uci.edu/perl/WebSoc) law courses across 12 semesters, 121 [active medical electives](https://ucisom.instructure.com/courses/115) including [630E ENDOCRINOLOGY](https://ucisom.instructure.com/courses/115/pages/630e-endocrinology), and 162 [continuing education](https://ce.uci.edu/courses) courses across both terms. Verified [Donovan](https://www.socsci.uci.edu/newsevents/news/2026/2026-06-25-lifted-cdcr.php), five empty subject pages, and GRE and written proposal coursework. Excluded both LAW 595 placeholders, one-off masterclasses and electives on hold. Live HTTP refresh verified.
 - [x] University Of California, Riverside — https://elearn.ucr.edu · 6,861 codes from 6,066 [2026–27 General Catalog](https://documents.ucr.edu/registrar/UCR_Catalog_2026-2027_Updated_V2.pdf) identifiers and 795 [Extension](https://extension.ucr.edu/program/finder) pages. Verified [accredited locations](https://www.wscuc.org/institutions/university-of-california-riverside/), [Palm Desert](https://palmdesertmfa.ucr.edu/degree-requirements) and the [Norco to Ironwood transition](https://news.ucr.edu/index.php/articles/2026/12/03/ucr-expands-prison-education). Preserved topic ranges and corrected nine duplicated PDF initials. Live HTTP and headed Chrome refresh verified.
 - [ ] University Of California, San Diego — https://canvas.ucsd.edu · **Deferred**. Checked 86 [catalog](https://catalog.ucsd.edu/front/courses.html) subjects and [Chula Vista](https://undergrad.ucsd.edu/academics/chula-vista/index.html). [Extended Studies](https://extendedstudies.ucsd.edu/courses) lists 2,320 offerings but profiles such as [BIOL-X403.92](https://extendedstudies.ucsd.edu/courses/admet-tox-properties-for-commercial-success-biol-x403-92) lack summaries and return HTTP 404 in headed Chrome and requests. Resolve profile gaps and pharmacy coverage. [Full medical electives](https://ortho.ucsd.edu/education/medical-student-opportunities/index.html) require MedHub.
-- [ ] University Of California, Santa Barbara — https://ucsb.instructure.com
+- [x] University Of California, Santa Barbara — https://ucsb.instructure.com · 8,356 codes from 8,039 [academic records](https://catalog.ucsb.edu/courses) and 318 of 328 [PaCE listings](https://professional.ucsb.edu/courses). Checked [Corcoran’s fall 2027 launch](https://news.ucsb.edu/2026/022551/ucsb-launches-bachelors-degree-incarcerated-individuals-corcoran-state-prison), [credit designations](https://help.professional.ucsb.edu/general-information/academic-information/course-numbers) and individual noncredit descriptions. Kept [ABA prep](https://enroll.professional.ucsb.edu/search/publicCourseSearchDetails.do?method=load&courseId=34919015) with mock exams and omitted internal visiting scholar registration. Live HTTP refresh verified.
 - [ ] University Of California, Santa Cruz — https://canvas.ucsc.edu
 - [ ] University Of Central Florida — https://webcourses.ucf.edu
 - [ ] University Of Cincinnati, Main Campus — https://uc.instructure.com
