@@ -64,13 +64,13 @@ def career_codes(page, career_url):
     return set(records.values())
 
 
-def fetch_ed2go_codes(fundamentals_url, career_url):
+def fetch_ed2go_codes(fundamentals_url, career_url, *, headless=True):
     """Pass None for a catalog the school does not offer."""
     if not fundamentals_url and not career_url:
         raise ValueError('Expected an ed2go catalog URL')
     with sync_playwright() as playwright:
-        # Both school-branded ed2go sites reject direct HTTP outside installed Chrome.
-        browser = playwright.chromium.launch(channel='chrome', headless=False)
+        # Only set headless=False with explicit permission to display a browser.
+        browser = playwright.chromium.launch(channel='chrome', headless=headless)
         page = browser.new_page()
         page.route(
             '**/*', lambda route: route.continue_()

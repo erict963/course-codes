@@ -45,7 +45,7 @@ def law_courses(session):
 def fetch_codes() -> list[str]:
     codes = set()
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(channel='chrome', headless=False)
+        browser = playwright.chromium.launch(channel='chrome', headless=True)
         try:
             page = browser.new_page()
             for url in CATALOGS:
