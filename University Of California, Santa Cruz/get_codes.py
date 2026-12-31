@@ -1,14 +1,14 @@
 """UCSC academic catalog, Extension enrollment search and public course listings."""
 
-import asyncio
 import re
+import subprocess
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from time import sleep
 from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
-from playwright.async_api import Error, async_playwright
 
 from _common.noncredit import titled_code
 from _common.scraper_http import request
@@ -91,71 +91,96 @@ def portal():
                 return selected
 
 
-async def public_listings():
-    async with async_playwright() as pw:
-        browser = await pw.chromium.launch(channel='chrome', headless=False)
+def read(url, xml=False):
+    # Drupal serves the public pages to system curl. Requests and headless
+    # Chrome return a challenge instead of the listings.
+    if not url.startswith(EXTENSION + '/'):
+        raise ValueError(f'Unexpected Extension origin: {url}')
+    sleep(4)
+    for attempt in range(4):
+        response = subprocess.run(
+            ['curl', '--silent', '--show-error', '--location', '--max-time', '40',
+             '--proto', '=https', '--write-out', r'\n%{response_code}\n%header{retry-after}', url],
+            stdout=subprocess.PIPE, check=True, timeout=45,
+        )
+        body, status, retry_after = response.stdout.rsplit(b'\n', 2)
+        if status == b'200':
+            return body if xml else BeautifulSoup(body, 'html.parser')
+        if status not in (b'429', b'500', b'502', b'503', b'504') or attempt == 3:
+            raise ValueError(f'Extension HTTP {status.decode()} at {url}')
+        delay = int(retry_after) if retry_after.isdigit() else 60 * 2 ** attempt
+        if delay > 300:
+            raise ValueError(f'Extension requested a {delay}s pause at {url}')
+        print(f'Extension HTTP {status.decode()}, waiting {delay}s', flush=True)
+        sleep(delay)
 
-        async def read(url, xml=False):
-            for attempt in range(3):
-                page = await browser.new_page()
-                try:
-                    await page.route('**/*', lambda route: route.continue_()
-                                     if route.request.resource_type == 'document' else route.abort())
-                    response = await page.goto(url, wait_until='domcontentloaded', timeout=45000)
-                    if response.status == 200:
-                        return await response.body() if xml else BeautifulSoup(await page.content(), 'html.parser')
-                except Error:
-                    if attempt == 2:
-                        raise
-                finally:
-                    await page.close()
-                await asyncio.sleep(2 ** attempt)
-            raise ValueError(f'Cannot read {url}')
 
-        sitemap = ET.fromstring(await read(EXTENSION + '/sitemap.xml', xml=True))
-        profiles = {loc.text for loc in sitemap.findall('./{*}url/{*}loc')
-                    if loc.text.startswith(EXTENSION + '/courses/') and not loc.text.endswith('completion-fee')}
-        if not profiles:
-            raise ValueError('No Extension profiles in sitemap')
-        selected = set()
-        listed = set()
-        url = EXTENSION + '/courses'
-        while url:
-            page = await read(url)
-            links = page.select('a.course-title[href]')
-            if not links:
-                raise ValueError(f'No Extension courses at {url}')
-            for link in links:
-                profile = urljoin(url, link['href'])
-                if profile in listed:
-                    raise ValueError(f'Repeated Extension profile: {profile}')
-                listed.add(profile)
-                code = link.find_next(class_='course-code').get_text(strip=True)
-                if '.X' in code:
-                    selected.add(code)
-                    profiles.discard(profile)
-            following = page.select_one('a[rel=next][href]')
-            url = urljoin(url, following['href']) if following else None
-        print(f'Extension: {len(listed)} listed, {len(profiles)} profiles to inspect', flush=True)
+def public_listings(read=read):
+    sitemap = ET.fromstring(read(EXTENSION + '/sitemap.xml', xml=True))
+    profiles = {loc.text for loc in sitemap.findall('./{*}url/{*}loc')
+                if loc.text.startswith(EXTENSION + '/courses/') and not loc.text.endswith('completion-fee')}
+    if not profiles:
+        raise ValueError('No Extension profiles in sitemap')
+    selected = set()
+    listed = set()
+    url = EXTENSION + '/courses'
+    while url:
+        page = read(url)
+        links = page.select('a.course-title[href]')
+        if not links:
+            raise ValueError(f'No Extension courses at {url}')
+        for link in links:
+            profile = urljoin(url, link['href'])
+            if profile in listed:
+                raise ValueError(f'Repeated Extension profile: {profile}')
+            listed.add(profile)
+            code = link.find_next(class_='course-code').get_text(strip=True)
+            if '.X' in code:
+                selected.add(code)
+                profiles.discard(profile)
+        following = page.select_one('a[rel=next][href]')
+        url = urljoin(url, following['href']) if following else None
+    print(f'Extension: {len(listed)} listed, {len(profiles)} profiles to inspect', flush=True)
 
-        async def worker():
-            while profiles:
-                url = profiles.pop()
-                page = await read(url)
-                code = page.select_one('.field--name-field-course-id')
-                if not code or not page.main or not page.h1:
-                    raise ValueError(f'Missing Extension course details at {url}')
-                value = select(code.get_text(strip=True), page.h1.get_text(strip=True),
-                               ' '.join(page.main.stripped_strings))
-                if value:
-                    selected.add(value)
+    def profile(url):
+        page = read(url)
+        code = page.select_one('.field--name-field-course-id')
+        if not code or not page.main or not page.h1:
+            raise ValueError(f'Missing Extension course details at {url}')
+        return select(code.get_text(strip=True), page.h1.get_text(strip=True),
+                      ' '.join(page.main.stripped_strings))
 
-        await asyncio.gather(*(worker() for _ in range(3)))
-        await browser.close()
-        return selected
+    # Serialize profile reads to respect the Extension request limit.
+    selected.update(filter(None, map(profile, sorted(profiles))))
+    return selected
+
+
+def extension(*, headless=True):
+    if headless:
+        return public_listings()
+
+    # Only opt in with explicit permission to open a visible Chrome window.
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(channel='chrome', headless=headless)
+        try:
+            page = browser.new_page()
+            page.route('**/*', lambda route: route.continue_()
+                       if route.request.resource_type == 'document' else route.abort())
+
+            def browser_read(url, xml=False):
+                response = page.goto(url, wait_until='domcontentloaded', timeout=45000)
+                if not response or response.status != 200:
+                    raise ValueError(f'Cannot read {url}')
+                return response.body() if xml else BeautifulSoup(page.content(), 'html.parser')
+
+            return public_listings(browser_read)
+        finally:
+            browser.close()
 
 
 def fetch_codes() -> list[str]:
     codes = academic()
     print(f'Academic: {len(codes)}', flush=True)
-    return sorted(codes | portal() | asyncio.run(public_listings()))
+    return sorted(codes | portal() | extension())
