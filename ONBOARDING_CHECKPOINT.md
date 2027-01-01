@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 95 of 114.
-- Next unreviewed batch: University Of Michigan, University Of Michigan, Dearborn, University Of Minnesota-Twin Cities.
+- Completed: 96 of 114.
+- Next unreviewed batch: University Of Michigan, Dearborn, University Of Minnesota-Twin Cities, University Of Nebraska, Lincoln.
 - Deferred: Nova Southeastern University and UC San Diego pending coverage verification.
 
 ### School checklist
@@ -116,7 +116,7 @@
 - [x] University Of Maryland, College Park — https://umd.instructure.com · 11,540 codes from 364 [undergraduate](https://academiccatalog.umd.edu/undergraduate/approved-courses/) and [graduate](https://academiccatalog.umd.edu/graduate/courses/) subject pages plus 634 [Testudo](https://app.testudo.umd.edu/soc/) listings across all four terms and ten location options. Verified seven empty graduate pages and [addenda](https://academiccatalog.umd.edu/undergraduate/addenda/) scope. Kept [ENCO098 and ENCO099](https://eng.umd.edu/sites/clark.umd.edu/files/Internship%20%26%20CPT%20SU24.pdf) for required work reports. Excluded performance attendance, ungraded cluster registration, scholar registration and discussion-only groups. Live HTTP refresh verified.
 - [x] University Of Massachusetts, Boston — https://umassboston.instructure.com · 3,564 codes from 24 [undergraduate](https://catalog.umb.edu/content.php?catoid=70&navoid=13869) and 13 [graduate](https://catalog.umb.edu/content.php?catoid=71&navoid=14209) pages, 14 additions across all four [schedule terms](https://courses.umb.edu/) and eight [addictions counseling](https://www.umb.edu/academics/program-finder/addictions-counselor-educational-program-acep/) courses for licensure preparation. Checked [Columbia Point and Nantucket](https://www.umb.edu/facilities/about/) including ENVSCI 321L. Excluded CAS 600 program fee and verified BIOL 311 capitalization against the schedule. Headless Google Chrome required for annual catalogs (HTTP 202).
 - [x] University Of Miami — https://miami.instructure.com · 9,795 codes across the three [campuses](https://welcome.miami.edu/about-um/campuses/index.html) from all 140 [Bulletin subjects](https://bulletin.miami.edu/courses-az/) including 179 MDR listings, plus 25 of 137 [UContinue profiles](https://ucontinue.miami.edu/search/publicCourseAdvancedSearch.do?method=load). Kept BUS 557 for thesis writing and OSH C05 for draft feedback. Omitted residence registration, transfer credit, ensemble placeholders and the sidebar-only CST 404. Live HTTP refresh verified. Linked external [ed2go](https://careertraining.miami.edu/training-programs/) IDs unverified (HTTP and headless Chrome 403).
-- [ ] University Of Michigan — https://umich.instructure.com
+- [x] University Of Michigan — https://umich.instructure.com · 20,907 codes from 21,133 [Wolverine Access catalog](https://csprod.dsc.umich.edu/services/coursecatalog) records across all 26 initials and 472 subject groups. Checked [campus accreditation](https://accreditation.umich.edu/about/u-m-dearborn-u-m-flint/), including Ann Arbor medicine, law and dentistry in this catalog. Excluded transfer credit, LAW degree tracking, residency interviews and standalone preliminary exams. Kept COMM 900 preparation. Live HTTP refresh matched headless Chrome for all 2,479 A listings. No separate identifier verified for [Michigan Online](https://online.umich.edu/series/python-for-everybody/) or [Nexus](https://nexus.engin.umich.edu/professional-programs/) (HTTP 403, headless challenge).
 - [ ] University Of Michigan, Dearborn — https://canvas.umd.umich.edu
 - [ ] University Of Minnesota-Twin Cities — https://canvas.umn.edu
 - [ ] University Of Nebraska, Lincoln — https://canvas.unl.edu
