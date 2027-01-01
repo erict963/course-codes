@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 100 of 114.
-- Next unreviewed batch: University Of New Haven, University Of North Texas, University Of Oregon.
+- Completed: 101 of 114.
+- Next unreviewed batch: University Of North Texas, University Of Oregon, University Of Pennsylvania.
 - Deferred: Nova Southeastern University and UC San Diego pending coverage verification.
 
 ### School checklist
@@ -121,7 +121,7 @@
 - [x] University Of Minnesota-Twin Cities — https://canvas.umn.edu · 14,028 codes from 14,144 [Twin Cities academic records](https://umtc.catalog.prod.coursedog.com/courses) and 122 of 500 [professional profiles](https://learning.umn.edu/search/publicCourseAdvancedSearch.do?method=load). Verified the [campus catalog list](https://catalogs.umn.edu/) and clinical rotations including Duluth. Kept ME 8010 and 8011 for doctoral skills, MDS 3201 project work and 0024 for pharmacy modules. Omitted FTE, exchange registration, special exams, year-specific IDs and Duluth-only professional listings. Live HTTP refresh verified.
 - [x] University Of Nebraska, Lincoln — https://canvas.unl.edu · 10,107 codes from 155 [undergraduate](https://catalog.unl.edu/undergraduate/courses/) and 128 [graduate and professional](https://catalog.unl.edu/graduate-professional/courses/) subjects, [law](https://catalog.unl.edu/law/courses/) and 18 [Omaha engineering](https://catalog.unomaha.edu/undergraduate/college-engineering/) pages. Checked [three Lincoln campuses](https://admissions.unl.edu/visit/explore-campus/) and [Scott Campus numbering](https://catalog.unl.edu/undergraduate/engineering/architectural/), including 141 additional codes. Kept CRIM 499A assignments and NRES 40 video modules. Excluded CRIM 499, exit surveys and credit tracking. Live HTTP refresh verified.
 - [x] University Of Nevada, Las Vegas — https://unlv.instructure.com · 8,224 codes across 42 [undergraduate](https://catalog.unlv.edu/content.php?catoid=53&navoid=17221) and 41 [graduate](https://catalog.unlv.edu/content.php?catoid=52&navoid=16689) pages plus 31 [Lifelong Learning](https://register.edoutreach.unlv.edu/wconnect/ShowSchedule.awp?&Mode=GROUP&Group=:FULL&Title=All+Courses) codes from 243 profiles. Checked [campuses](https://www.unlv.edu/maps/campuses), [unstarred identifiers](https://www.unlv.edu/accounting/graduate-curriculum) and [PM6104](https://register.edoutreach.unlv.edu/wconnect/CourseStatus.awp?&course=261PM6104) across dates. Kept ATE 781 exam review and SPAN 798 preparation. Excluded standalone exams, bundles and transient IDs. No formal MD codes verified in the [curriculum map](https://www.unlv.edu/sites/default/files/media/document/2025-06/Medicine-MD-Program-CurriculumMap.pdf) or [electives policy](https://www.unlv.edu/sites/default/files/media/document/2026-07/Medicine-Compliance-Electives-Policy.pdf). Headless Chrome required for annual catalogs (HTTP 202).
-- [ ] University Of New Haven — https://newhaven.instructure.com
+- [x] University Of New Haven — https://newhaven.instructure.com · 4,540 codes across 28 [undergraduate](https://catalog.newhaven.edu/content.php?catoid=36&navoid=2331) and 18 [graduate](https://catalog.newhaven.edu/content.php?catoid=37&navoid=2410) pages. Checked all [campuses](https://www.newhaven.edu/about/campus-locations/index.php), including 108 identifiers from seven [Riyadh programs](https://sa.newhaven.edu/en/academics/) and [Tuscany](https://www.newhaven.edu/academics/study-abroad/tuscany/courses.php) labs. Used catalog DSGN 4400 for Design Innovation in Italy. Kept FINC 6681 CFA review and excluded DHYG 1002 continuing registration, PSCI 2249 and CMBI 7694 exams. Headless Google Chrome required (HTTP 202).
 - [ ] University Of North Texas — https://unt.instructure.com
 - [ ] University Of Oregon — https://canvas.uoregon.edu
 - [ ] University Of Pennsylvania — https://canvas.upenn.edu
