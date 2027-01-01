@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 97 of 114.
-- Next unreviewed batch: University Of Minnesota-Twin Cities, University Of Nebraska, Lincoln, University Of Nevada, Las Vegas.
+- Completed: 98 of 114.
+- Next unreviewed batch: University Of Nebraska, Lincoln, University Of Nevada, Las Vegas, University Of New Haven.
 - Deferred: Nova Southeastern University and UC San Diego pending coverage verification.
 
 ### School checklist
@@ -118,7 +118,7 @@
 - [x] University Of Miami — https://miami.instructure.com · 9,795 codes across the three [campuses](https://welcome.miami.edu/about-um/campuses/index.html) from all 140 [Bulletin subjects](https://bulletin.miami.edu/courses-az/) including 179 MDR listings, plus 25 of 137 [UContinue profiles](https://ucontinue.miami.edu/search/publicCourseAdvancedSearch.do?method=load). Kept BUS 557 for thesis writing and OSH C05 for draft feedback. Omitted residence registration, transfer credit, ensemble placeholders and the sidebar-only CST 404. Live HTTP refresh verified. Linked external [ed2go](https://careertraining.miami.edu/training-programs/) IDs unverified (HTTP and headless Chrome 403).
 - [x] University Of Michigan — https://umich.instructure.com · 20,907 codes from 21,133 [Wolverine Access catalog](https://csprod.dsc.umich.edu/services/coursecatalog) records across all 26 initials and 472 subject groups. Checked [campus accreditation](https://accreditation.umich.edu/about/u-m-dearborn-u-m-flint/), including Ann Arbor medicine, law and dentistry in this catalog. Excluded transfer credit, LAW degree tracking, residency interviews and standalone preliminary exams. Kept COMM 900 preparation. Live HTTP refresh matched headless Chrome for all 2,479 A listings. No separate identifier verified for [Michigan Online](https://online.umich.edu/series/python-for-everybody/) or [Nexus](https://nexus.engin.umich.edu/professional-programs/) (HTTP 403, headless challenge).
 - [x] University Of Michigan, Dearborn — https://canvas.umd.umich.edu · 3,375 codes from 97 [undergraduate](https://catalog.umd.umich.edu/undergraduate/coursesaz/) and 80 [graduate](https://catalog.umd.umich.edu/graduate/coursesaz/) subjects at the [separately accredited campus](https://accreditation.umich.edu/about/u-m-dearborn-u-m-flint/), including [off-site CRJ 576](https://catalog.umd.umich.edu/graduate/coursesaz/crj/). Kept EDK 990 for proposal writing and CIS and ISE 798 for presentations. Omitted attendance-only ECE and ME 798 and BA 305 coaching. Live HTTP refresh verified.
-- [ ] University Of Minnesota-Twin Cities — https://canvas.umn.edu
+- [x] University Of Minnesota-Twin Cities — https://canvas.umn.edu · 14,028 codes from 14,144 [Twin Cities academic records](https://umtc.catalog.prod.coursedog.com/courses) and 122 of 500 [professional profiles](https://learning.umn.edu/search/publicCourseAdvancedSearch.do?method=load). Verified the [campus catalog list](https://catalogs.umn.edu/) and clinical rotations including Duluth. Kept ME 8010 and 8011 for doctoral skills, MDS 3201 project work and 0024 for pharmacy modules. Omitted FTE, exchange registration, special exams, year-specific IDs and Duluth-only professional listings. Live HTTP refresh verified.
 - [ ] University Of Nebraska, Lincoln — https://canvas.unl.edu
 - [ ] University Of Nevada, Las Vegas — https://unlv.instructure.com
 - [ ] University Of New Haven — https://newhaven.instructure.com
