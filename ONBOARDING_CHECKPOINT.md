@@ -13,8 +13,8 @@
 
 ## Progress
 
-- Completed: 93 of 114.
-- Next unreviewed batch: University Of Massachusetts, Boston, University Of Miami, University Of Michigan.
+- Completed: 94 of 114.
+- Next unreviewed batch: University Of Miami, University Of Michigan, University Of Michigan, Dearborn.
 - Deferred: Nova Southeastern University and UC San Diego pending coverage verification.
 
 ### School checklist
@@ -114,7 +114,7 @@
 - [x] University Of Kansas — https://canvas.ku.edu · 9,932 codes from the [KU catalog](https://catalog.ku.edu/course-search/) across [Lawrence, Edwards, Kansas City, Salina and Wichita](https://www.ku.edu/about-ku) and [Jayhawk Global](https://www.enrole.com/kupce/jsp/index.jsp). Verified 9,908 academic records and checked all 22 empty filters among 317 subjects. Kept MEMT 898 for independent exam preparation, excluded MEMT 998 for tracking the examination semester. Reviewed 332 noncredit profiles and kept 105, including [BFIE](https://www.enrole.com/kupce/jsp/course.jsp?categoryId=10023&courseId=BFIE) written assignments and [COMM](https://www.enrole.com/kupce/jsp/course.jsp?categoryId=F92D1AB8&courseId=COMM) capstone work. Verified [FSC26](https://www.enrole.com/kupce/jsp/course.jsp?categoryId=F92D1AB8&courseId=FSC26) across four 2027 sessions. Excluded standalone certification tests and donations. Live HTTP and headless Chrome refresh verified (direct catalog API returned empty HTTP 202).
 - [x] University Of Kentucky — https://uk.instructure.com · 9,047 codes from 50 [undergraduate](https://catalogs.uky.edu/content.php?catoid=22&navoid=1330) and 56 [graduate](https://catalogs.uky.edu/content.php?catoid=21&navoid=1265) pages plus 91 additions across all seven [myUK terms](https://myuk.uky.edu/zapps/CourseCatalog/Load/Catalog/). Checked [instructional sites](https://ospie.uky.edu/ocis) and title-only [OLLI listings](https://olliatuk.uky.edu/coursecatalogs). Kept NES 333 for its evaluated plan, A-S 001 for the artist statement and qualifying exam preparation. Excluded exchange fees, attendance, waivers, appointment tracking and residence-only credit. Live headless Chrome and HTTP refresh verified.
 - [x] University Of Maryland, College Park — https://umd.instructure.com · 11,540 codes from 364 [undergraduate](https://academiccatalog.umd.edu/undergraduate/approved-courses/) and [graduate](https://academiccatalog.umd.edu/graduate/courses/) subject pages plus 634 [Testudo](https://app.testudo.umd.edu/soc/) listings across all four terms and ten location options. Verified seven empty graduate pages and [addenda](https://academiccatalog.umd.edu/undergraduate/addenda/) scope. Kept [ENCO098 and ENCO099](https://eng.umd.edu/sites/clark.umd.edu/files/Internship%20%26%20CPT%20SU24.pdf) for required work reports. Excluded performance attendance, ungraded cluster registration, scholar registration and discussion-only groups. Live HTTP refresh verified.
-- [ ] University Of Massachusetts, Boston — https://umassboston.instructure.com
+- [x] University Of Massachusetts, Boston — https://umassboston.instructure.com · 3,564 codes from 24 [undergraduate](https://catalog.umb.edu/content.php?catoid=70&navoid=13869) and 13 [graduate](https://catalog.umb.edu/content.php?catoid=71&navoid=14209) pages, 14 additions across all four [schedule terms](https://courses.umb.edu/) and eight [addictions counseling](https://www.umb.edu/academics/program-finder/addictions-counselor-educational-program-acep/) courses for licensure preparation. Checked [Columbia Point and Nantucket](https://www.umb.edu/facilities/about/) including ENVSCI 321L. Excluded CAS 600 program fee and verified BIOL 311 capitalization against the schedule. Headless Google Chrome required for annual catalogs (HTTP 202).
 - [ ] University Of Miami — https://miami.instructure.com
 - [ ] University Of Michigan — https://umich.instructure.com
 - [ ] University Of Michigan, Dearborn — https://canvas.umd.umich.edu
