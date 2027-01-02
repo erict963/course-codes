@@ -8,6 +8,18 @@ description: "Add a new school to this course-codes repo by writing its get_code
 Adds a new school's course-code scraper to this repo, following the existing
 `get_codes.py` conventions so `main.py` can build and validate its trie.
 
+## Course selection
+
+Apply these rules to new and updated scrapers before formatting codes. Prioritize courses likely to generate electronic study materials, especially exams, homework and worked solutions. Judge likelihood from public course descriptions and syllabi. No public download is required. Distinguish inferred availability from verified materials.
+
+- Include undergraduate, graduate and professional degree courses. Include medical electives and clinical rotations with academic assessment.
+- For continuing education and noncredit offerings, look for evidence such as online quizzes, graded assignments, problem sets, feedback on exercises, practice exams, answer keys or structured digital coursework. Reading lists, discussion, attendance and a delivery platform alone are weak signals. Evaluate individual offerings in mixed catalogs, including third-party listings.
+- Exclude recreational workshops, summer camps, one-off seminars, corporate training without evidence of coursework, and other activities unlikely to produce study materials. A topic list, contact hours or a registration ID alone is insufficient evidence for these offerings.
+- Exclude administrative records, billing, transfer or license credit, graduation or cohort registration, and standalone assessments such as placement, proficiency or certification exams. Keep qualifying courses that prepare students for exams.
+- Check official descriptions, schedules or curricula when uncertain. Zero credits and unusual codes alone do not decide eligibility. Filter by the specific offering when codes are reused. Record significant borderline decisions and sources in the checkpoint.
+
+For current and future schools, the user approves `<CODE> <SHORT TITLE>` for eligible courses with stable opaque identifiers, e.g. `0531 PRINCIPLES OF MARKET RESEARCH`. Preserve leading zeros and shorten only the title to fit the repository regex. Keep standard subject and number codes unchanged. Exclude transient registration, year or section numbers when no stable course identifier is published. Never infer a course code by stripping section text without independent evidence.
+
 ## Procedure
 
 1. **Find the school in `canvas-urls.json` and create its folder.** This
@@ -23,45 +35,47 @@ Adds a new school's course-code scraper to this repo, following the existing
 
    This makes `<School Name>/get_codes.py` with a placeholder `fetch_codes()` function.
 
-2. **Find the public course catalog.** Prefer a source that lists _every_
-   course code without auth/JS rendering. Search `site:<school>.edu course
-catalog` or `catalog.<school>.edu`. Common platforms (see
-   [./references/platforms.md](./references/platforms.md) for selectors):
-   - **Courseleaf/Acalog** (`catalog.<school>.edu/courses/...`) — most common,
-     static HTML, one page per subject prefix.
-   - **PeopleSoft Campus Solutions** — search form posts, needs hidden-field
-     payload replay (see Ohio State example).
-   - **Custom bulletin sites** — bespoke HTML, needs ad-hoc class/selector.
-   - If an undocumented JSON API exists (e.g. a public class-search endpoint
-     like Rutgers' `classes.rutgers.edu/soc/api/courses.json`), prefer it over
-     HTML scraping — it's more stable and faster.
+2. **Inspect the public catalog without opening desktop windows.**
+   Start from the official site. Use HTTP or Playwright with headless Chrome.
+   Register request and response listeners before navigation. Inspect document
+   and Fetch/XHR requests as you change subjects, terms, levels and pages.
+   Reuse a browser process and close it on errors. Check existing scrapers and
+   helpers for visible launches before running them. Pass this rule to delegates.
+   For schools with multiple locations, check the school's official campus list
+   and compare it with the catalog's scope. If the school publishes separate
+   campus catalogs, include each campus catalog and any supplements that update
+   course offerings. Verify coverage for each campus before deduplicating codes.
 
-3. **Inspect the HTML/API structure before writing code.** Don't guess
-   selectors. Fetch one representative page/response and print raw HTML or
-   JSON around a known course code to find the exact tag/class/attribute to
-   target. A `run_in_terminal` one-off Python snippet (not `fetch_webpage`,
-   which strips classes) is the fastest way to confirm this:
+3. **Verify the source and response before writing code.** Find a known course
+   code in the Network request's **Response**. Inspect **Headers** and **Payload**
+   for the URL, method, query parameters or form fields, and how pagination
+   works. For HTML, inspect the rendered course row in **Elements** and look for
+   a stable attribute such as `data-coursecode`. See
+   [platform examples](./references/platforms.md) for common structures.
+   Reproduce the minimum public request with Python `requests` and compare the
+   returned codes and pagination with Chrome. If direct HTTP returns a challenge,
+   an empty body, or a different payload, check for a public API or official
+   catalog download and verify its coverage against the browser. Record the
+   difference if a source only works in Chrome. Prefer `requests` whenever it
+   returns the complete catalog. Use Python Playwright for sources that require
+   browser execution and lack an equivalent public HTTP source. Verify a live
+   refresh and document any browser installation steps.
 
-   ```python
-   import requests
-   from bs4 import BeautifulSoup
-   s = requests.Session()
-   s.headers.update({'User-Agent': 'Mozilla/5.0 ...'})  # see template below
-   r = s.get('https://catalog.<school>.edu/courses/<subject>/')
-   idx = r.text.find('<KNOWN COURSE CODE>')
-   print(r.text[max(0, idx-600):idx+600])
-   ```
-
-   Look for a `data-coursecode` attribute first (cleanest, e.g. James Madison
-   University) before falling back to parsing visible text out of a title
-   span/paragraph (e.g. University of Florida, UNC Chapel Hill).
+   If HTTP and headless browsing fail, check official alternate catalogs,
+   APIs and downloads. Record unresolved gaps. Do not open visible windows
+   without explicit user permission, including during retries or refreshes.
 
 4. **Write `get_codes.py`** using the shared template in
    [./references/script-template.py](./references/script-template.py):
    - Expose `fetch_codes() -> list[str]` and perform network requests inside
-     that function. Use the shared `scraper_http.request()` helper.
+     that function. Use the shared `_common.scraper_http.request()` helper for direct
+     HTTP requests.
    - Return course identifiers in the school's established format. Refresh
      handles sorting, deduplication, and artifact generation.
+   - Apply [course selection](#course-selection) before requesting identifier review.
+     Preserve standard codes. Apply the standing approval above to eligible opaque codes.
+     Request review before changing the regex for an unsupported official identifier.
+     Excluded offerings do not block onboarding.
    - For term-based sources, discover every offered term option on
      each run and include both undergraduate and graduate courses. Raise an
      error when a required page, term, or level cannot be fetched.

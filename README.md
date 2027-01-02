@@ -30,7 +30,13 @@ The disabled folder can retain its `codes.json` and gzipped trie. Regenerate
    python3 main.py create-school "New School Name"
    ```
 
-2. Implement `fetch_codes() -> list[str]` in the school's `get_codes.py`. Put network requests inside the function and raise an error if the scrape fails. The shared refresh command writes the artifacts.
+2. Open the public catalog in Chrome and inspect DevTools → **Network** while
+   loading listings, changing filters, and advancing pages. Verify the data
+   source before implementing `fetch_codes() -> list[str]` in the school's
+   `get_codes.py`. Put network requests inside the function and raise an error
+   if the scrape fails. The shared refresh command writes the artifacts.
+   See the [scraper skill](.agents/skills/scrape-course-codes/SKILL.md) for the
+   source discovery workflow.
 
 3. Refresh the school, regenerate the active-school list, and run the checks.
 
@@ -59,7 +65,7 @@ multiple Canvas origins. Consider one record per unique origin with a
 
 ```json
 [
-  {"url": "https://canvas.pitt.edu", "schools": ["University Of Pittsburgh"]},
+  { "url": "https://canvas.pitt.edu", "schools": ["University Of Pittsburgh"] },
   {
     "url": "https://pittprofessional.instructure.com",
     "schools": ["University Of Pittsburgh"],
@@ -91,10 +97,21 @@ failure and exits with a nonzero status if any school failed. Underscore-prefixe
 directories are excluded from the batch. Refresh Mercer explicitly with
 `python3 main.py refresh "_Mercer University"`.
 
+Scrapers prefer `requests` when direct HTTP returns the complete catalog.
+Use Python Playwright when the catalog requires browser execution and has
+no equivalent public HTTP source.
+
+Some schools use Python Playwright. After installing
+`requirements.txt`, run `python3 -m playwright install chromium --no-shell`
+once to install the browser.
+
 Coverage comes from the scraper. For term-based sources, the intended coverage
 is every offered term option for both undergraduate and graduate courses, with
 terms discovered from the source each run. UCLA uses the Registrar’s current course
 descriptions across course levels.
+For schools with multiple campuses, verify that the source covers every campus
+listed by the school. Where catalogs are published separately, combine all campus
+catalogs and course catalog supplements into the school's code list.
 
 ## Helpers
 

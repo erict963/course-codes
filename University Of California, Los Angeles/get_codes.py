@@ -1,6 +1,6 @@
 import requests
 
-from scraper_http import request
+from _common.scraper_http import request
 
 # Data source behind https://registrar.ucla.edu/academics/course-descriptions.
 COURSES_URL = 'https://api.ucla.edu/sis/publicapis/course/'

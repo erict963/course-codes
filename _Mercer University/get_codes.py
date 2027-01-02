@@ -4,7 +4,7 @@ from itertools import count, product
 import requests
 from bs4 import BeautifulSoup
 
-from scraper_http import request
+from _common.scraper_http import request
 
 SCHEDULE_URL = 'https://adminapps.mercer.edu/classroomsched/default.aspx?C=M'
 LEVEL_NAMES = {'U': 'Undergraduate', 'G': 'Graduate'}

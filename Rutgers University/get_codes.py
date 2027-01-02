@@ -5,7 +5,7 @@ from itertools import product
 import requests
 from bs4 import BeautifulSoup
 
-from scraper_http import request
+from _common.scraper_http import request
 
 SCHEDULE_URL = 'https://classes.rutgers.edu/soc/'
 CAMPUSES = (

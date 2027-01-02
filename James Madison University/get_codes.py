@@ -3,7 +3,7 @@ import re
 import requests
 from bs4 import BeautifulSoup
 
-from scraper_http import request
+from _common.scraper_http import request
 
 
 def fetch_codes() -> list[str]:
